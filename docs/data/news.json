@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T21:16:08Z",
+ "generated": "2026-11-28T20:00:15Z",
  "site": {
   "title": "Copilot & Agent Watch"
  },
@@ -106,7 +106,7 @@
   }
  ],
  "models": {
-  "checked": "2026-11-27T21:16:08Z",
+  "checked": "2026-11-28T20:00:15Z",
   "source": "https://openrouter.ai/api/v1/models",
   "error": "",
   "rows": [
@@ -596,9 +596,9 @@
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
     "previous": {
      "name": "DeepSeek V4 Pro 0423",
-     "input": 0.6136,
-     "output": 1.5016,
-     "change_pct": 141
+     "input": 0.89,
+     "output": 1.5069,
+     "change_pct": 113
     }
    },
    {
@@ -621,7 +621,7 @@
   ]
  },
  "community": {
-  "checked": "2026-11-27T21:16:08Z",
+  "checked": "2026-11-28T20:00:15Z",
   "started": "2026-10-07T04:02:09Z",
   "error": "",
   "rows": [
@@ -629,7 +629,7 @@
     "full_name": "gamedev-skills/awesome-gamedev-agent-skills",
     "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
     "description": "Make games with your AI coding agent: 79 game-dev skills and a router for Godot, Unity, Unreal, Roblox, three.js, Phaser and 6 more engines. Checked on the real engines.",
-    "stars": 11705,
+    "stars": 11963,
     "language": "Python",
     "pushed": "2026-11-12T07:38:53Z",
     "created": "2026-06-24T07:18:39Z",
@@ -638,10 +638,6 @@
     ],
     "pinned": false,
     "log": [
-     [
-      "2026-11-18",
-      9442
-     ],
      [
       "2026-11-19",
       9568
@@ -677,18 +673,22 @@
      [
       "2026-11-27",
       11705
+     ],
+     [
+      "2026-11-28",
+      11963
      ]
     ],
     "first_seen": "2026-10-31T17:14:49Z",
-    "gain": 2137
+    "gain": 2289
    },
    {
     "full_name": "yetone/magpie",
     "url": "https://github.com/yetone/magpie",
     "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-    "stars": 42499,
+    "stars": 42854,
     "language": "Go",
-    "pushed": "2026-11-27T21:01:52Z",
+    "pushed": "2026-11-28T19:36:13Z",
     "created": "2026-09-23T16:22:35Z",
     "labels": [
      "GitHub Copilot"
@@ -702,28 +702,28 @@
      [
       "2026-11-27",
       42499
+     ],
+     [
+      "2026-11-28",
+      42854
      ]
     ],
     "first_seen": "2026-11-26T21:29:55Z",
-    "gain": 502
+    "gain": 857
    },
    {
     "full_name": "jlcodes99/cockpit-tools",
     "url": "https://github.com/jlcodes99/cockpit-tools",
     "description": "🚀 通用 AI IDE 账号管理工具：支持 Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy，多账号切换、配额监控、自动唤醒与多开实例管理。 🚀 Universal AI IDE account manager for Antigravity / Codex / GitHub Copilot /…",
-    "stars": 20633,
+    "stars": 20675,
     "language": "Rust",
-    "pushed": "2026-11-27T14:21:23Z",
+    "pushed": "2026-11-28T03:59:16Z",
     "created": "2026-01-16T07:09:32Z",
     "labels": [
      "GitHub Copilot"
     ],
     "pinned": false,
     "log": [
-     [
-      "2026-11-18",
-      20114
-     ],
      [
       "2026-11-19",
       20159
@@ -759,16 +759,20 @@
      [
       "2026-11-27",
       20633
+     ],
+     [
+      "2026-11-28",
+      20675
      ]
     ],
     "first_seen": "2026-10-07T04:02:09Z",
-    "gain": 474
+    "gain": 467
    },
    {
     "full_name": "Oldcircle/geo-sleuth",
     "url": "https://github.com/Oldcircle/geo-sleuth",
     "description": "An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and…",
-    "stars": 7733,
+    "stars": 7787,
     "language": "Python",
     "pushed": "2026-11-25T12:50:24Z",
     "created": "2026-09-18T08:51:34Z",
@@ -777,10 +781,6 @@
     ],
     "pinned": false,
     "log": [
-     [
-      "2026-11-18",
-      7241
-     ],
      [
       "2026-11-19",
       7280
@@ -816,16 +816,20 @@
      [
       "2026-11-27",
       7733
+     ],
+     [
+      "2026-11-28",
+      7787
      ]
     ],
     "first_seen": "2026-11-03T19:28:59Z",
-    "gain": 453
+    "gain": 439
    },
    {
     "full_name": "microsoft/TokenEconomizer",
     "url": "https://github.com/microsoft/TokenEconomizer",
     "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
-    "stars": 8167,
+    "stars": 8203,
     "language": "Python",
     "pushed": "2026-11-25T22:46:46Z",
     "created": "2026-10-13T04:16:50Z",
@@ -834,10 +838,6 @@
     ],
     "pinned": false,
     "log": [
-     [
-      "2026-11-18",
-      7651
-     ],
      [
       "2026-11-19",
       7767
@@ -873,16 +873,20 @@
      [
       "2026-11-27",
       8167
+     ],
+     [
+      "2026-11-28",
+      8203
      ]
     ],
     "first_seen": "2026-11-05T19:56:07Z",
-    "gain": 400
+    "gain": 368
    },
    {
     "full_name": "wshobson/agents",
     "url": "https://github.com/wshobson/agents",
     "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
-    "stars": 42987,
+    "stars": 43001,
     "language": "Python",
     "pushed": "2026-11-24T14:32:25Z",
     "created": "2025-07-24T23:28:14Z",
@@ -891,10 +895,6 @@
     ],
     "pinned": false,
     "log": [
-     [
-      "2026-11-18",
-      42659
-     ],
      [
       "2026-11-19",
       42705
@@ -930,16 +930,20 @@
      [
       "2026-11-27",
       42987
+     ],
+     [
+      "2026-11-28",
+      43001
      ]
     ],
     "first_seen": "2026-10-07T04:02:09Z",
-    "gain": 282
+    "gain": 266
    },
    {
     "full_name": "github/awesome-copilot",
     "url": "https://github.com/github/awesome-copilot",
     "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
-    "stars": 41634,
+    "stars": 41646,
     "language": "JavaScript",
     "pushed": "2026-11-27T03:42:26Z",
     "created": "2025-06-11T16:57:39Z",
@@ -948,10 +952,6 @@
     ],
     "pinned": false,
     "log": [
-     [
-      "2026-11-18",
-      41323
-     ],
      [
       "2026-11-19",
       41360
@@ -987,18 +987,22 @@
      [
       "2026-11-27",
       41634
+     ],
+     [
+      "2026-11-28",
+      41646
      ]
     ],
     "first_seen": "2026-10-07T04:02:09Z",
-    "gain": 274
+    "gain": 253
    },
    {
     "full_name": "sandbox-quantum/switch",
     "url": "https://github.com/sandbox-quantum/switch",
     "description": "Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost. Bring Claude Code, Codex, Gemini (Antigravity), Cursor, GitHub Copilot or your own agent on any model, and connect them to GitHub, Jira…",
-    "stars": 4863,
+    "stars": 4894,
     "language": "Python",
-    "pushed": "2026-11-27T19:29:45Z",
+    "pushed": "2026-11-28T19:55:09Z",
     "created": "2026-07-16T09:52:46Z",
     "labels": [
      "GitHub Copilot"
@@ -1028,28 +1032,28 @@
      [
       "2026-11-27",
       4863
+     ],
+     [
+      "2026-11-28",
+      4894
      ]
     ],
     "first_seen": "2026-11-22T19:38:14Z",
-    "gain": 170
+    "gain": 201
    },
    {
     "full_name": "OthmanAdi/planning-with-files",
     "url": "https://github.com/OthmanAdi/planning-with-files",
     "description": "Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, deterministic completion…",
-    "stars": 28264,
+    "stars": 28269,
     "language": "Shell",
-    "pushed": "2026-11-25T07:04:43Z",
+    "pushed": "2026-11-28T18:02:42Z",
     "created": "2026-01-03T07:37:28Z",
     "labels": [
      "GitHub Copilot"
     ],
     "pinned": false,
     "log": [
-     [
-      "2026-11-18",
-      28125
-     ],
      [
       "2026-11-19",
       28144
@@ -1085,16 +1089,20 @@
      [
       "2026-11-27",
       28264
+     ],
+     [
+      "2026-11-28",
+      28269
      ]
     ],
     "first_seen": "2026-10-07T04:02:09Z",
-    "gain": 120
+    "gain": 109
    },
    {
     "full_name": "microsoft/skill-recorder",
     "url": "https://github.com/microsoft/skill-recorder",
     "description": "Desktop app that records your on-screen work session and uses the GitHub Copilot SDK to reconstruct it as an intent + ordered steps, then builds a reusable Skill or Automation for Microsoft Autopilots like Scout…",
-    "stars": 5929,
+    "stars": 5934,
     "language": "TypeScript",
     "pushed": "2026-11-25T11:44:37Z",
     "created": "2026-07-29T18:16:14Z",
@@ -1103,10 +1111,6 @@
     ],
     "pinned": false,
     "log": [
-     [
-      "2026-11-18",
-      5851
-     ],
      [
       "2026-11-19",
       5861
@@ -1142,16 +1146,20 @@
      [
       "2026-11-27",
       5929
+     ],
+     [
+      "2026-11-28",
+      5934
      ]
     ],
     "first_seen": "2026-10-07T04:02:09Z",
-    "gain": 68
+    "gain": 57
    },
    {
     "full_name": "microsoft/apm",
     "url": "https://github.com/microsoft/apm",
     "description": "Agent Package Manager",
-    "stars": 4463,
+    "stars": 4467,
     "language": "Python",
     "pushed": "2026-11-26T16:45:11Z",
     "created": "2025-09-18T13:45:22Z",
@@ -1160,10 +1168,6 @@
     ],
     "pinned": false,
     "log": [
-     [
-      "2026-11-18",
-      4401
-     ],
      [
       "2026-11-19",
       4412
@@ -1199,16 +1203,20 @@
      [
       "2026-11-27",
       4463
+     ],
+     [
+      "2026-11-28",
+      4467
      ]
     ],
     "first_seen": "2026-10-07T04:02:09Z",
-    "gain": 51
+    "gain": 43
    },
    {
     "full_name": "heilcheng/awesome-agent-skills",
     "url": "https://github.com/heilcheng/awesome-agent-skills",
     "description": "Tutorials, Guides and Agent Skills Directories",
-    "stars": 6439,
+    "stars": 6443,
     "language": "TypeScript",
     "pushed": "2026-11-24T15:33:44Z",
     "created": "2025-12-29T21:13:40Z",
@@ -1217,10 +1225,6 @@
     ],
     "pinned": false,
     "log": [
-     [
-      "2026-11-18",
-      6407
-     ],
      [
       "2026-11-19",
       6411
@@ -1256,28 +1260,28 @@
      [
       "2026-11-27",
       6439
+     ],
+     [
+      "2026-11-28",
+      6443
      ]
     ],
     "first_seen": "2026-10-17T15:34:10Z",
-    "gain": 28
+    "gain": 27
    },
    {
     "full_name": "cramt/m365-copilot-proxy",
     "url": "https://github.com/cramt/m365-copilot-proxy",
     "description": "OpenAI-compatible proxy for Microsoft 365 Copilot — use the Copilot licence you already have as a backend for pi, openclaw and other coding agents. Prompt-emulated tool calling, no extra licence, no MCP.",
-    "stars": 200,
+    "stars": 201,
     "language": "TypeScript",
-    "pushed": "2026-11-26T05:52:43Z",
+    "pushed": "2026-11-28T06:45:56Z",
     "created": "2026-03-26T21:28:59Z",
     "labels": [
      "Microsoft 365 Copilot"
     ],
     "pinned": false,
     "log": [
-     [
-      "2026-11-18",
-      182
-     ],
      [
       "2026-11-19",
       183
@@ -1313,473 +1317,20 @@
      [
       "2026-11-27",
       200
+     ],
+     [
+      "2026-11-28",
+      201
      ]
     ],
     "first_seen": "2026-10-07T04:02:09Z",
     "gain": 17
    },
    {
-    "full_name": "intellectronica/ruler",
-    "url": "https://github.com/intellectronica/ruler",
-    "description": "Ruler — apply the same rules to all coding agents",
-    "stars": 3002,
-    "language": "TypeScript",
-    "pushed": "2026-11-22T15:30:23Z",
-    "created": "2025-05-20T08:22:59Z",
-    "labels": [
-     "GitHub Copilot"
-    ],
-    "pinned": false,
-    "log": [
-     [
-      "2026-11-18",
-      2986
-     ],
-     [
-      "2026-11-19",
-      2993
-     ],
-     [
-      "2026-11-20",
-      2994
-     ],
-     [
-      "2026-11-21",
-      2997
-     ],
-     [
-      "2026-11-22",
-      2998
-     ],
-     [
-      "2026-11-23",
-      2999
-     ],
-     [
-      "2026-11-24",
-      3000
-     ],
-     [
-      "2026-11-25",
-      2999
-     ],
-     [
-      "2026-11-26",
-      3001
-     ],
-     [
-      "2026-11-27",
-      3002
-     ]
-    ],
-    "first_seen": "2026-10-10T17:20:45Z",
-    "gain": 9
-   },
-   {
-    "full_name": "kesslernity/awesome-microsoft-copilot-prompts",
-    "url": "https://github.com/kesslernity/awesome-microsoft-copilot-prompts",
-    "description": "The definitive Microsoft 365 Copilot prompt library for business teams. 573 prompts for Office apps, Copilot Studio, security operations, and enterprise deployment.",
-    "stars": 595,
-    "language": "",
-    "pushed": "2026-11-20T13:58:44Z",
-    "created": "2026-02-03T18:25:30Z",
-    "labels": [
-     "Copilot Studio"
-    ],
-    "pinned": false,
-    "log": [
-     [
-      "2026-11-18",
-      586
-     ],
-     [
-      "2026-11-19",
-      586
-     ],
-     [
-      "2026-11-20",
-      588
-     ],
-     [
-      "2026-11-21",
-      590
-     ],
-     [
-      "2026-11-22",
-      590
-     ],
-     [
-      "2026-11-23",
-      593
-     ],
-     [
-      "2026-11-24",
-      592
-     ],
-     [
-      "2026-11-25",
-      595
-     ],
-     [
-      "2026-11-26",
-      595
-     ],
-     [
-      "2026-11-27",
-      595
-     ]
-    ],
-    "first_seen": "2026-10-07T04:02:09Z",
-    "gain": 9
-   },
-   {
-    "full_name": "kesslernity/awesome-copilot-studio-agents",
-    "url": "https://github.com/kesslernity/awesome-copilot-studio-agents",
-    "description": "103 paste-ready declarative agents for Microsoft 365 Copilot. No coding. No Azure. Deploy in minutes.",
-    "stars": 564,
-    "language": "",
-    "pushed": "2026-11-20T13:58:46Z",
-    "created": "2026-03-24T11:05:53Z",
-    "labels": [
-     "Copilot Studio",
-     "Microsoft 365 Copilot"
-    ],
-    "pinned": false,
-    "log": [
-     [
-      "2026-11-18",
-      555
-     ],
-     [
-      "2026-11-19",
-      555
-     ],
-     [
-      "2026-11-20",
-      555
-     ],
-     [
-      "2026-11-21",
-      558
-     ],
-     [
-      "2026-11-22",
-      557
-     ],
-     [
-      "2026-11-23",
-      559
-     ],
-     [
-      "2026-11-24",
-      562
-     ],
-     [
-      "2026-11-25",
-      562
-     ],
-     [
-      "2026-11-26",
-      563
-     ],
-     [
-      "2026-11-27",
-      564
-     ]
-    ],
-    "first_seen": "2026-10-07T04:02:09Z",
-    "gain": 9
-   },
-   {
-    "full_name": "gotalab/cc-sdd",
-    "url": "https://github.com/gotalab/cc-sdd",
-    "description": "Turn approved specs into long-running autonomous implementation. A minimal, adaptable SDD harness with Agent Skills for Claude Code, Codex, Cursor, Copilot, Windsurf, OpenCode, Gemini CLI, and Antigravity.",
-    "stars": 3782,
-    "language": "TypeScript",
-    "pushed": "2026-10-22T03:43:11Z",
-    "created": "2025-07-17T04:41:37Z",
-    "labels": [
-     "GitHub Copilot"
-    ],
-    "pinned": false,
-    "log": [
-     [
-      "2026-11-18",
-      3772
-     ],
-     [
-      "2026-11-19",
-      3774
-     ],
-     [
-      "2026-11-20",
-      3774
-     ],
-     [
-      "2026-11-21",
-      3775
-     ],
-     [
-      "2026-11-22",
-      3774
-     ],
-     [
-      "2026-11-23",
-      3775
-     ],
-     [
-      "2026-11-24",
-      3778
-     ],
-     [
-      "2026-11-25",
-      3779
-     ],
-     [
-      "2026-11-26",
-      3781
-     ],
-     [
-      "2026-11-27",
-      3782
-     ]
-    ],
-    "first_seen": "2026-10-07T04:02:09Z",
-    "gain": 8
-   },
-   {
-    "full_name": "microsoft/iq-series",
-    "url": "https://github.com/microsoft/iq-series",
-    "description": "The IQ Series is a hands-on learning experience for Microsoft IQ: Microsoft's unified intelligence layer for the enterprise, spanning Foundry IQ, Work IQ, and Fabric IQ. The series includes video episodes, Jupyter…",
-    "stars": 422,
-    "language": "Jupyter Notebook",
-    "pushed": "2026-11-17T23:39:20Z",
-    "created": "2026-01-26T06:50:19Z",
-    "labels": [
-     "Microsoft 365 Copilot"
-    ],
-    "pinned": false,
-    "log": [
-     [
-      "2026-11-18",
-      414
-     ],
-     [
-      "2026-11-19",
-      414
-     ],
-     [
-      "2026-11-20",
-      415
-     ],
-     [
-      "2026-11-21",
-      415
-     ],
-     [
-      "2026-11-22",
-      415
-     ],
-     [
-      "2026-11-23",
-      415
-     ],
-     [
-      "2026-11-24",
-      415
-     ],
-     [
-      "2026-11-25",
-      419
-     ],
-     [
-      "2026-11-26",
-      420
-     ],
-     [
-      "2026-11-27",
-      422
-     ]
-    ],
-    "first_seen": "2026-10-07T04:02:09Z",
-    "gain": 8
-   },
-   {
-    "full_name": "cristiancastineiras/M365CopilotVSCode",
-    "url": "https://github.com/cristiancastineiras/M365CopilotVSCode",
-    "description": "Bring your Microsoft 365 Copilot subscription into Visual Studio Code as chat models",
-    "stars": 50,
-    "language": "TypeScript",
-    "pushed": "2026-11-23T05:33:19Z",
-    "created": "2026-09-03T17:51:45Z",
-    "labels": [
-     "Microsoft 365 Copilot"
-    ],
-    "pinned": false,
-    "log": [
-     [
-      "2026-11-18",
-      43
-     ],
-     [
-      "2026-11-19",
-      43
-     ],
-     [
-      "2026-11-20",
-      43
-     ],
-     [
-      "2026-11-21",
-      44
-     ],
-     [
-      "2026-11-22",
-      44
-     ],
-     [
-      "2026-11-23",
-      44
-     ],
-     [
-      "2026-11-24",
-      46
-     ],
-     [
-      "2026-11-25",
-      47
-     ],
-     [
-      "2026-11-26",
-      48
-     ],
-     [
-      "2026-11-27",
-      50
-     ]
-    ],
-    "first_seen": "2026-10-07T04:02:09Z",
-    "gain": 7
-   },
-   {
-    "full_name": "kesslernity/awesome-copilot-agent-skills",
-    "url": "https://github.com/kesslernity/awesome-copilot-agent-skills",
-    "description": "137 custom skills for Microsoft 365 Copilot declarative agents (preview): one SKILL.md folder per skill, upload zips, 25 packs of eight with agent instructions, a limits checker. CC BY-SA 4.0.",
-    "stars": 25,
-    "language": "Python",
-    "pushed": "2026-11-05T04:54:23Z",
-    "created": "2026-09-16T20:57:15Z",
-    "labels": [
-     "Microsoft 365 Copilot"
-    ],
-    "pinned": false,
-    "log": [
-     [
-      "2026-11-18",
-      18
-     ],
-     [
-      "2026-11-19",
-      19
-     ],
-     [
-      "2026-11-20",
-      21
-     ],
-     [
-      "2026-11-21",
-      22
-     ],
-     [
-      "2026-11-22",
-      22
-     ],
-     [
-      "2026-11-23",
-      23
-     ],
-     [
-      "2026-11-24",
-      23
-     ],
-     [
-      "2026-11-25",
-      23
-     ],
-     [
-      "2026-11-26",
-      24
-     ],
-     [
-      "2026-11-27",
-      25
-     ]
-    ],
-    "first_seen": "2026-10-07T04:04:23Z",
-    "gain": 6
-   },
-   {
-    "full_name": "kesslernity/awesome-copilot-office-skills",
-    "url": "https://github.com/kesslernity/awesome-copilot-office-skills",
-    "description": "Draw, tidy and check decks and workbooks inside Copilot in PowerPoint and Excel. 27 skills: build diagrams from your content as editable native shapes, strip the AI tone out of slide text, check a deck makes one…",
-    "stars": 15,
-    "language": "Python",
-    "pushed": "2026-10-25T20:46:23Z",
-    "created": "2026-10-24T09:27:22Z",
-    "labels": [
-     "Microsoft 365 Copilot"
-    ],
-    "pinned": false,
-    "log": [
-     [
-      "2026-11-18",
-      8
-     ],
-     [
-      "2026-11-19",
-      9
-     ],
-     [
-      "2026-11-20",
-      9
-     ],
-     [
-      "2026-11-21",
-      11
-     ],
-     [
-      "2026-11-22",
-      11
-     ],
-     [
-      "2026-11-23",
-      12
-     ],
-     [
-      "2026-11-24",
-      13
-     ],
-     [
-      "2026-11-25",
-      13
-     ],
-     [
-      "2026-11-26",
-      13
-     ],
-     [
-      "2026-11-27",
-      15
-     ]
-    ],
-    "first_seen": "2026-11-03T19:28:59Z",
-    "gain": 6
-   },
-   {
     "full_name": "github/CopilotForXcode",
     "url": "https://github.com/github/CopilotForXcode",
     "description": "AI coding assistant for Xcode",
-    "stars": 6404,
+    "stars": 6409,
     "language": "Swift",
     "pushed": "2026-11-16T08:15:55Z",
     "created": "2024-09-19T17:48:15Z",
@@ -1788,10 +1339,6 @@
     ],
     "pinned": false,
     "log": [
-     [
-      "2026-11-18",
-      6400
-     ],
      [
       "2026-11-19",
       6399
@@ -1827,16 +1374,192 @@
      [
       "2026-11-27",
       6404
+     ],
+     [
+      "2026-11-28",
+      6409
      ]
     ],
     "first_seen": "2026-10-07T04:02:09Z",
-    "gain": 5
+    "gain": 11
+   },
+   {
+    "full_name": "intellectronica/ruler",
+    "url": "https://github.com/intellectronica/ruler",
+    "description": "Ruler — apply the same rules to all coding agents",
+    "stars": 3004,
+    "language": "TypeScript",
+    "pushed": "2026-11-22T15:30:23Z",
+    "created": "2025-05-20T08:22:59Z",
+    "labels": [
+     "GitHub Copilot"
+    ],
+    "pinned": false,
+    "log": [
+     [
+      "2026-11-19",
+      2993
+     ],
+     [
+      "2026-11-20",
+      2994
+     ],
+     [
+      "2026-11-21",
+      2997
+     ],
+     [
+      "2026-11-22",
+      2998
+     ],
+     [
+      "2026-11-23",
+      2999
+     ],
+     [
+      "2026-11-24",
+      3000
+     ],
+     [
+      "2026-11-25",
+      2999
+     ],
+     [
+      "2026-11-26",
+      3001
+     ],
+     [
+      "2026-11-27",
+      3002
+     ],
+     [
+      "2026-11-28",
+      3004
+     ]
+    ],
+    "first_seen": "2026-10-10T17:20:45Z",
+    "gain": 10
+   },
+   {
+    "full_name": "gotalab/cc-sdd",
+    "url": "https://github.com/gotalab/cc-sdd",
+    "description": "Turn approved specs into long-running autonomous implementation. A minimal, adaptable SDD harness with Agent Skills for Claude Code, Codex, Cursor, Copilot, Windsurf, OpenCode, Gemini CLI, and Antigravity.",
+    "stars": 3783,
+    "language": "TypeScript",
+    "pushed": "2026-10-22T03:43:11Z",
+    "created": "2025-07-17T04:41:37Z",
+    "labels": [
+     "GitHub Copilot"
+    ],
+    "pinned": false,
+    "log": [
+     [
+      "2026-11-19",
+      3774
+     ],
+     [
+      "2026-11-20",
+      3774
+     ],
+     [
+      "2026-11-21",
+      3775
+     ],
+     [
+      "2026-11-22",
+      3774
+     ],
+     [
+      "2026-11-23",
+      3775
+     ],
+     [
+      "2026-11-24",
+      3778
+     ],
+     [
+      "2026-11-25",
+      3779
+     ],
+     [
+      "2026-11-26",
+      3781
+     ],
+     [
+      "2026-11-27",
+      3782
+     ],
+     [
+      "2026-11-28",
+      3783
+     ]
+    ],
+    "first_seen": "2026-10-07T04:02:09Z",
+    "gain": 9
+   },
+   {
+    "full_name": "kesslernity/awesome-copilot-studio-agents",
+    "url": "https://github.com/kesslernity/awesome-copilot-studio-agents",
+    "description": "103 paste-ready declarative agents for Microsoft 365 Copilot. No coding. No Azure. Deploy in minutes.",
+    "stars": 564,
+    "language": "",
+    "pushed": "2026-11-20T13:58:46Z",
+    "created": "2026-03-24T11:05:53Z",
+    "labels": [
+     "Copilot Studio",
+     "Microsoft 365 Copilot"
+    ],
+    "pinned": false,
+    "log": [
+     [
+      "2026-11-19",
+      555
+     ],
+     [
+      "2026-11-20",
+      555
+     ],
+     [
+      "2026-11-21",
+      558
+     ],
+     [
+      "2026-11-22",
+      557
+     ],
+     [
+      "2026-11-23",
+      559
+     ],
+     [
+      "2026-11-24",
+      562
+     ],
+     [
+      "2026-11-25",
+      562
+     ],
+     [
+      "2026-11-26",
+      563
+     ],
+     [
+      "2026-11-27",
+      564
+     ],
+     [
+      "2026-11-28",
+      564
+     ]
+    ],
+    "first_seen": "2026-10-07T04:02:09Z",
+    "gain": 9
    },
    {
     "full_name": "SeemSeam/claude_codex_bridge",
     "url": "https://github.com/SeemSeam/claude_codex_bridge",
     "description": "Visible multi-agent CLI workspace for mixing Codex, Claude, Gemini, Kimi, Qwen, Cursor, Copilot, Pi, OpenCode, and other AI coding agents",
-    "stars": 3635,
+    "stars": 3637,
     "language": "Python",
     "pushed": "2026-11-25T01:49:18Z",
     "created": "2025-10-25T13:23:08Z",
@@ -1845,10 +1568,6 @@
     ],
     "pinned": false,
     "log": [
-     [
-      "2026-11-18",
-      3632
-     ],
      [
       "2026-11-19",
       3630
@@ -1884,10 +1603,242 @@
      [
       "2026-11-27",
       3635
+     ],
+     [
+      "2026-11-28",
+      3637
      ]
     ],
     "first_seen": "2026-10-07T04:02:09Z",
-    "gain": 5
+    "gain": 7
+   },
+   {
+    "full_name": "kesslernity/awesome-microsoft-copilot-prompts",
+    "url": "https://github.com/kesslernity/awesome-microsoft-copilot-prompts",
+    "description": "The definitive Microsoft 365 Copilot prompt library for business teams. 573 prompts for Office apps, Copilot Studio, security operations, and enterprise deployment.",
+    "stars": 595,
+    "language": "",
+    "pushed": "2026-11-20T13:58:44Z",
+    "created": "2026-02-03T18:25:30Z",
+    "labels": [
+     "Copilot Studio"
+    ],
+    "pinned": false,
+    "log": [
+     [
+      "2026-11-19",
+      586
+     ],
+     [
+      "2026-11-20",
+      588
+     ],
+     [
+      "2026-11-21",
+      590
+     ],
+     [
+      "2026-11-22",
+      590
+     ],
+     [
+      "2026-11-23",
+      593
+     ],
+     [
+      "2026-11-24",
+      592
+     ],
+     [
+      "2026-11-25",
+      595
+     ],
+     [
+      "2026-11-26",
+      595
+     ],
+     [
+      "2026-11-27",
+      595
+     ],
+     [
+      "2026-11-28",
+      595
+     ]
+    ],
+    "first_seen": "2026-10-07T04:02:09Z",
+    "gain": 7
+   },
+   {
+    "full_name": "microsoft/iq-series",
+    "url": "https://github.com/microsoft/iq-series",
+    "description": "The IQ Series is a hands-on learning experience for Microsoft IQ: Microsoft's unified intelligence layer for the enterprise, spanning Foundry IQ, Work IQ, and Fabric IQ. The series includes video episodes, Jupyter…",
+    "stars": 422,
+    "language": "Jupyter Notebook",
+    "pushed": "2026-11-17T23:39:20Z",
+    "created": "2026-01-26T06:50:19Z",
+    "labels": [
+     "Microsoft 365 Copilot"
+    ],
+    "pinned": false,
+    "log": [
+     [
+      "2026-11-19",
+      414
+     ],
+     [
+      "2026-11-20",
+      415
+     ],
+     [
+      "2026-11-21",
+      415
+     ],
+     [
+      "2026-11-22",
+      415
+     ],
+     [
+      "2026-11-23",
+      415
+     ],
+     [
+      "2026-11-24",
+      415
+     ],
+     [
+      "2026-11-25",
+      419
+     ],
+     [
+      "2026-11-26",
+      420
+     ],
+     [
+      "2026-11-27",
+      422
+     ],
+     [
+      "2026-11-28",
+      422
+     ]
+    ],
+    "first_seen": "2026-10-07T04:02:09Z",
+    "gain": 7
+   },
+   {
+    "full_name": "cristiancastineiras/M365CopilotVSCode",
+    "url": "https://github.com/cristiancastineiras/M365CopilotVSCode",
+    "description": "Bring your Microsoft 365 Copilot subscription into Visual Studio Code as chat models",
+    "stars": 50,
+    "language": "TypeScript",
+    "pushed": "2026-11-23T05:33:19Z",
+    "created": "2026-09-03T17:51:45Z",
+    "labels": [
+     "Microsoft 365 Copilot"
+    ],
+    "pinned": false,
+    "log": [
+     [
+      "2026-11-19",
+      43
+     ],
+     [
+      "2026-11-20",
+      43
+     ],
+     [
+      "2026-11-21",
+      44
+     ],
+     [
+      "2026-11-22",
+      44
+     ],
+     [
+      "2026-11-23",
+      44
+     ],
+     [
+      "2026-11-24",
+      46
+     ],
+     [
+      "2026-11-25",
+      47
+     ],
+     [
+      "2026-11-26",
+      48
+     ],
+     [
+      "2026-11-27",
+      50
+     ],
+     [
+      "2026-11-28",
+      50
+     ]
+    ],
+    "first_seen": "2026-10-07T04:02:09Z",
+    "gain": 7
+   },
+   {
+    "full_name": "kesslernity/awesome-copilot-office-skills",
+    "url": "https://github.com/kesslernity/awesome-copilot-office-skills",
+    "description": "Draw, tidy and check decks and workbooks inside Copilot in PowerPoint and Excel. 27 skills: build diagrams from your content as editable native shapes, strip the AI tone out of slide text, check a deck makes one…",
+    "stars": 15,
+    "language": "Python",
+    "pushed": "2026-10-25T20:46:23Z",
+    "created": "2026-10-24T09:27:22Z",
+    "labels": [
+     "Microsoft 365 Copilot"
+    ],
+    "pinned": false,
+    "log": [
+     [
+      "2026-11-19",
+      9
+     ],
+     [
+      "2026-11-20",
+      9
+     ],
+     [
+      "2026-11-21",
+      11
+     ],
+     [
+      "2026-11-22",
+      11
+     ],
+     [
+      "2026-11-23",
+      12
+     ],
+     [
+      "2026-11-24",
+      13
+     ],
+     [
+      "2026-11-25",
+      13
+     ],
+     [
+      "2026-11-26",
+      13
+     ],
+     [
+      "2026-11-27",
+      15
+     ],
+     [
+      "2026-11-28",
+      15
+     ]
+    ],
+    "first_seen": "2026-11-03T19:28:59Z",
+    "gain": 6
    },
    {
     "full_name": "pnp/spfx-copilot-components",
@@ -1895,17 +1846,13 @@
     "description": "Copilot UX Components (SPFx) samples",
     "stars": 49,
     "language": "Astro",
-    "pushed": "2026-11-25T17:42:36Z",
+    "pushed": "2026-11-28T17:18:59Z",
     "created": "2026-06-25T15:35:01Z",
     "labels": [
      "Microsoft 365 Copilot"
     ],
     "pinned": false,
     "log": [
-     [
-      "2026-11-18",
-      45
-     ],
      [
       "2026-11-19",
       45
@@ -1941,9 +1888,70 @@
      [
       "2026-11-27",
       49
+     ],
+     [
+      "2026-11-28",
+      49
      ]
     ],
     "first_seen": "2026-10-07T04:02:09Z",
+    "gain": 4
+   },
+   {
+    "full_name": "kesslernity/awesome-copilot-agent-skills",
+    "url": "https://github.com/kesslernity/awesome-copilot-agent-skills",
+    "description": "137 custom skills for Microsoft 365 Copilot declarative agents (preview): one SKILL.md folder per skill, upload zips, 25 packs of eight with agent instructions, a limits checker. CC BY-SA 4.0.",
+    "stars": 25,
+    "language": "Python",
+    "pushed": "2026-11-05T04:54:23Z",
+    "created": "2026-09-16T20:57:15Z",
+    "labels": [
+     "Microsoft 365 Copilot"
+    ],
+    "pinned": false,
+    "log": [
+     [
+      "2026-11-19",
+      19
+     ],
+     [
+      "2026-11-20",
+      21
+     ],
+     [
+      "2026-11-21",
+      22
+     ],
+     [
+      "2026-11-22",
+      22
+     ],
+     [
+      "2026-11-23",
+      23
+     ],
+     [
+      "2026-11-24",
+      23
+     ],
+     [
+      "2026-11-25",
+      23
+     ],
+     [
+      "2026-11-26",
+      24
+     ],
+     [
+      "2026-11-27",
+      25
+     ],
+     [
+      "2026-11-28",
+      25
+     ]
+    ],
+    "first_seen": "2026-10-07T04:04:23Z",
     "gain": 4
    },
    {
@@ -1960,10 +1968,6 @@
     ],
     "pinned": false,
     "log": [
-     [
-      "2026-11-18",
-      119
-     ],
      [
       "2026-11-19",
       120
@@ -1999,10 +2003,130 @@
      [
       "2026-11-27",
       123
+     ],
+     [
+      "2026-11-28",
+      123
      ]
     ],
     "first_seen": "2026-10-07T04:02:09Z",
     "gain": 3
+   },
+   {
+    "full_name": "microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots",
+    "url": "https://github.com/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots",
+    "description": "DataHub App - for Microsoft Copilot, Agents, Cowork and Autopilots",
+    "stars": 16,
+    "language": "JavaScript",
+    "pushed": "2026-11-25T13:19:39Z",
+    "created": "2026-10-12T11:58:04Z",
+    "labels": [
+     "Copilot Studio",
+     "Microsoft 365 Copilot"
+    ],
+    "pinned": false,
+    "log": [
+     [
+      "2026-11-19",
+      13
+     ],
+     [
+      "2026-11-20",
+      13
+     ],
+     [
+      "2026-11-21",
+      13
+     ],
+     [
+      "2026-11-22",
+      13
+     ],
+     [
+      "2026-11-23",
+      13
+     ],
+     [
+      "2026-11-24",
+      14
+     ],
+     [
+      "2026-11-25",
+      14
+     ],
+     [
+      "2026-11-26",
+      15
+     ],
+     [
+      "2026-11-27",
+      15
+     ],
+     [
+      "2026-11-28",
+      16
+     ]
+    ],
+    "first_seen": "2026-11-06T19:24:04Z",
+    "gain": 3
+   },
+   {
+    "full_name": "microsoft/FastTrack",
+    "url": "https://github.com/microsoft/FastTrack",
+    "description": "Field-tested guides, agents, scripts, and analytics from Microsoft FastTrack to plan, deploy, govern, and measure Microsoft 365 Copilot and Agent 365.",
+    "stars": 233,
+    "language": "HTML",
+    "pushed": "2026-11-28T06:03:29Z",
+    "created": "2018-03-05T14:31:58Z",
+    "labels": [
+     "Copilot Studio",
+     "Microsoft 365 Copilot"
+    ],
+    "pinned": false,
+    "log": [
+     [
+      "2026-11-19",
+      231
+     ],
+     [
+      "2026-11-20",
+      231
+     ],
+     [
+      "2026-11-21",
+      231
+     ],
+     [
+      "2026-11-22",
+      232
+     ],
+     [
+      "2026-11-23",
+      232
+     ],
+     [
+      "2026-11-24",
+      232
+     ],
+     [
+      "2026-11-25",
+      232
+     ],
+     [
+      "2026-11-26",
+      233
+     ],
+     [
+      "2026-11-27",
+      233
+     ],
+     [
+      "2026-11-28",
+      233
+     ]
+    ],
+    "first_seen": "2026-11-17T20:54:38Z",
+    "gain": 2
    },
    {
     "full_name": "kesslernity/awesome-copilot-cowork-skills",
@@ -2017,10 +2141,6 @@
     ],
     "pinned": false,
     "log": [
-     [
-      "2026-11-18",
-      47
-     ],
      [
       "2026-11-19",
       48
@@ -2056,121 +2176,10 @@
      [
       "2026-11-27",
       51
-     ]
-    ],
-    "first_seen": "2026-10-07T04:02:09Z",
-    "gain": 3
-   },
-   {
-    "full_name": "microsoft/FastTrack",
-    "url": "https://github.com/microsoft/FastTrack",
-    "description": "Field-tested guides, agents, scripts, and analytics from Microsoft FastTrack to plan, deploy, govern, and measure Microsoft 365 Copilot and Agent 365.",
-    "stars": 233,
-    "language": "HTML",
-    "pushed": "2026-11-27T14:10:02Z",
-    "created": "2018-03-05T14:31:58Z",
-    "labels": [
-     "Copilot Studio",
-     "Microsoft 365 Copilot"
-    ],
-    "pinned": false,
-    "log": [
-     [
-      "2026-11-18",
-      231
      ],
      [
-      "2026-11-19",
-      231
-     ],
-     [
-      "2026-11-20",
-      231
-     ],
-     [
-      "2026-11-21",
-      231
-     ],
-     [
-      "2026-11-22",
-      232
-     ],
-     [
-      "2026-11-23",
-      232
-     ],
-     [
-      "2026-11-24",
-      232
-     ],
-     [
-      "2026-11-25",
-      232
-     ],
-     [
-      "2026-11-26",
-      233
-     ],
-     [
-      "2026-11-27",
-      233
-     ]
-    ],
-    "first_seen": "2026-11-17T20:54:38Z",
-    "gain": 2
-   },
-   {
-    "full_name": "microsoft/ConsumptionCentral-for-Microsoft-Copilot",
-    "url": "https://github.com/microsoft/ConsumptionCentral-for-Microsoft-Copilot",
-    "description": "One Power BI template for Microsoft Copilot credit consumption and cost - Cowork/Work IQ, Copilot Studio, GitHub Copilot and Azure AI Foundry.",
-    "stars": 36,
-    "language": "TypeScript",
-    "pushed": "2026-11-26T13:23:36Z",
-    "created": "2026-08-09T19:54:55Z",
-    "labels": [
-     "Copilot Studio"
-    ],
-    "pinned": false,
-    "log": [
-     [
-      "2026-11-18",
-      34
-     ],
-     [
-      "2026-11-19",
-      34
-     ],
-     [
-      "2026-11-20",
-      35
-     ],
-     [
-      "2026-11-21",
-      35
-     ],
-     [
-      "2026-11-22",
-      35
-     ],
-     [
-      "2026-11-23",
-      35
-     ],
-     [
-      "2026-11-24",
-      35
-     ],
-     [
-      "2026-11-25",
-      35
-     ],
-     [
-      "2026-11-26",
-      36
-     ],
-     [
-      "2026-11-27",
-      36
+      "2026-11-28",
+      51
      ]
     ],
     "first_seen": "2026-10-07T04:02:09Z",
@@ -2189,10 +2198,6 @@
     ],
     "pinned": false,
     "log": [
-     [
-      "2026-11-18",
-      20
-     ],
      [
       "2026-11-19",
       20
@@ -2228,68 +2233,71 @@
      [
       "2026-11-27",
       22
+     ],
+     [
+      "2026-11-28",
+      22
      ]
     ],
     "first_seen": "2026-11-05T19:56:07Z",
     "gain": 2
    },
    {
-    "full_name": "microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots",
-    "url": "https://github.com/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots",
-    "description": "DataHub App - for Microsoft Copilot, Agents, Cowork and Autopilots",
-    "stars": 15,
-    "language": "JavaScript",
-    "pushed": "2026-11-25T13:19:39Z",
-    "created": "2026-10-12T11:58:04Z",
+    "full_name": "microsoft/ConsumptionCentral-for-Microsoft-Copilot",
+    "url": "https://github.com/microsoft/ConsumptionCentral-for-Microsoft-Copilot",
+    "description": "One Power BI template for Microsoft Copilot credit consumption and cost - Cowork/Work IQ, Copilot Studio, GitHub Copilot and Azure AI Foundry.",
+    "stars": 36,
+    "language": "TypeScript",
+    "pushed": "2026-11-26T13:23:36Z",
+    "created": "2026-08-09T19:54:55Z",
     "labels": [
-     "Copilot Studio",
-     "Microsoft 365 Copilot"
+     "Copilot Studio"
     ],
     "pinned": false,
     "log": [
      [
-      "2026-11-18",
-      13
-     ],
-     [
       "2026-11-19",
-      13
+      34
      ],
      [
       "2026-11-20",
-      13
+      35
      ],
      [
       "2026-11-21",
-      13
+      35
      ],
      [
       "2026-11-22",
-      13
+      35
      ],
      [
       "2026-11-23",
-      13
+      35
      ],
      [
       "2026-11-24",
-      14
+      35
      ],
      [
       "2026-11-25",
-      14
+      35
      ],
      [
       "2026-11-26",
-      15
+      36
      ],
      [
       "2026-11-27",
-      15
+      36
+     ],
+     [
+      "2026-11-28",
+      36
      ]
     ],
-    "first_seen": "2026-11-06T19:24:04Z",
-    "gain": 2
+    "first_seen": "2026-10-07T04:02:09Z",
+    "gain": 1
    },
    {
     "full_name": "timothywarner-org/ab900",
@@ -2306,10 +2314,6 @@
     "pinned": false,
     "log": [
      [
-      "2026-11-18",
-      29
-     ],
-     [
       "2026-11-19",
       29
      ],
@@ -2343,6 +2347,10 @@
      ],
      [
       "2026-11-27",
+      30
+     ],
+     [
+      "2026-11-28",
       30
      ]
     ],
@@ -2362,10 +2370,6 @@
     ],
     "pinned": false,
     "log": [
-     [
-      "2026-11-18",
-      11
-     ],
      [
       "2026-11-19",
       11
@@ -2400,6 +2404,10 @@
      ],
      [
       "2026-11-27",
+      12
+     ],
+     [
+      "2026-11-28",
       12
      ]
     ],
@@ -2442,6 +2450,10 @@
      [
       "2026-11-27",
       7
+     ],
+     [
+      "2026-11-28",
+      7
      ]
     ],
     "first_seen": "2026-11-22T19:38:14Z",
@@ -2471,6 +2483,10 @@
      [
       "2026-11-27",
       5
+     ],
+     [
+      "2026-11-28",
+      5
      ]
     ],
     "first_seen": "2026-11-25T21:40:35Z",
@@ -2489,10 +2505,6 @@
     ],
     "pinned": false,
     "log": [
-     [
-      "2026-11-18",
-      25
-     ],
      [
       "2026-11-19",
       26
@@ -2527,6 +2539,10 @@
      ],
      [
       "2026-11-27",
+      26
+     ],
+     [
+      "2026-11-28",
       26
      ]
     ],
@@ -2547,10 +2563,6 @@
     "pinned": false,
     "log": [
      [
-      "2026-11-18",
-      23
-     ],
-     [
       "2026-11-19",
       23
      ],
@@ -2584,6 +2596,10 @@
      ],
      [
       "2026-11-27",
+      23
+     ],
+     [
+      "2026-11-28",
       23
      ]
     ],
@@ -2604,10 +2620,6 @@
     "pinned": false,
     "log": [
      [
-      "2026-11-18",
-      19
-     ],
-     [
       "2026-11-19",
       19
      ],
@@ -2641,6 +2653,10 @@
      ],
      [
       "2026-11-27",
+      19
+     ],
+     [
+      "2026-11-28",
       19
      ]
     ],
@@ -2687,6 +2703,10 @@
      [
       "2026-11-27",
       14
+     ],
+     [
+      "2026-11-28",
+      14
      ]
     ],
     "first_seen": "2026-11-21T19:14:27Z",
@@ -2705,10 +2725,6 @@
     ],
     "pinned": false,
     "log": [
-     [
-      "2026-11-18",
-      10
-     ],
      [
       "2026-11-19",
       10
@@ -2743,6 +2759,10 @@
      ],
      [
       "2026-11-27",
+      10
+     ],
+     [
+      "2026-11-28",
       10
      ]
     ],
@@ -2763,10 +2783,6 @@
     "pinned": false,
     "log": [
      [
-      "2026-11-18",
-      10
-     ],
-     [
       "2026-11-19",
       10
      ],
@@ -2800,6 +2816,10 @@
      ],
      [
       "2026-11-27",
+      10
+     ],
+     [
+      "2026-11-28",
       10
      ]
     ],
@@ -2812,17 +2832,13 @@
     "description": "A Tampermonkey userscript for exporting M365 Copilot Chat conversations from the Microsoft 365 work/school chat experience as both raw JSON and readable Markdown",
     "stars": 10,
     "language": "JavaScript",
-    "pushed": "2026-11-27T18:12:58Z",
+    "pushed": "2026-11-28T16:54:30Z",
     "created": "2026-05-12T14:48:30Z",
     "labels": [
      "Microsoft 365 Copilot"
     ],
     "pinned": false,
     "log": [
-     [
-      "2026-11-18",
-      9
-     ],
      [
       "2026-11-19",
       10
@@ -2857,6 +2873,10 @@
      ],
      [
       "2026-11-27",
+      10
+     ],
+     [
+      "2026-11-28",
       10
      ]
     ],
@@ -2869,17 +2889,13 @@
     "description": "Governance framework for Microsoft 365 AI agents (Copilot Studio) in regulated financial services",
     "stars": 8,
     "language": "Python",
-    "pushed": "2026-11-27T21:14:18Z",
+    "pushed": "2026-11-27T22:15:41Z",
     "created": "2025-12-15T23:15:15Z",
     "labels": [
      "Copilot Studio"
     ],
     "pinned": false,
     "log": [
-     [
-      "2026-11-18",
-      8
-     ],
      [
       "2026-11-19",
       8
@@ -2914,6 +2930,10 @@
      ],
      [
       "2026-11-27",
+      8
+     ],
+     [
+      "2026-11-28",
       8
      ]
     ],
@@ -2934,10 +2954,6 @@
     "pinned": false,
     "log": [
      [
-      "2026-11-18",
-      8
-     ],
-     [
       "2026-11-19",
       8
      ],
@@ -2972,6 +2988,10 @@
      [
       "2026-11-27",
       8
+     ],
+     [
+      "2026-11-28",
+      8
      ]
     ],
     "first_seen": "2026-11-03T19:28:59Z",
@@ -2983,7 +3003,7 @@
     "description": "A Chromium extension for exporting M365 Copilot Chat conversations from the Microsoft 365 work/school chat experience as both raw JSON and readable Markdown.",
     "stars": 7,
     "language": "JavaScript",
-    "pushed": "2026-11-26T18:21:14Z",
+    "pushed": "2026-11-28T16:47:42Z",
     "created": "2026-05-12T14:50:42Z",
     "labels": [
      "Microsoft 365 Copilot"
@@ -3025,6 +3045,10 @@
      [
       "2026-11-27",
       7
+     ],
+     [
+      "2026-11-28",
+      7
      ]
     ],
     "first_seen": "2026-11-19T20:35:42Z",
@@ -3043,10 +3067,6 @@
     ],
     "pinned": false,
     "log": [
-     [
-      "2026-11-18",
-      5
-     ],
      [
       "2026-11-19",
       5
@@ -3082,6 +3102,10 @@
      [
       "2026-11-27",
       5
+     ],
+     [
+      "2026-11-28",
+      5
      ]
     ],
     "first_seen": "2026-11-10T19:43:30Z",
@@ -3090,7 +3114,7 @@
   ]
  },
  "upcoming": {
-  "checked": "2026-11-27T21:16:08Z",
+  "checked": "2026-11-28T20:00:15Z",
   "error": "",
   "rows": [
    {
@@ -8420,7 +8444,7 @@
    "ok": true,
    "error": "",
    "new": 0,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 25
   },
@@ -8434,7 +8458,7 @@
    "ok": true,
    "error": "",
    "new": 1,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 2
   },
@@ -8448,7 +8472,7 @@
    "ok": true,
    "error": "",
    "new": 7,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 16
   },
@@ -8462,7 +8486,7 @@
    "ok": true,
    "error": "",
    "new": 3,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 18
   },
@@ -8475,8 +8499,8 @@
    "type": "rss",
    "ok": true,
    "error": "",
-   "new": 4,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "new": 2,
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 8
   },
@@ -8490,7 +8514,7 @@
    "ok": true,
    "error": "",
    "new": 0,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 68
   },
@@ -8504,7 +8528,7 @@
    "ok": true,
    "error": "",
    "new": 3,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 7
   },
@@ -8518,7 +8542,7 @@
    "ok": true,
    "error": "",
    "new": 0,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 5
   },
@@ -8532,7 +8556,7 @@
    "ok": true,
    "error": "",
    "new": 4,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 4
   },
@@ -8546,7 +8570,7 @@
    "ok": true,
    "error": "",
    "new": 0,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 1
   },
@@ -8559,8 +8583,8 @@
    "type": "rss",
    "ok": true,
    "error": "",
-   "new": 60,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "new": 58,
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 107
   },
@@ -8574,7 +8598,7 @@
    "ok": true,
    "error": "",
    "new": 39,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 36
   },
@@ -8588,7 +8612,7 @@
    "ok": true,
    "error": "",
    "new": 13,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 11
   },
@@ -8602,7 +8626,7 @@
    "ok": true,
    "error": "",
    "new": 0,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 0
   },
@@ -8616,7 +8640,7 @@
    "ok": true,
    "error": "",
    "new": 5,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 1
   },
@@ -8630,7 +8654,7 @@
    "ok": true,
    "error": "",
    "new": 10,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 5
   },
@@ -8644,7 +8668,7 @@
    "ok": true,
    "error": "",
    "new": 11,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 1
   },
@@ -8658,7 +8682,7 @@
    "ok": true,
    "error": "",
    "new": 1,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 1
   },
@@ -8672,7 +8696,7 @@
    "ok": true,
    "error": "",
    "new": 15,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 4
   },
@@ -8686,7 +8710,7 @@
    "ok": true,
    "error": "",
    "new": 0,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 0
   },
@@ -8700,7 +8724,7 @@
    "ok": true,
    "error": "",
    "new": 0,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 21
   },
@@ -8714,7 +8738,7 @@
    "ok": true,
    "error": "",
    "new": 0,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 0
   },
@@ -8728,7 +8752,7 @@
    "ok": true,
    "error": "",
    "new": 4,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 13
   },
@@ -8741,8 +8765,8 @@
    "type": "rss",
    "ok": true,
    "error": "",
-   "new": 53,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "new": 56,
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 93
   },
@@ -8756,7 +8780,7 @@
    "ok": true,
    "error": "",
    "new": 0,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 24
   },
@@ -8770,7 +8794,7 @@
    "ok": true,
    "error": "",
    "new": 0,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 61
   },
@@ -8784,7 +8808,7 @@
    "ok": true,
    "error": "",
    "new": 11,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 22
   },
@@ -8797,8 +8821,8 @@
    "type": "rss",
    "ok": true,
    "error": "",
-   "new": 1,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "new": 0,
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 42
   },
@@ -8812,7 +8836,7 @@
    "ok": true,
    "error": "",
    "new": 0,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 8
   },
@@ -8826,7 +8850,7 @@
    "ok": true,
    "error": "",
    "new": 0,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 0
   },
@@ -8840,7 +8864,7 @@
    "ok": true,
    "error": "",
    "new": 0,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 10
   },
@@ -8853,8 +8877,8 @@
    "type": "rss",
    "ok": true,
    "error": "",
-   "new": 5,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "new": 6,
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 5
   },
@@ -8868,7 +8892,7 @@
    "ok": true,
    "error": "",
    "new": 0,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 29
   },
@@ -8882,7 +8906,7 @@
    "ok": true,
    "error": "",
    "new": 0,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 24
   },
@@ -8896,7 +8920,7 @@
    "ok": true,
    "error": "",
    "new": 0,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 58
   },
@@ -8910,7 +8934,7 @@
    "ok": true,
    "error": "",
    "new": 2,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 4
   },
@@ -8923,8 +8947,8 @@
    "type": "rss",
    "ok": true,
    "error": "",
-   "new": 1,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "new": 0,
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 75
   },
@@ -8938,7 +8962,7 @@
    "ok": true,
    "error": "",
    "new": 0,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 14
   },
@@ -8951,8 +8975,8 @@
    "type": "rss",
    "ok": true,
    "error": "",
-   "new": 3,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "new": 0,
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 92
   },
@@ -8965,8 +8989,8 @@
    "type": "rss",
    "ok": true,
    "error": "",
-   "new": 5,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "new": 1,
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 218
   },
@@ -8979,8 +9003,8 @@
    "type": "rss",
    "ok": true,
    "error": "",
-   "new": 5,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "new": 1,
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "",
    "count": 195
   },
@@ -8994,7 +9018,7 @@
    "ok": true,
    "error": "",
    "new": 0,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "UCc3pNIRzIZ8ynI38GO6H01Q",
    "count": 24
   },
@@ -9007,10 +9031,10 @@
    "type": "youtube",
    "ok": true,
    "error": "",
-   "new": 1,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "new": 2,
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "UCJ9905MRHxwLZ2jeNQGIWxA",
-   "count": 29
+   "count": 30
   },
   {
    "id": "yt-copilot-studio",
@@ -9022,7 +9046,7 @@
    "ok": true,
    "error": "",
    "new": 1,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "UCn8PsBlVsGUt8J3tZCKsMPA",
    "count": 6
   },
@@ -9036,7 +9060,7 @@
    "ok": true,
    "error": "",
    "new": 0,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "UC4s3tv0Qq_OSUBfR735Jc6A",
    "count": 13
   },
@@ -9050,7 +9074,7 @@
    "ok": true,
    "error": "",
    "new": 0,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "UCsMica-v34Irf9KVTh6xx-g",
    "count": 38
   },
@@ -9063,8 +9087,8 @@
    "type": "youtube",
    "ok": true,
    "error": "",
-   "new": 1,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "new": 0,
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
    "count": 52
   },
@@ -9078,12 +9102,88 @@
    "ok": true,
    "error": "",
    "new": 0,
-   "last_ok": "2026-11-27T21:16:08Z",
+   "last_ok": "2026-11-28T20:00:15Z",
    "channel_id": "UCFtEEv80fQVKkD4h1PF-Xqw",
-   "count": 10
+   "count": 9
   }
  ],
  "items": [
+  {
+   "id": "259243c742ec",
+   "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+   "title": "College Board confirms data breach after unauthorized password changes",
+   "published": "2026-11-28T17:45:59Z",
+   "first_seen": "2026-11-28T20:00:15Z",
+   "source": "bleepingcomputer",
+   "group": "security",
+   "company": "BleepingComputer",
+   "kind": "post",
+   "topics": [
+    "incidents"
+   ],
+   "status": "",
+   "excerpt": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+   "summary": "",
+   "relevance": "",
+   "competes_with": []
+  },
+  {
+   "id": "eed4664799d4",
+   "url": "https://www.youtube.com/shorts/UbKwSlweTho",
+   "title": "Copilot Code: Turn Your Idea Into an App",
+   "published": "2026-11-28T16:15:07Z",
+   "first_seen": "2026-11-28T20:00:15Z",
+   "source": "yt-mechanics",
+   "group": "video",
+   "company": "Microsoft Mechanics",
+   "kind": "video",
+   "topics": [
+    "copilot"
+   ],
+   "status": "",
+   "excerpt": "Have an idea for a dashboard, tracker, or app but no way to build it? Copilot Code in Microsoft Copilot takes a plain-language description and builds an interactive app. It pulls the information you specify from your work data while respecting your company policies, with no coding required. ▶ Full video: https://youtu.be/b5ZSPULTrz8 ▶ Learn more: https://aka.ms/CopilotCodeDocs #Shorts #CopilotCode #MicrosoftCopilot…",
+   "summary": "",
+   "relevance": "",
+   "competes_with": []
+  },
+  {
+   "id": "ed56aac972a3",
+   "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+   "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+   "published": "2026-11-28T08:08:11Z",
+   "first_seen": "2026-11-28T20:00:15Z",
+   "source": "thehackernews",
+   "group": "security",
+   "company": "The Hacker News",
+   "kind": "post",
+   "topics": [
+    "incidents"
+   ],
+   "status": "",
+   "excerpt": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email",
+   "summary": "",
+   "relevance": "",
+   "competes_with": []
+  },
+  {
+   "id": "59007a09e9d9",
+   "url": "https://www.youtube.com/shorts/-s4sFbPEWSc",
+   "title": "Copilot Code What-If Sliders Demo",
+   "published": "2026-11-28T03:45:21Z",
+   "first_seen": "2026-11-28T20:00:15Z",
+   "source": "yt-mechanics",
+   "group": "video",
+   "company": "Microsoft Mechanics",
+   "kind": "video",
+   "topics": [
+    "copilot"
+   ],
+   "status": "",
+   "excerpt": "Which market returns more as marketing spend goes up? This Copilot Code dashboard puts the whole market portfolio on one screen, and its what-if sliders update top-line numbers, map color coding, and revenue uplift per million rankings as investment changes. Adding spend in the United States doesn't pay off, so the slider goes back to where it started. ▶ Full video: https://youtu.be/b5ZSPULTrz8 ▶ Learn more…",
+   "summary": "",
+   "relevance": "",
+   "competes_with": []
+  },
   {
    "id": "c33ac200edb1",
    "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
@@ -36716,83 +36816,6 @@
    "topics": [],
    "status": "",
    "excerpt": "https://aka.ms/foundry-portal https://aka.ms/InsideMicrosoftFoundryPlaylist A smart model without the right context still gives the wrong answer. See how Microsoft IQ connects your agent to business data, retrieves relevant context at runtime, and grounds each response in the information that matters. 0:00 - Connect Agents to Enterprise Context 1:09 - Explore Web IQ 1:45 - Ground Responses with Foundry IQ 2:51…",
-   "summary": "",
-   "relevance": "",
-   "competes_with": []
-  },
-  {
-   "id": "ec14eeb066a7",
-   "url": "https://thehackernews.com/2026/10/fake-chatgpt-gemini-and-claude-ad.html",
-   "title": "Fake ChatGPT, Gemini, and Claude Ad Portals Capture Credentials and MFA Codes",
-   "published": "2026-10-06T18:38:55Z",
-   "first_seen": "2026-10-07T03:19:11Z",
-   "source": "thehackernews",
-   "group": "security",
-   "company": "The Hacker News",
-   "kind": "post",
-   "topics": [
-    "ai-threats"
-   ],
-   "status": "",
-   "excerpt": "Cybersecurity researchers have disclosed details of a \"human-operated phishing platform\" that impersonates advertising products for artificial intelligence (AI) chatbots like Google Gemini, Anthropic Claude, OpenAI ChatGPT, Perplexity, Meta Muse, and Manus. The products, which claim to offer campaign optimization, spend audits, and business-account connections, are designed with one goal in",
-   "summary": "",
-   "relevance": "",
-   "competes_with": []
-  },
-  {
-   "id": "1c28564b4251",
-   "url": "https://www.youtube.com/shorts/BKXRNfvlw50",
-   "title": "Build an AI Agent From One Prompt",
-   "published": "2026-10-06T18:15:21Z",
-   "first_seen": "2026-10-07T16:05:29Z",
-   "source": "yt-mechanics",
-   "group": "video",
-   "company": "Microsoft Mechanics",
-   "kind": "video",
-   "topics": [
-    "copilot",
-    "copilotstudio"
-   ],
-   "status": "",
-   "excerpt": "What if building an AI agent started with a description? In Copilot Studio, describe a Bid Evaluation Agent, including the requirements, the logic, and the live data source. It reasons over your prompt, maps its build steps, and creates reusable skills for requirement coverage and evidence verification that you can reuse across other agents. ▶ Full video: https://youtu.be/k4V44dn_TQo ▶ Get started…",
-   "summary": "",
-   "relevance": "",
-   "competes_with": []
-  },
-  {
-   "id": "462de0e933ca",
-   "url": "https://www.bleepingcomputer.com/news/security/asos-confirms-data-breach-after-hacked-in-app-notifications/",
-   "title": "ASOS confirms data breach after “HACKED” in-app notifications",
-   "published": "2026-10-06T16:33:54Z",
-   "first_seen": "2026-10-07T03:19:11Z",
-   "source": "bleepingcomputer",
-   "group": "security",
-   "company": "BleepingComputer",
-   "kind": "post",
-   "topics": [
-    "incidents"
-   ],
-   "status": "",
-   "excerpt": "UK fashion retailer ASOS confirmed a data breach Tuesday after hackers sent unauthorized push notifications through its mobile app while claiming to have stolen customer data from the company's Snowflake environment. [...]",
-   "summary": "",
-   "relevance": "",
-   "competes_with": []
-  },
-  {
-   "id": "a45ff66309cb",
-   "url": "https://www.youtube.com/watch?v=4mjXPWPkWo8",
-   "title": "How this data scientist is using AI to help 130,000 AT&T employees",
-   "published": "2026-10-06T16:30:18Z",
-   "first_seen": "2026-10-07T16:05:29Z",
-   "source": "yt-microsoft",
-   "group": "video",
-   "company": "Microsoft",
-   "kind": "video",
-   "topics": [
-    "githubcopilot"
-   ],
-   "status": "",
-   "excerpt": "@ATT data scientist Natalie Gilbert found a way to turn her drive to help people into work that can reach thousands. See how @GitHub Copilot helps her review code and catch errors, giving her more time to focus on understanding the people she’s building for. Learn more: https://msft.it/6000aWttq ***",
    "summary": "",
    "relevance": "",
    "competes_with": []
