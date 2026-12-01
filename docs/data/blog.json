@@ -1,7 +1,32 @@
 {
- "generated": "2026-11-20T20:41:33+00:00",
+ "generated": "2026-12-01T03:05:03+00:00",
  "repo": "chadmcox/Copilot",
  "posts": [
+  {
+   "title": "Introducing Set up the Microsoft MCP Server for IT Admins",
+   "summary": "One script that registers the Entra app the Microsoft MCP Server for IT Admins needs and grants the read-only Graph permissions for each solution below. Replaces the old Enterprise MCP setup.",
+   "purpose": "One script that registers the Entra app the Microsoft MCP Server for IT Admins needs and grants the read-only Graph permissions for each solution below. Replaces the old Enterprise MCP setup",
+   "audience": "",
+   "needs": [
+    "Microsoft Graph PowerShell (Microsoft.Graph.Authentication module)",
+    "PowerShell 7",
+    "Microsoft 365 Copilot with Copilot Cowork, if you run it there instead of PowerShell",
+    "Microsoft Graph permissions: AccessReview.Read.All, Application.Read.All, Application.ReadWrite.All, AuditLog.Read.All, DelegatedPermissionGrant.Read.All, DelegatedPermissionGrant.ReadWrite.All, DirectoryRecommendations.Read.All, Domain.Read.All and 18 more"
+   ],
+   "gets": [
+    "An app (client ID) for VS Code, the Copilot CLI, Claude or Cowork"
+   ],
+   "linkedin": "New in my Copilot repo: Set up the Microsoft MCP Server for IT Admins.\n\nOne script that registers the Entra app the Microsoft MCP Server for IT Admins needs and grants the read-only Graph permissions for each solution below. Replaces the old Enterprise MCP setup.\n\nYou'll need:\n• Microsoft Graph PowerShell (Microsoft.Graph.Authentication module)\n• PowerShell 7\n• Microsoft 365 Copilot with Copilot Cowork, if you run it there instead of PowerShell\n• Microsoft Graph permissions: AccessReview.Read.All, Application.Read.All, Application.ReadWrite.All, AuditLog.Read.All, DelegatedPermissionGrant.Read.All, DelegatedPermissionGrant.ReadWrite.All, DirectoryRecommendations.Read.All, Domain.Read.All and 18 more\n\nWhat you get: An app (client ID) for VS Code, the Copilot CLI, Claude or Cowork\n\nRead more: https://chadmcox.github.io/Second-Brain/blog/mcp-admin-server-setup.html\nThe project: https://github.com/chadmcox/Copilot/tree/main/MCP%20Admin%20Server%20Setup\n\n#MicrosoftCopilot #CopilotCowork #Microsoft365 #AIagents",
+   "slug": "mcp-admin-server-setup",
+   "folder": "MCP Admin Server Setup",
+   "source": "https://github.com/chadmcox/Copilot/tree/main/MCP%20Admin%20Server%20Setup",
+   "page": "blog/mcp-admin-server-setup.html",
+   "date": "2026-12-01T03:05:03+00:00",
+   "updated": "2026-12-01T03:05:03+00:00",
+   "ai": false,
+   "readme_hash": "a303d045484e6651",
+   "readme_changed": false
+  },
   {
    "title": "Introducing Copilot AI SME Skill",
    "summary": "A skill that answers Copilot, Cowork, Autopilot, Copilot Studio, agent governance and Copilot FinOps questions, checked against Microsoft Learn, the Copilot Roadmap and official blogs, and maps agents to CISA, NIST…",
@@ -46,7 +71,7 @@
    "updated": "2026-11-20T20:41:33+00:00",
    "ai": false,
    "readme_hash": "0617763c1badce09",
-   "readme_changed": false
+   "readme_changed": true
   },
   {
    "title": "I Hate Documenting Environment Settings, So I Let Copilot Cowork Do It",

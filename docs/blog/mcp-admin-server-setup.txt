@@ -1,0 +1,16 @@
+New in my Copilot repo: Set up the Microsoft MCP Server for IT Admins.
+
+One script that registers the Entra app the Microsoft MCP Server for IT Admins needs and grants the read-only Graph permissions for each solution below. Replaces the old Enterprise MCP setup.
+
+You'll need:
+• Microsoft Graph PowerShell (Microsoft.Graph.Authentication module)
+• PowerShell 7
+• Microsoft 365 Copilot with Copilot Cowork, if you run it there instead of PowerShell
+• Microsoft Graph permissions: AccessReview.Read.All, Application.Read.All, Application.ReadWrite.All, AuditLog.Read.All, DelegatedPermissionGrant.Read.All, DelegatedPermissionGrant.ReadWrite.All, DirectoryRecommendations.Read.All, Domain.Read.All and 18 more
+
+What you get: An app (client ID) for VS Code, the Copilot CLI, Claude or Cowork
+
+Read more: https://chadmcox.github.io/Second-Brain/blog/mcp-admin-server-setup.html
+The project: https://github.com/chadmcox/Copilot/tree/main/MCP%20Admin%20Server%20Setup
+
+#MicrosoftCopilot #CopilotCowork #Microsoft365 #AIagents
