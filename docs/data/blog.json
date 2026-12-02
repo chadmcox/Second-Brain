@@ -1,7 +1,27 @@
 {
- "generated": "2026-12-01T03:05:03+00:00",
+ "generated": "2026-12-02T11:16:15+00:00",
  "repo": "chadmcox/Copilot",
  "posts": [
+  {
+   "title": "Introducing Work IQ",
+   "summary": "What Work IQ is, how it brings Dynamics 365 and Dataverse data into Copilot without a Copilot connector, every admin setting, and how to set up the Work IQ MCP server in GitHub Copilot and Claude.",
+   "purpose": "A guide for Microsoft 365 and Power Platform admins and makers. It explains what Work IQ is, how it brings Dynamics 365 and Dataverse data into Copilot without a Copilot connector, every admin setting you have to configure, and how to connect the Work IQ MCP server to GitHub Copilot and Claude.\n\nDo the pages in order. Page 2 must be done before pages 3 and 4 work.",
+   "audience": "",
+   "needs": [],
+   "gets": [
+    "A setup checklist by admin center and role, MCP steps for the Copilot CLI, VS Code, Claude Code and Claude Desktop, and troubleshooting"
+   ],
+   "linkedin": "New in my Copilot repo: Work IQ.\n\nWhat Work IQ is, how it brings Dynamics 365 and Dataverse data into Copilot without a Copilot connector, every admin setting, and how to set up the Work IQ MCP server in GitHub Copilot and Claude.\n\nA guide for Microsoft 365 and Power Platform admins and makers. It explains what Work IQ is, how it brings Dynamics 365 and Dataverse data into Copilot without a Copilot connector, every admin setting you have to configure, and how to connect the Work IQ MCP server to GitHub Copilot and Claude.\n\nDo the pages in order. Page 2 must be done before pages 3 and 4 work.\n\nWhat you get: A setup checklist by admin center and role, MCP steps for the Copilot CLI, VS Code, Claude Code and Claude Desktop, and troubleshooting\n\nRead more: https://chadmcox.github.io/Second-Brain/blog/work-iq.html\nThe project: https://github.com/chadmcox/Copilot/tree/main/Work%20IQ\n\n#MicrosoftCopilot #CopilotCowork #Microsoft365 #AIagents",
+   "slug": "work-iq",
+   "folder": "Work IQ",
+   "source": "https://github.com/chadmcox/Copilot/tree/main/Work%20IQ",
+   "page": "blog/work-iq.html",
+   "date": "2026-12-02T11:16:15+00:00",
+   "updated": "2026-12-02T11:16:15+00:00",
+   "ai": false,
+   "readme_hash": "e39475a0e32444fa",
+   "readme_changed": false
+  },
   {
    "title": "Introducing Set up the Microsoft MCP Server for IT Admins",
    "summary": "One script that registers the Entra app the Microsoft MCP Server for IT Admins needs and grants the read-only Graph permissions for each solution below. Replaces the old Enterprise MCP setup.",
