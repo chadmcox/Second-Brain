@@ -1,7 +1,30 @@
 {
- "generated": "2026-12-02T11:16:15+00:00",
+ "generated": "2026-12-04T21:09:22+00:00",
  "repo": "chadmcox/Copilot",
  "posts": [
+  {
+   "title": "Introducing Roadmap and Message Center",
+   "summary": "How to get Microsoft's roadmap and your message center. Reports for Microsoft as a whole, Copilot, Cowork and Autopilot, Entra, Defender, Exchange Online, SharePoint, Dynamics 365, AI FinOps and Observability. Copilot…",
+   "purpose": "How to get Microsoft's roadmap and your tenant's message center, and turn them into what you have to do and what is coming. Read-only.\n\nTo look by hand: the message center is in the Microsoft 365 admin center, and the roadmap is on microsoft.com.",
+   "audience": "",
+   "needs": [
+    "PowerShell 7",
+    "Microsoft 365 Copilot with Copilot Cowork, if you run it there instead of PowerShell"
+   ],
+   "gets": [
+    "Admin actions first, then coming features, each listed once"
+   ],
+   "linkedin": "New in my Copilot repo: Roadmap and Message Center.\n\nHow to get Microsoft's roadmap and your message center. Reports for Microsoft as a whole, Copilot, Cowork and Autopilot, Entra, Defender, Exchange Online, SharePoint, Dynamics 365, AI FinOps and Observability. Copilot…\n\nHow to get Microsoft's roadmap and your tenant's message center, and turn them into what you have to do and what is coming. Read-only.\n\nTo look by hand: the message center is in the Microsoft 365 admin center, and the roadmap is on microsoft.com.\n\nYou'll need:\n• PowerShell 7\n• Microsoft 365 Copilot with Copilot Cowork, if you run it there instead of PowerShell\n\nWhat you get: Admin actions first, then coming features, each listed once\n\nRead more: https://chadmcox.github.io/Second-Brain/blog/roadmap-and-message-center.html\nThe project: https://github.com/chadmcox/Copilot/tree/main/Roadmap%20and%20Message%20Center\n\n#MicrosoftCopilot #CopilotCowork #Microsoft365 #AIagents",
+   "slug": "roadmap-and-message-center",
+   "folder": "Roadmap and Message Center",
+   "source": "https://github.com/chadmcox/Copilot/tree/main/Roadmap%20and%20Message%20Center",
+   "page": "blog/roadmap-and-message-center.html",
+   "date": "2026-12-04T21:09:22+00:00",
+   "updated": "2026-12-04T21:09:22+00:00",
+   "ai": false,
+   "readme_hash": "5f3c7175c399ff85",
+   "readme_changed": false
+  },
   {
    "title": "Introducing Work IQ",
    "summary": "What Work IQ is, how it brings Dynamics 365 and Dataverse data into Copilot without a Copilot connector, every admin setting, and how to set up the Work IQ MCP server in GitHub Copilot and Claude.",
@@ -45,7 +68,7 @@
    "updated": "2026-12-01T03:05:03+00:00",
    "ai": false,
    "readme_hash": "a303d045484e6651",
-   "readme_changed": false
+   "readme_changed": true
   },
   {
    "title": "Introducing Copilot AI SME Skill",
