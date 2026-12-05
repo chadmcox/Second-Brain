@@ -4,7 +4,119 @@
     <title>Copilot &amp; Agent Watch</title>
     <link>https://chadmcox.github.io/Second-Brain/</link>
     <description>Microsoft Copilot, agent, Entra and Defender updates plus competitor moves, in one feed.</description>
-    <lastBuildDate>Fri, 04 Dec 2026 20:49:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 20:28:48 +0000</lastBuildDate>
+    <item>
+      <title>[BleepingComputer] Anthropic, OpenAI confirm flaws in cryptography securing the internet</title>
+      <link>https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/</link>
+      <guid isPermaLink="false">9b8de0da4a23</guid>
+      <pubDate>Sat, 05 Dec 2026 19:29:11 +0000</pubDate>
+      <description>Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]</description>
+      <category>ai-threats</category>
+    </item>
+    <item>
+      <title>[The Hacker News] OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing</title>
+      <link>https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html</link>
+      <guid isPermaLink="false">50afcaf81d82</guid>
+      <pubDate>Sat, 05 Dec 2026 18:12:30 +0000</pubDate>
+      <description>Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. "The weaknesses are in the underlying mathematics and have always existed," the companies said. According to</description>
+      <category>ai-threats</category>
+    </item>
+    <item>
+      <title>[The Hacker News] FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure</title>
+      <link>https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html</link>
+      <guid isPermaLink="false">adfec11ac3ac</guid>
+      <pubDate>Sat, 05 Dec 2026 17:28:53 +0000</pubDate>
+      <description>Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.</description>
+      <category>ai-threats</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] GL.iNet admits using reverse shells on routers during breach response</title>
+      <link>https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/</link>
+      <guid isPermaLink="false">3a40f2d15c4d</guid>
+      <pubDate>Sat, 05 Dec 2026 15:05:15 +0000</pubDate>
+      <description>GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Hacker News] The State of Cybersecurity in the Age of AI</title>
+      <link>https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html</link>
+      <guid isPermaLink="false">615036abdf2c</guid>
+      <pubDate>Sat, 05 Dec 2026 11:16:48 +0000</pubDate>
+      <description>Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations</description>
+      <category>ai-threats</category>
+    </item>
+    <item>
+      <title>[The Hacker News] Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks</title>
+      <link>https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html</link>
+      <guid isPermaLink="false">d4d78b40951e</guid>
+      <pubDate>Sat, 05 Dec 2026 11:04:59 +0000</pubDate>
+      <description>The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Hacker News] CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation</title>
+      <link>https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html</link>
+      <guid isPermaLink="false">a1ce6eda0fee</guid>
+      <pubDate>Sat, 05 Dec 2026 05:51:09 +0000</pubDate>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[Anthropic] Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
+      <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
+      <guid isPermaLink="false">e60e38ec0b08</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</description>
+    </item>
+    <item>
+      <title>[Microsoft] Billing contact email verification is now available</title>
+      <link>https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/</link>
+      <guid isPermaLink="false">72ffffecef72</guid>
+      <pubDate>Fri, 04 Dec 2026 23:13:59 +0000</pubDate>
+      <description>Billing email verification is now available as an additional guardrail for organizations and enterprise accounts. It helps confirm access to billing contact email addresses and gives admins visibilit…</description>
+      <category>githubcopilot</category>
+    </item>
+    <item>
+      <title>[Microsoft] New GitHub Apps and OAuth apps require expiring user tokens</title>
+      <link>https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/</link>
+      <guid isPermaLink="false">61748177362d</guid>
+      <pubDate>Fri, 04 Dec 2026 22:59:55 +0000</pubDate>
+      <description>Starting January 5, 2027, newly registered GitHub Apps and OAuth apps support only expiring user access tokens. Tokens issued before then aren't affected.</description>
+      <category>githubcopilot</category>
+    </item>
+    <item>
+      <title>[Microsoft] Copilot usage metrics API adds user pull request activity</title>
+      <link>https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/</link>
+      <guid isPermaLink="false">f893089fc8a5</guid>
+      <pubDate>Fri, 04 Dec 2026 22:38:42 +0000</pubDate>
+      <description>The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row includes a pull_requests object showing how…</description>
+      <category>copilot</category>
+      <category>githubcopilot</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] G.SKILL website hacked to distribute malware in software downloads</title>
+      <link>https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/</link>
+      <guid isPermaLink="false">524e2ebfc037</guid>
+      <pubDate>Fri, 04 Dec 2026 21:56:42 +0000</pubDate>
+      <description>The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Record] American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days</title>
+      <link>https://therecord.media/american-bar-extended-website-outage-ai-attacks</link>
+      <guid isPermaLink="false">bad1ff8f8e4f</guid>
+      <pubDate>Fri, 04 Dec 2026 21:00:00 +0000</pubDate>
+      <description>The ABA said its website has been subject to 'a high volume of AI-powered malicious activity" since November 24, and has no time frame for restoration.</description>
+      <category>ai-threats</category>
+    </item>
+    <item>
+      <title>[Microsoft] GitHub Copilot in VS Code, November 2026 releases</title>
+      <link>https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/</link>
+      <guid isPermaLink="false">171e9c3c3280</guid>
+      <pubDate>Fri, 04 Dec 2026 20:53:47 +0000</pubDate>
+      <description>This changelog highlights key updates from VS Code v1.145, v1.146, v1.147, and v1.148, shipped throughout November 2026.</description>
+      <category>githubcopilot</category>
+    </item>
     <item>
       <title>[Microsoft] Repository code coverage view is now in public preview</title>
       <link>https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/</link>
@@ -177,6 +289,13 @@
       <guid isPermaLink="false">dbb2285f26a4</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <description />
+    </item>
+    <item>
+      <title>[OpenAI] Sierra completes 3 months of work in 2 days with Codex</title>
+      <link>https://openai.com/business/customer-stories/sierra-internal-ai-codex</link>
+      <guid isPermaLink="false">6c7d117aaa8b</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.</description>
     </item>
     <item>
       <title>[NVIDIA] NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’</title>
@@ -508,120 +627,6 @@
       <pubDate>Wed, 02 Dec 2026 19:28:48 +0000</pubDate>
       <description>Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]</description>
       <category>incidents</category>
-    </item>
-    <item>
-      <title>[Microsoft] How do you build securely when AI is writing more of the code?</title>
-      <link>https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/</link>
-      <guid isPermaLink="false">ed47d5ee052b</guid>
-      <pubDate>Wed, 02 Dec 2026 18:30:34 +0000</pubDate>
-      <description>AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.</description>
-      <category>githubcopilot</category>
-    </item>
-    <item>
-      <title>[The Record] Accenture, Foxconn confirm breaches after ransomware groups claim attacks</title>
-      <link>https://therecord.media/accenture-foxconn-ransomware-cyber</link>
-      <guid isPermaLink="false">1264dbf91ab3</guid>
-      <pubDate>Wed, 02 Dec 2026 18:30:00 +0000</pubDate>
-      <description>The technology companies Foxconn and Accenture each confirmed separate cybersecurity breaches following claims made by two ransomware gangs about stolen data.</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[Microsoft] Per-model token breakdown in the AI usage REST API</title>
-      <link>https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/</link>
-      <guid isPermaLink="false">bc7498725b66</guid>
-      <pubDate>Wed, 02 Dec 2026 18:22:05 +0000</pubDate>
-      <description>You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. The following AI credit usage endpoints return token counts:</description>
-      <category>githubcopilot</category>
-    </item>
-    <item>
-      <title>[Salesforce] Salesforce Quarterly Highlights: FY27 Q3 Product Releases and Corporate Announcements</title>
-      <link>https://www.salesforce.com/news/stories/fy27-q3-highlights/</link>
-      <guid isPermaLink="false">0892e284504c</guid>
-      <pubDate>Wed, 02 Dec 2026 18:00:00 +0000</pubDate>
-      <description>AI is being adopted widely by individuals, but businesses still struggle with full agentic transformation. Models can’t run an enterprise on their own, and businesses require deterministic systems like data, rules, workflows, permissions, and governance. Salesforce brings the two together, pairing AI reasoning with trusted systems so agents can understand how a company works and […]</description>
-    </item>
-    <item>
-      <title>[The Record] Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance</title>
-      <link>https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance</link>
-      <guid isPermaLink="false">2551ca6d0cd6</guid>
-      <pubDate>Wed, 02 Dec 2026 17:55:00 +0000</pubDate>
-      <description>In a joint statement, the NSA, CISA and the Office of the National Cyber Director said multiple AI companies had disclosed discoveries "that impact the security of some cryptographic systems currently in use."</description>
-      <category>ai-threats</category>
-    </item>
-    <item>
-      <title>[BleepingComputer] AI Agents Are Turning the Open Web Into a Checkpoint Web</title>
-      <link>https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/</link>
-      <guid isPermaLink="false">9527c27fd7ec</guid>
-      <pubDate>Wed, 02 Dec 2026 17:18:56 +0000</pubDate>
-      <description>AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the "checkpoint web" and why AI agents need distinct identities, permissions, and accountability. [...]</description>
-      <category>ai-threats</category>
-    </item>
-    <item>
-      <title>[Microsoft Copilot] Where to Start With Skills in Copilot in PowerPoint</title>
-      <link>https://www.youtube.com/shorts/JFhA51k89mk</link>
-      <guid isPermaLink="false">c06ed545ac30</guid>
-      <pubDate>Wed, 02 Dec 2026 17:00:01 +0000</pubDate>
-      <description>Copilot in PowerPoint has saved instructions you can reuse again and again. Try built-in ones like “Review this presentation” or “Interactive slides,” or make custom skills with Copilot to address specific reoccurring tasks. #MicrosoftCopilot #CopilotInPowerPoint</description>
-      <category>copilot</category>
-    </item>
-    <item>
-      <title>[Google] See what 14 builders are making with Gemini 4 models</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/</link>
-      <guid isPermaLink="false">e370f30b9b8b</guid>
-      <pubDate>Wed, 02 Dec 2026 17:00:00 +0000</pubDate>
-      <description>Collage of a neon skyline, pixel-art switch, red butterfly, basketball shot chart, sailboat, and stained-glass block tower.</description>
-    </item>
-    <item>
-      <title>[Google] Introducing Gemini 4 Live and Gemini 4 Live Translate</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</link>
-      <guid isPermaLink="false">aaac71966cd9</guid>
-      <pubDate>Wed, 02 Dec 2026 17:00:00 +0000</pubDate>
-      <description>Text reading: Introducing Gemini 4 Live &amp; Gemini 4 Live Translate</description>
-    </item>
-    <item>
-      <title>[Microsoft] Billing usage report API limited to the past 24 months</title>
-      <link>https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/</link>
-      <guid isPermaLink="false">10b5934d250c</guid>
-      <pubDate>Wed, 02 Dec 2026 16:31:54 +0000</pubDate>
-      <description>Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months. This matches the retention of the other billing usage report endpoints, such as the…</description>
-      <category>githubcopilot</category>
-    </item>
-    <item>
-      <title>[Microsoft] Usage reports now include a user ID column</title>
-      <link>https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/</link>
-      <guid isPermaLink="false">f913460d7064</guid>
-      <pubDate>Wed, 02 Dec 2026 16:07:21 +0000</pubDate>
-      <description>Usage reports that include a username column now include a user_id column next to it. The column contains the ID of the account that generated the usage, including bot accounts, and it's empty for us…</description>
-      <category>githubcopilot</category>
-    </item>
-    <item>
-      <title>[BleepingComputer] pCloud confirms hackers accessed encrypted password vaults</title>
-      <link>https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/</link>
-      <guid isPermaLink="false">eec77e5451bc</guid>
-      <pubDate>Wed, 02 Dec 2026 16:06:23 +0000</pubDate>
-      <description>pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[Hugging Face] Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning</title>
-      <link>https://huggingface.co/blog/allenai/molmoweb2</link>
-      <guid isPermaLink="false">622a06fa28d8</guid>
-      <pubDate>Wed, 02 Dec 2026 15:59:23 +0000</pubDate>
-      <description />
-    </item>
-    <item>
-      <title>[Hugging Face] EVA-Bench Goes Multilingual: What English Scores Don't Tell You</title>
-      <link>https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</link>
-      <guid isPermaLink="false">1892b127ca8e</guid>
-      <pubDate>Wed, 02 Dec 2026 15:06:47 +0000</pubDate>
-      <description />
-    </item>
-    <item>
-      <title>[GitHub] How a WhatsApp hack turned into OpenClaw</title>
-      <link>https://www.youtube.com/shorts/cVUturqW9-A</link>
-      <guid isPermaLink="false">2377cf6a2ad6</guid>
-      <pubDate>Wed, 02 Dec 2026 15:04:05 +0000</pubDate>
-      <description>What happens when you send a voice message to an AI bot that has zero audio support built in? OpenClaw creator Peter Steinberger shares how a one-hour WhatsApp relay hack built before a trip to Marrakech became the defining moment for his open-source agent. Watch how the agent inspected a file with no extension, converted the audio format, found an OpenAI API key, and transcribed the message on its own. #OpenClaw…</description>
     </item>
   </channel>
 </rss>
