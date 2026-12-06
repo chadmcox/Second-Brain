@@ -4,7 +4,47 @@
     <title>Copilot &amp; Agent Watch</title>
     <link>https://chadmcox.github.io/Second-Brain/</link>
     <description>Microsoft Copilot, agent, Entra and Defender updates plus competitor moves, in one feed.</description>
-    <lastBuildDate>Sat, 05 Dec 2026 20:28:48 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:29:39 +0000</lastBuildDate>
+    <item>
+      <title>[BleepingComputer] Principal Financial Group hit by cyberattack, takes systems offline</title>
+      <link>https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/</link>
+      <guid isPermaLink="false">79b7166fde9a</guid>
+      <pubDate>Sun, 06 Dec 2026 18:36:49 +0000</pubDate>
+      <description>Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] FBI urges automated defenses against AI-powered cyberattacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/</link>
+      <guid isPermaLink="false">af6bbfa027ec</guid>
+      <pubDate>Sun, 06 Dec 2026 17:23:14 +0000</pubDate>
+      <description>The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]</description>
+      <category>ai-threats</category>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] Monash IVF data breach exposes fertility, patient data</title>
+      <link>https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/</link>
+      <guid isPermaLink="false">3873e33ee28e</guid>
+      <pubDate>Sun, 06 Dec 2026 15:13:25 +0000</pubDate>
+      <description>Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[GitHub] The habit that gets your PR merged at OpenClaw</title>
+      <link>https://www.youtube.com/shorts/rAeUoja09uU</link>
+      <guid isPermaLink="false">014d90a8379a</guid>
+      <pubDate>Sun, 06 Dec 2026 14:00:17 +0000</pubDate>
+      <description>Throwing an unverified pull request over the fence and disappearing rarely works in open source. In this short, OpenClaw's creator explains the simple habits that help your PRs stand out from automated noise: join the contributor Discord to discuss your idea, upload your AI agent transcripts to show your reasoning, and attach screenshots proving you tested the change. Maintainers do not care whether you wrote every…</description>
+    </item>
+    <item>
+      <title>[BleepingComputer] Mixpanel discloses new security breach impacting customers</title>
+      <link>https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/</link>
+      <guid isPermaLink="false">8483b137831a</guid>
+      <pubDate>Sat, 05 Dec 2026 20:33:30 +0000</pubDate>
+      <description>Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]</description>
+      <category>incidents</category>
+    </item>
     <item>
       <title>[BleepingComputer] Anthropic, OpenAI confirm flaws in cryptography securing the internet</title>
       <link>https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/</link>
@@ -65,6 +105,13 @@
       <title>[Anthropic] Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
       <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
       <guid isPermaLink="false">e60e38ec0b08</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</description>
+    </item>
+    <item>
+      <title>[Anthropic] Announcements</title>
+      <link>https://www.anthropic.com/news/announcements</link>
+      <guid isPermaLink="false">10310c209328</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <description>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</description>
     </item>
@@ -334,7 +381,7 @@
       <link>https://techcommunity.microsoft.com/t5/microsoft-entra-blog/what-s-new-in-microsoft-entra-december-2026/ba-p/4556459</link>
       <guid isPermaLink="false">ca28acc07e5e</guid>
       <pubDate>Thu, 03 Dec 2026 21:06:16 +0000</pubDate>
-      <description>Microsoft Ignite gave us an opportunity to share the work we’re doing for you across Microsoft Entra, including capabilities that strengthen the identity foundations you depend on today and extend those protections to AI agents. Now it’s all about putting those capabilities to work. Whether you’re strengthening your authentication posture, reducing standing privileges or establishing controls for agents, our focus…</description>
+      <description>Coming out of Microsoft Ignite, one thing is clear to me: identity and access are entering a new chapter. We need to keep strengthening the identity foundations organizations depend on today, while preparing for a world where people and AI agents increasingly work alongside each other and act on behalf of the business. I’ve been spending a lot of my time on this as we shape Microsoft’s approach to Secure AI. Agents…</description>
       <category>entra</category>
     </item>
     <item>
@@ -580,52 +627,6 @@
       <guid isPermaLink="false">2ac7b8431027</guid>
       <pubDate>Wed, 02 Dec 2026 22:32:39 +0000</pubDate>
       <description>Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[Salesforce] ChatGPTforce: The AI you love. The CRM you trust.</title>
-      <link>https://www.salesforce.com/news/linked-content/chatgptforce-the-ai-you-love-the-crm-you-trust/</link>
-      <guid isPermaLink="false">4670effcd711</guid>
-      <pubDate>Wed, 02 Dec 2026 21:27:40 +0000</pubDate>
-      <description />
-    </item>
-    <item>
-      <title>[BleepingComputer] Autonomous AI attack targeted Perplexity to steal cloud credentials</title>
-      <link>https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/</link>
-      <guid isPermaLink="false">7505260436ac</guid>
-      <pubDate>Wed, 02 Dec 2026 21:06:22 +0000</pubDate>
-      <description>Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]</description>
-      <category>ai-threats</category>
-    </item>
-    <item>
-      <title>[Salesforce] Salesforce and OpenAI Introduce ChatGPTforce, Bringing the Power of the #1 AI CRM into ChatGPT</title>
-      <link>https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/</link>
-      <guid isPermaLink="false">ff87e0951d87</guid>
-      <pubDate>Wed, 02 Dec 2026 21:05:00 +0000</pubDate>
-      <description>The expanded partnership pairs ChatGPT’s hands-free voice and proactive AI agents with Salesforce’s trusted customer context and business workflows. Sales, marketing, and revenue operations teams can update records by voice and delegate work across ChatGPT and Slack, with existing Salesforce permissions and approvals built in. SAN FRANCISCO, December 2, 2026 — Salesforce (NYSE:CRM) and OpenAI […]</description>
-    </item>
-    <item>
-      <title>[Salesforce] How Agents Will Work with Salesforce, and What It Will Cost</title>
-      <link>https://www.salesforce.com/news/stories/agents-pricing-packaging-update/</link>
-      <guid isPermaLink="false">37c782e87337</guid>
-      <pubDate>Wed, 02 Dec 2026 21:05:00 +0000</pubDate>
-      <description>In March at TDX, we announced our plan for MCP access to Salesforce and in July we launched our Headless 360 MCP server in beta, available to everyone. This delivered a new way for any AI agent to work directly with Salesforce. Since then we’ve listened. We’ve talked with customers, worked with developers and ISV […]</description>
-    </item>
-    <item>
-      <title>[BleepingComputer] AI pentest tool used to breach ISP’s Linux servers, steal customer data</title>
-      <link>https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/</link>
-      <guid isPermaLink="false">a496ac4bfbd0</guid>
-      <pubDate>Wed, 02 Dec 2026 19:30:57 +0000</pubDate>
-      <description>Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]</description>
-      <category>ai-threats</category>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[BleepingComputer] Foxconn confirms security breach after hackers demand $15 million</title>
-      <link>https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/</link>
-      <guid isPermaLink="false">57a9850fb89b</guid>
-      <pubDate>Wed, 02 Dec 2026 19:28:48 +0000</pubDate>
-      <description>Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]</description>
       <category>incidents</category>
     </item>
   </channel>
