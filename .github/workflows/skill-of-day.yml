@@ -58,6 +58,9 @@ jobs:
         run: python scripts/skill_of_day.py --force "$FORCE_ID"
 
       - name: Publish
+        env:
+          APPROVE_IDS: ${{ github.event.inputs.approve_ids }}
+          FORCE_ID: ${{ github.event.inputs.skill_id }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -66,6 +69,18 @@ jobs:
             echo "Nothing to publish."
           else
             git commit -m "Skill of the day"
-            git pull --rebase --autostash
+            if ! git pull --rebase --autostash; then
+              # The discovery run changed the same data files while this run was going.
+              # Start again from the latest main and redo today's step, instead of merging by hand.
+              git rebase --abort
+              git reset --hard origin/main
+              if [ -n "$APPROVE_IDS" ]; then
+                python scripts/skill_of_day.py --approve "$APPROVE_IDS"
+              else
+                python scripts/skill_of_day.py --force "$FORCE_ID"
+              fi
+              git add data/cowork_skills.json docs/data/skills.json docs/skills docs/feed.xml
+              git commit -m "Skill of the day"
+            fi
             git push
           fi
