@@ -1,0 +1,71 @@
+name: Skill of the Day
+
+# Every weekday morning: pick the next approved Cowork skill from data/cowork_skills.json
+# and write its page, its LinkedIn text and its feed item. Nothing is posted to LinkedIn;
+# you copy the text from the site and post by hand. The library starts empty: the weekly
+# "Find Cowork examples" run drafts skills, and only approved ones are ever posted.
+# When none is approved, the run does nothing.
+#
+# By hand (Actions > Skill of the Day > Run workflow):
+#   skill_id     post this skill id today instead of the next one
+#   approve_ids  approve draft skills (comma-separated ids) and post nothing
+
+on:
+  schedule:
+    - cron: "10 13 * * 1-5"     # weekdays 13:10 UTC = 6:10 am in Phoenix (Arizona has no daylight saving)
+  workflow_dispatch:
+    inputs:
+      skill_id:
+        description: "Post this skill id today instead of the next one (optional)"
+        required: false
+        default: ""
+      approve_ids:
+        description: "Approve these draft ids, comma-separated, and post nothing (optional)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write    # commit the new page and the updated library
+
+concurrency:
+  group: update-news   # same group as the news, blog and prompt runs, so they never push at once
+  cancel-in-progress: false
+
+jobs:
+  skill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check the skill writer and the library
+        run: python -m unittest discover -s tests -p "test_skill_of_day.py"
+
+      - name: Approve drafts
+        if: ${{ github.event.inputs.approve_ids != '' }}
+        env:
+          APPROVE_IDS: ${{ github.event.inputs.approve_ids }}
+        run: python scripts/skill_of_day.py --approve "$APPROVE_IDS"
+
+      - name: Write today's skill
+        if: ${{ github.event.inputs.approve_ids == '' }}
+        env:
+          FORCE_ID: ${{ github.event.inputs.skill_id }}
+        run: python scripts/skill_of_day.py --force "$FORCE_ID"
+
+      - name: Publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/cowork_skills.json docs/data/skills.json docs/skills docs/feed.xml
+          if git diff --cached --quiet; then
+            echo "Nothing to publish."
+          else
+            git commit -m "Skill of the day"
+            git pull --rebase --autostash
+            git push
+          fi

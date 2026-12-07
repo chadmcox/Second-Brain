@@ -1364,7 +1364,9 @@ def build_upcoming(ucfg: dict, previous: dict, now: datetime, client=None) -> di
 
 # -------------------------------------------------------------------- output
 
-def build_rss(cfg: dict, items: list[dict], sources: dict[str, dict], now: datetime) -> str:
+def build_rss(cfg: dict, items: list[dict], sources: dict[str, dict], now: datetime,
+              extra: list[dict] | None = None) -> str:
+    """The site feed. extra holds items from outside the news data (Prompt of the Day)."""
     site = cfg.get("site", {})
     title = site.get("title", "Copilot & Agent Watch")
     link = site.get("url") or "https://github.com/"
@@ -1375,18 +1377,92 @@ def build_rss(cfg: dict, items: list[dict], sources: dict[str, dict], now: datet
     ET.SubElement(ch, "description").text = (
         "Microsoft Copilot, agent, Entra and Defender updates plus competitor moves, in one feed.")
     ET.SubElement(ch, "lastBuildDate").text = format_datetime(now)
+    entries = []
     for i in [x for x in items if x.get("kind") not in ("roadmap", "release")][:80]:
-        node = ET.SubElement(ch, "item")
         name = sources.get(i["source"], {}).get("name", i["source"])
-        ET.SubElement(node, "title").text = f"[{i['company'] or name}] {i['title']}"
-        ET.SubElement(node, "link").text = i["url"]
-        ET.SubElement(node, "guid", isPermaLink="false").text = i["id"]
-        ET.SubElement(node, "pubDate").text = format_datetime(parse_date(i["published"]) or now)
-        ET.SubElement(node, "description").text = i.get("summary") or i.get("excerpt") or ""
-        for t in i.get("topics", []):
+        entries.append((parse_date(i["published"]) or now, f"[{i['company'] or name}] {i['title']}",
+                        i["url"], i["id"], i.get("summary") or i.get("excerpt") or "", i.get("topics", [])))
+    for x in extra or []:
+        entries.append((parse_date(x["published"]) or now, x["title"], x["url"], x["id"],
+                        x.get("summary", ""), x.get("topics", [])))
+    if extra:
+        entries.sort(key=lambda e: e[0], reverse=True)    # stable: news keeps its order on ties
+    for when, entry_title, url, guid, desc, topics in entries:
+        node = ET.SubElement(ch, "item")
+        ET.SubElement(node, "title").text = entry_title
+        ET.SubElement(node, "link").text = url
+        ET.SubElement(node, "guid", isPermaLink="false").text = guid
+        ET.SubElement(node, "pubDate").text = format_datetime(when)
+        ET.SubElement(node, "description").text = desc
+        for t in topics:
             ET.SubElement(node, "category").text = t
     ET.indent(rss)
     return '<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(rss, encoding="unicode") + "\n"
+
+
+def prompt_feed_items(cfg: dict, out_dir: Path, limit: int = 30) -> list[dict]:
+    """Feed items for the Prompt of the Day posts that prompt_of_day.py wrote to prompts.json."""
+    site_url = cfg.get("site", {}).get("url", "")
+    try:
+        posts = json.loads((out_dir / "data" / "prompts.json").read_text(encoding="utf-8")).get("posts", [])
+    except (OSError, json.JSONDecodeError, AttributeError):
+        return []
+    if not site_url:
+        return []                                         # a relative link would be useless in a feed
+    out = []
+    for p in posts[:limit]:
+        try:
+            out.append({
+                "title": f"[Prompt of the Day] #{p['n']} {p['title']}",
+                "url": urllib.parse.urljoin(site_url, p["page"]),
+                "id": f"prompt-{p['date']}-{p['id']}",
+                "published": f"{p['date']}T13:05:00+00:00",
+                "summary": (p.get("problem", "") + " " + p.get("why", "")).strip(),
+                "topics": ["Copilot Cowork", p.get("category", "")],
+            })
+        except (KeyError, TypeError):
+            continue
+    return out
+
+
+def skill_feed_items(cfg: dict, out_dir: Path, limit: int = 30) -> list[dict]:
+    """Feed items for the Skill of the Day posts that skill_of_day.py wrote to skills.json."""
+    site_url = cfg.get("site", {}).get("url", "")
+    try:
+        posts = json.loads((out_dir / "data" / "skills.json").read_text(encoding="utf-8")).get("posts", [])
+    except (OSError, json.JSONDecodeError, AttributeError):
+        return []
+    out = []
+    for p in posts[:limit] if site_url else []:
+        try:
+            out.append({
+                "title": f"[Skill of the Day] #{p['n']} {p['name']}",
+                "url": urllib.parse.urljoin(site_url, p["page"]),
+                "id": f"skill-{p['date']}-{p['id']}",
+                "published": f"{p['date']}T13:10:00+00:00",
+                "summary": (p.get("summary", "") + " " + p.get("use_when", "")).strip(),
+                "topics": ["Copilot Cowork", "Skills"],
+            })
+        except (KeyError, TypeError):
+            continue
+    return out
+
+
+def extra_feed_items(cfg: dict, out_dir: Path) -> list[dict]:
+    return prompt_feed_items(cfg, out_dir) + skill_feed_items(cfg, out_dir)
+
+
+def rewrite_feed(cfg: dict, out_dir: Path, now: datetime) -> bool:
+    """Rebuild feed.xml from the stored news plus Prompt of the Day, without a news run."""
+    try:
+        stored = json.loads((out_dir / "data" / "news.json").read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return False
+    sources = {s["id"]: s for s in cfg.get("sources", [])
+               if s.get("enabled", True) and s.get("group") != "cowork_examples"}
+    (out_dir / "feed.xml").write_text(
+        build_rss(cfg, stored.get("items", []), sources, now, extra_feed_items(cfg, out_dir)), encoding="utf-8")
+    return True
 
 
 def run(config_path: Path, out_dir: Path, use_ai: bool = True, dry_run: bool = False,
@@ -1397,7 +1473,9 @@ def run(config_path: Path, out_dir: Path, use_ai: bool = True, dry_run: bool = F
     topics = cfg.get("topics", [])
     topic_ids = [t["id"] for t in topics]
     classifier = Classifier(topics)
-    sources = {s["id"]: s for s in cfg.get("sources", []) if s.get("enabled", True)}
+    # The weekly Cowork examples run reads its own group (scripts/cowork_examples.py).
+    sources = {s["id"]: s for s in cfg.get("sources", [])
+               if s.get("enabled", True) and s.get("group") != "cowork_examples"}
 
     data_path = out_dir / "data" / "news.json"
     previous: dict = {}
@@ -1553,7 +1631,8 @@ def run(config_path: Path, out_dir: Path, use_ai: bool = True, dry_run: bool = F
         return 0
     (out_dir / "data").mkdir(parents=True, exist_ok=True)
     data_path.write_text(json.dumps(output, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    (out_dir / "feed.xml").write_text(build_rss(cfg, items, sources, now), encoding="utf-8")
+    (out_dir / "feed.xml").write_text(
+        build_rss(cfg, items, sources, now, extra_feed_items(cfg, out_dir)), encoding="utf-8")
     return 0
 
 

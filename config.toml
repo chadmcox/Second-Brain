@@ -35,6 +35,51 @@ author = "Chad Cox"
 skip = []               # folder names that should never get a post
 hashtags = ["MicrosoftCopilot", "CopilotCowork", "Microsoft365", "AIagents"]
 
+[cowork_examples]
+# Weekly discovery of Copilot Cowork and Claude Cowork examples. The "Find Cowork
+# examples" workflow reads the sources whose group is "cowork_examples" (the
+# [[sources]] blocks at the end of this file), plus any new post from the other
+# tracked feeds that mentions Cowork together with one of `keywords`. It saves
+# raw candidates to data/cowork_candidates.json and, with the AI secrets, turns
+# them into Copilot Cowork use cases in data/cowork_usecases.json with
+# status = "draft". Drafts come to you as a pull request and are never posted
+# until you approve them.
+enabled = true
+max_pages_per_run = 25          # pages read per weekly run
+max_page_chars = 12000          # how much of each page the model reads
+feed_lookback_days = 14         # how far back to look in the tracked feeds
+tier1_sources = 4               # distinct sites for tier 1 (appears in many sources)
+tier2_sources = 2               # distinct sites for tier 2 (several); fewer is tier 3
+keywords = ["schedule", "scheduled", "recurring", "skill", "plugin", "use case", "workflow", "prompt"]
+
+[prompt_of_day]
+# The Prompt of the Day tab: one approved use case each weekday, with a page, a
+# LinkedIn text file you copy and post by hand, and a feed item. Nothing is
+# posted to LinkedIn automatically.
+enabled = true
+weekdays_only = true
+hashtags = ["CopilotCowork", "MicrosoftCopilot"]   # a third tag comes from the category
+max_chars = 1300                # the build fails when a post is longer
+# order: "journey" follows how people adopt Cowork: Start (email, inbox, calendar,
+# briefings), then Build (scheduled routines), then Graduate (research and reporting),
+# scheduled tasks first within each stage. "tier" orders by how many sources
+# mention a use case, ignoring the journey.
+order = "journey"
+site_link_base = ""             # empty = site.url + "prompts/"
+# Override a category's hashtag in this table, e.g. Finance = "FinanceOps"
+[prompt_of_day.category_tags]
+
+[skill_of_day]
+# The Skill of the Day tab: one approved Cowork skill example each weekday, showing its
+# name, what it does and when to use it. The library (data/cowork_skills.json) starts
+# empty: the weekly Cowork examples run drafts skills it finds, and a skill is only
+# eligible after you approve it. Nothing is posted to LinkedIn automatically.
+enabled = true
+weekdays_only = true
+hashtags = ["CopilotCowork", "MicrosoftCopilot", "CoworkSkills"]   # three at most
+max_chars = 1300
+site_link_base = ""             # empty = site.url + "skills/"
+
 # ---------------------------------------------------------------- products
 # A post gets a product tag when one of `any` appears in its title or opening
 # lines (whole words, case-insensitive) and none of `none` do.
@@ -285,6 +330,9 @@ topics = [
 #         "page" = a site with no feed: the collector reads the listing page,
 #                  keeps links whose path matches link_pattern, then opens each
 #                  new post to read its title, description and date.
+#         "article" = one fixed page, used by the cowork_examples group. The
+#                  weekly Cowork examples run reads it for examples; the daily
+#                  collector skips every source in that group.
 # filter  "all"      keep every post
 #         "topics"   keep posts that match at least one product above
 #         "keywords" keep posts that contain one of `keywords` (whole words)
@@ -812,3 +860,188 @@ handle = "Microsoft"
 home = "https://www.youtube.com/@Microsoft"
 filter = "keywords"
 keywords = ["copilot", "agent 365", "agent", "agents", "agentic"]
+
+# ------------------------------------------------- Cowork example pages
+# Pages the weekly "Find Cowork examples" run reads. Group "cowork_examples" keeps them
+# out of the daily news run. `product` is what the page is about. Add a page by
+# copying a block; turn one off with enabled = false.
+
+[[sources]]
+id = "ce-microsoft-copilot-cowork-intro"
+name = "Microsoft Copilot blog: Copilot Cowork"
+group = "cowork_examples"
+type = "article"
+product = "Copilot Cowork"
+url = "https://www.microsoft.com/en-us/copilot/blog/2026/03/09/copilot-cowork-a-new-way-of-getting-work-done/"
+home = "https://www.microsoft.com/en-us/copilot/blog/2026/03/09/copilot-cowork-a-new-way-of-getting-work-done/"
+
+[[sources]]
+id = "ce-microsoft-cowork-plugins-skills"
+name = "Tech Community: what's new in Cowork, plugins and role-based skills"
+group = "cowork_examples"
+type = "article"
+product = "Copilot Cowork"
+url = "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-cowork-expanded-plugins-and-role-based-skills/4566221"
+home = "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-cowork-expanded-plugins-and-role-based-skills/4566221"
+
+[[sources]]
+id = "ce-microsoft-prompt-gallery"
+name = "Microsoft Adoption: Copilot prompt gallery"
+group = "cowork_examples"
+type = "article"
+product = "Copilot Cowork"
+url = "https://adoption.microsoft.com/en-us/copilot/prompt-gallery/"
+home = "https://adoption.microsoft.com/en-us/copilot/prompt-gallery/"
+
+[[sources]]
+id = "ce-mcs-labs-cowork-plugins"
+name = "Copilot Studio labs: Cowork plugins hands-on"
+group = "cowork_examples"
+type = "article"
+product = "Copilot Cowork"
+url = "https://microsoft.github.io/mcs-labs/labs/cowork-plugins-hands-on/"
+home = "https://microsoft.github.io/mcs-labs/labs/cowork-plugins-hands-on/"
+
+[[sources]]
+id = "ce-classmethod-scheduled-tasks"
+name = "Classmethod: Copilot Cowork scheduled tasks"
+group = "cowork_examples"
+type = "article"
+product = "Copilot Cowork"
+url = "https://dev.classmethod.jp/en/articles/m365-copilot-cowork-scheduled-tasks/"
+home = "https://dev.classmethod.jp/en/articles/m365-copilot-cowork-scheduled-tasks/"
+
+[[sources]]
+id = "ce-hubsite365-daily-scheduled"
+name = "HubSite 365: 2 use cases for daily scheduled tasks"
+group = "cowork_examples"
+type = "article"
+product = "Copilot Cowork"
+url = "https://www.hubsite365.com/en-ww/crm-pages/copilot-cowork-2-use-cases-for-daily-scheduled-tasks.htm"
+home = "https://www.hubsite365.com/en-ww/crm-pages/copilot-cowork-2-use-cases-for-daily-scheduled-tasks.htm"
+
+[[sources]]
+id = "ce-hubsite365-tutorial"
+name = "HubSite 365: Copilot Cowork tutorial"
+group = "cowork_examples"
+type = "article"
+product = "Copilot Cowork"
+url = "https://www.hubsite365.com/en-ww/crm-pages/copilot-cowork-tutorial-build-your-perfect-ai-workflows-today.htm"
+home = "https://www.hubsite365.com/en-ww/crm-pages/copilot-cowork-tutorial-build-your-perfect-ai-workflows-today.htm"
+
+[[sources]]
+id = "ce-aguidetocloud-by-role"
+name = "A Guide to Cloud: Copilot Cowork use cases by role"
+group = "cowork_examples"
+type = "article"
+product = "Copilot Cowork"
+url = "https://www.aguidetocloud.com/blog/microsoft-copilot-cowork-use-cases-by-role/"
+home = "https://www.aguidetocloud.com/blog/microsoft-copilot-cowork-use-cases-by-role/"
+
+[[sources]]
+id = "ce-nextstart-par-metier"
+name = "NextStart: Copilot Cowork use cases by job"
+group = "cowork_examples"
+type = "article"
+product = "Copilot Cowork"
+url = "https://www.nextstart.ai/en/2026/10/27/copilot-cowork-cas-usage-par-metier/"
+home = "https://www.nextstart.ai/en/2026/10/27/copilot-cowork-cas-usage-par-metier/"
+
+[[sources]]
+id = "ce-findskill-executive-assistants"
+name = "FindSkill: Copilot Cowork for executive assistants"
+group = "cowork_examples"
+type = "article"
+product = "Copilot Cowork"
+url = "https://findskill.ai/blog/copilot-cowork-for-executive-assistants/"
+home = "https://findskill.ai/blog/copilot-cowork-for-executive-assistants/"
+
+[[sources]]
+id = "ce-claude-product-guide-use-cases"
+name = "Claude: Cowork product guide, popular use cases"
+group = "cowork_examples"
+type = "article"
+product = "Claude Cowork"
+url = "https://claude.com/resources/guides/claude-cowork-product-guide/popular-use-cases"
+home = "https://claude.com/resources/guides/claude-cowork-product-guide/popular-use-cases"
+
+[[sources]]
+id = "ce-claude-how-people-use-cowork"
+name = "Claude: how people are using Cowork"
+group = "cowork_examples"
+type = "article"
+product = "Claude Cowork"
+url = "https://claude.com/resources/articles/how-people-are-using-claude-cowork"
+home = "https://claude.com/resources/articles/how-people-are-using-claude-cowork"
+
+[[sources]]
+id = "ce-claude-academy-use-cases"
+name = "Claude Academy: Cowork use cases"
+group = "cowork_examples"
+type = "article"
+product = "Claude Cowork"
+url = "https://academy.claude.com/products/cowork/use-cases"
+home = "https://academy.claude.com/products/cowork/use-cases"
+
+[[sources]]
+id = "ce-claudecowork-im-scheduled"
+name = "claudecowork.im: scheduled tasks guide"
+group = "cowork_examples"
+type = "article"
+product = "Claude Cowork"
+url = "https://claudecowork.im/blog/scheduled-tasks-guide"
+home = "https://claudecowork.im/blog/scheduled-tasks-guide"
+
+[[sources]]
+id = "ce-routinestack-scheduled"
+name = "RoutineStack: Claude scheduled tasks"
+group = "cowork_examples"
+type = "article"
+product = "Claude Cowork"
+url = "https://routinestack.co/guides/claude-scheduled-tasks/"
+home = "https://routinestack.co/guides/claude-scheduled-tasks/"
+
+[[sources]]
+id = "ce-waboom-five-things"
+name = "Waboom: five things to automate with Claude scheduled tasks"
+group = "cowork_examples"
+type = "article"
+product = "Claude Cowork"
+url = "https://www.waboom.ai/blog/claude-scheduled-tasks-five-things-to-automate"
+home = "https://www.waboom.ai/blog/claude-scheduled-tasks-five-things-to-automate"
+
+[[sources]]
+id = "ce-toronto-ai-examples"
+name = "Toronto AI Consulting: Claude Cowork examples"
+group = "cowork_examples"
+type = "article"
+product = "Claude Cowork"
+url = "https://torontoaiconsulting.com/blog/claude-cowork-examples-use-cases"
+home = "https://torontoaiconsulting.com/blog/claude-cowork-examples-use-cases"
+
+[[sources]]
+id = "ce-explainx-top-10"
+name = "ExplainX: top 10 Claude Cowork use cases"
+group = "cowork_examples"
+type = "article"
+product = "Claude Cowork"
+url = "https://explainx.ai/blog/top-10-claude-cowork-use-cases-august-2026"
+home = "https://explainx.ai/blog/top-10-claude-cowork-use-cases-august-2026"
+
+[[sources]]
+id = "ce-wellforceit-use-cases"
+name = "Wellforce IT: Claude Cowork use cases"
+group = "cowork_examples"
+type = "article"
+product = "Claude Cowork"
+url = "https://www.wellforceit.com/claude-cowork/use-cases"
+home = "https://www.wellforceit.com/claude-cowork/use-cases"
+
+[[sources]]
+id = "ce-claudeaitrainer-use-cases"
+name = "Claude AI Trainer: Claude Cowork use cases"
+group = "cowork_examples"
+type = "article"
+product = "Claude Cowork"
+url = "https://claudeaitrainer.com/blog/claude-cowork-use-cases/"
+home = "https://claudeaitrainer.com/blog/claude-cowork-use-cases/"

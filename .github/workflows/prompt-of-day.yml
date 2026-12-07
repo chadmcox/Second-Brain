@@ -1,0 +1,72 @@
+name: Prompt of the Day
+
+# Every weekday morning: pick the next approved Cowork use case from
+# data/cowork_usecases.json and write its page, its LinkedIn text and its feed item.
+# Nothing is posted to LinkedIn; you copy the text from the site and post by hand.
+#
+# By hand (Actions > Prompt of the Day > Run workflow):
+#   use_case_id  post this id today instead of the next one
+#   approve_ids  approve draft use cases (comma-separated ids) and post nothing
+
+on:
+  schedule:
+    - cron: "5 13 * * 1-5"      # weekdays 13:05 UTC = 6:05 am in Phoenix (Arizona has no daylight saving)
+  workflow_dispatch:
+    inputs:
+      use_case_id:
+        description: "Post this use case id today instead of the next one (optional)"
+        required: false
+        default: ""
+      approve_ids:
+        description: "Approve these draft ids, comma-separated, and post nothing (optional)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write    # commit the new page and the updated library
+
+concurrency:
+  group: update-news   # same group as the news and blog runs, so they never push at once
+  cancel-in-progress: false
+
+jobs:
+  prompt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check the prompt writer and the library
+        run: python -m unittest discover -s tests -p "test_prompt_of_day.py"
+
+      - name: Approve drafts
+        if: ${{ github.event.inputs.approve_ids != '' }}
+        env:
+          APPROVE_IDS: ${{ github.event.inputs.approve_ids }}
+        run: python scripts/prompt_of_day.py --approve "$APPROVE_IDS"
+
+      - name: Write today's prompt
+        if: ${{ github.event.inputs.approve_ids == '' }}
+        env:   # optional: the same AI secrets the news run uses (they only polish the hook and one sentence)
+          SUMMARY_ENDPOINT: ${{ secrets.SUMMARY_ENDPOINT }}
+          SUMMARY_API_KEY: ${{ secrets.SUMMARY_API_KEY }}
+          SUMMARY_MODEL: ${{ secrets.SUMMARY_MODEL }}
+          FORCE_ID: ${{ github.event.inputs.use_case_id }}
+        run: python scripts/prompt_of_day.py --force "$FORCE_ID"
+
+      - name: Publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/cowork_usecases.json docs/data/prompts.json docs/prompts docs/feed.xml
+          if git diff --cached --quiet; then
+            echo "Nothing to publish."
+          else
+            git commit -m "Prompt of the day"
+            git pull --rebase --autostash
+            git push
+          fi
