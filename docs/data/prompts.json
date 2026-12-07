@@ -1,5 +1,34 @@
 {
- "posts": [],
+ "posts": [
+  {
+   "n": 1,
+   "date": "2026-12-07",
+   "id": "morning-briefing",
+   "title": "Morning briefing",
+   "category": "Briefing",
+   "tier": 1,
+   "stage": "Start",
+   "original_product": "Both",
+   "cadence": "Weekdays 7:30 AM",
+   "cycle": 1,
+   "page": "prompts/2026-12-07-morning-briefing.html",
+   "linkedin": "Cowork prompt of the day #1: Morning briefing\n\nThe first hour of the day goes to checking calendar, mail and Teams just to learn what matters.\n\nTry this in Copilot Cowork:\nEvery weekday at 7:30 AM, send me a briefing with: today's meetings and any conflicts, what I need to prep for each, unread email from [key people] that needs a reply today, and Teams threads where I was @-mentioned since yesterday at 5 PM. Keep it to one screen.\n\nWhy it works: One short briefing replaces three inboxes and tells you where to look first.\nTip: Name three to five key people so the mail section stays short.\n\nhttps://chadmcox.github.io/Second-Brain/prompts/2026-12-07-morning-briefing.html\n\n#CopilotCowork #MicrosoftCopilot #Productivity\n\nPersonal views, not my employer's.",
+   "hook_title": "Cowork prompt of the day #1: Morning briefing",
+   "prompt": "Every weekday at 7:30 AM, send me a briefing with: today's meetings and any conflicts, what I need to prep for each, unread email from [key people] that needs a reply today, and Teams threads where I was @-mentioned since yesterday at 5 PM. Keep it to one screen.",
+   "problem": "The first hour of the day goes to checking calendar, mail and Teams just to learn what matters.",
+   "why": "One short briefing replaces three inboxes and tells you where to look first.",
+   "tip": "Name three to five key people so the mail section stays short.",
+   "m365_sources": [
+    "Outlook calendar",
+    "Outlook mail",
+    "Teams chats and channels"
+   ],
+   "prerequisites": [],
+   "source_urls": [],
+   "claimed_time_saved": "",
+   "ai": false
+  }
+ ],
  "review": [],
  "discovery": {
   "generated": "2026-12-07T18:11:27+00:00",
@@ -170,5 +199,5 @@
    }
   ]
  },
- "generated": "2026-12-07T18:11:27+00:00"
+ "generated": "2026-12-07T18:46:29+00:00"
 }
