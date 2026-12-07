@@ -7,7 +7,7 @@
   var DAY = 86400000;
   var PAGE = 120;
   var KNOWN_LANES = ["copilot", "copilotstudio", "githubcopilot", "cowork", "autopilot", "agent365", "entra", "defender", "ai-threats", "incidents", "agent-registries", "security-agents", "foundry"];
-  var VIEWS = ["overview", "blog", "prompts", "microsoft", "upcoming", "competitors", "security", "videos", "community", "models", "sources"];
+  var VIEWS = ["overview", "blog", "prompts", "skills", "microsoft", "upcoming", "competitors", "security", "videos", "community", "models", "sources"];
   var FEEDS = { microsoft: "microsoft", competitors: "competitor", security: "security", videos: "video" };
   var DEFAULTS = { scope: "", theme: "", status: "", range: "30", q: "", key: "", roadmap: "" };
 
@@ -805,6 +805,69 @@
     });
   }
 
+  // --------------------------------------------------- skill of the day
+  // Written by scripts/skill_of_day.py (posts, review) and drafted by scripts/cowork_examples.py.
+  var skills = null;
+  function loadSkills(done) {
+    if (skills && !skills.loading) { done(); return; }
+    if (skills) { skills.waiting.push(done); return; }
+    skills = { loading: true, waiting: [done] };
+    fetch("data/skills.json", { cache: "no-cache" })
+      .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(function (json) { return json && Array.isArray(json.posts) ? json : { posts: [] }; })
+      .catch(function () { return { posts: [], failed: true }; })
+      .then(function (json) { var waiting = skills.waiting; skills = json; waiting.forEach(function (f) { f(); }); });
+  }
+
+  function skillCard(p, full) {
+    var page = safeUrl(new URL(p.page, location.href).href);
+    var meta = el("p", { class: "post-meta" });
+    var when = Date.parse(p.date || "");
+    if (when) meta.appendChild(el("span", { text: fmtShort.format(new Date(when + 12 * 3600000)) }));
+    meta.appendChild(el("span", { text: "#" + p.n }));
+    meta.appendChild(el("span", { text: p.original_product }));
+    var kids = [el("h3", null, [page ? el("a", { href: page, text: p.name }) : p.name]), meta,
+                el("p", { class: "post-text", text: p.summary || "" })];
+    if (full) kids.push(el("p", { class: "post-text", text: "Use it when: " + (p.use_when || "") }));
+    kids.push(el("p", { class: "blog-actions" }, [copyButton("Copy LinkedIn post", function () { return p.linkedin; }),
+      page ? el("a", { class: "tool", href: page, text: "Open page" }) : ""]));
+    return el("article", { class: "post" }, kids);
+  }
+
+  function renderSkills() {
+    loadSkills(function () {
+      if (state.view !== "skills") return;
+      var posts = skills.posts || [];
+      var today = clear($("skill-today"));
+      var d = new Date();
+      var iso = d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
+      $("skill-today-title").textContent = posts.length && posts[0].date === iso ? "Today's skill" : "Latest skill";
+      $("skills-note").textContent = skills.generated ? "Updated " + fmtFull.format(new Date(skills.generated)) + "." : "";
+      if (!posts.length) {
+        today.appendChild(el("p", { class: "empty", text: "No skills have been posted yet. The first appears after one has been approved and the “Skill of the Day” workflow has run on a weekday." }));
+      } else {
+        today.appendChild(skillCard(posts[0], true));
+      }
+      var list = clear($("skill-archive"));
+      var rest = posts.slice(1);
+      if (!rest.length) list.appendChild(el("p", { class: "empty", text: "The archive fills up after the second skill." }));
+      rest.forEach(function (p) { list.appendChild(skillCard(p, false)); });
+      var review = clear($("skill-review"));
+      var drafts = skills.review || [];
+      $("skill-review-note").textContent = drafts.length ? drafts.length + " waiting." : "";
+      if (!drafts.length) review.appendChild(el("p", { class: "empty", text: "No skills are waiting for review." }));
+      drafts.forEach(function (x) {
+        var meta = el("p", { class: "post-meta" }, [el("span", { text: x.original_product }), el("span", { text: "Tier " + x.tier }),
+          el("span", { class: "key", text: "Draft: not approved" })]);
+        var links = (x.source_urls || []).map(function (u) {
+          var s = safeUrl(u);
+          return s ? el("a", { class: "tool", href: s, target: "_blank", rel: "noopener noreferrer", text: new URL(s).hostname.replace(/^www\./, "") }) : "";
+        });
+        review.appendChild(el("article", { class: "post" }, [el("h3", { text: x.title }), meta, links.length ? el("p", { class: "blog-actions" }, links) : ""]));
+      });
+    });
+  }
+
   // -------------------------------------------------------------- sources
   function renderSources() {
     var body = clear($("sources-body"));
@@ -848,12 +911,14 @@
     $("view-sources").hidden = state.view !== "sources";
     $("view-blog").hidden = state.view !== "blog";
     $("view-prompts").hidden = state.view !== "prompts";
+    $("view-skills").hidden = state.view !== "skills";
+    if (state.view === "skills") { renderSkills(); document.title = "Skill of the Day | " + ((data && data.site.title) || "Copilot & Agent Watch"); return; }
     if (state.view === "prompts") { renderPrompts(); document.title = "Prompt of the Day | " + ((data && data.site.title) || "Copilot & Agent Watch"); return; }
     if (state.view === "blog") { renderBlog(); document.title = "Blog | " + ((data && data.site.title) || "Copilot & Agent Watch"); return; }
     if (!data) return;
     if (!data.generated) {
       // Nothing collected yet: the message below explains how to start.
-      ["view-overview", "view-feed", "view-models", "view-community", "view-upcoming", "view-sources", "view-blog", "view-prompts"].forEach(function (id) { $(id).hidden = true; });
+      ["view-overview", "view-feed", "view-models", "view-community", "view-upcoming", "view-sources", "view-blog", "view-prompts", "view-skills"].forEach(function (id) { $(id).hidden = true; });
       return;
     }
     if (state.view === "overview") renderOverview();
@@ -863,7 +928,7 @@
     else if (state.view === "upcoming") renderUpcoming();
     else renderSources();
     var label = { overview: "Overview", microsoft: "Microsoft", competitors: "Competitors",
-      security: "Threat intel", videos: "Videos", community: "Community", upcoming: "Upcoming", models: "Models", blog: "Blog", prompts: "Prompt of the Day", sources: "Sources" }[state.view];
+      security: "Threat intel", videos: "Videos", community: "Community", upcoming: "Upcoming", models: "Models", blog: "Blog", prompts: "Prompt of the Day", skills: "Skill of the Day", sources: "Sources" }[state.view];
     document.title = label + " | " + data.site.title;
   }
 

@@ -1425,6 +1425,33 @@ def prompt_feed_items(cfg: dict, out_dir: Path, limit: int = 30) -> list[dict]:
     return out
 
 
+def skill_feed_items(cfg: dict, out_dir: Path, limit: int = 30) -> list[dict]:
+    """Feed items for the Skill of the Day posts that skill_of_day.py wrote to skills.json."""
+    site_url = cfg.get("site", {}).get("url", "")
+    try:
+        posts = json.loads((out_dir / "data" / "skills.json").read_text(encoding="utf-8")).get("posts", [])
+    except (OSError, json.JSONDecodeError, AttributeError):
+        return []
+    out = []
+    for p in posts[:limit] if site_url else []:
+        try:
+            out.append({
+                "title": f"[Skill of the Day] #{p['n']} {p['name']}",
+                "url": urllib.parse.urljoin(site_url, p["page"]),
+                "id": f"skill-{p['date']}-{p['id']}",
+                "published": f"{p['date']}T13:10:00+00:00",
+                "summary": (p.get("summary", "") + " " + p.get("use_when", "")).strip(),
+                "topics": ["Copilot Cowork", "Skills"],
+            })
+        except (KeyError, TypeError):
+            continue
+    return out
+
+
+def extra_feed_items(cfg: dict, out_dir: Path) -> list[dict]:
+    return prompt_feed_items(cfg, out_dir) + skill_feed_items(cfg, out_dir)
+
+
 def rewrite_feed(cfg: dict, out_dir: Path, now: datetime) -> bool:
     """Rebuild feed.xml from the stored news plus Prompt of the Day, without a news run."""
     try:
@@ -1434,7 +1461,7 @@ def rewrite_feed(cfg: dict, out_dir: Path, now: datetime) -> bool:
     sources = {s["id"]: s for s in cfg.get("sources", [])
                if s.get("enabled", True) and s.get("group") != "cowork_examples"}
     (out_dir / "feed.xml").write_text(
-        build_rss(cfg, stored.get("items", []), sources, now, prompt_feed_items(cfg, out_dir)), encoding="utf-8")
+        build_rss(cfg, stored.get("items", []), sources, now, extra_feed_items(cfg, out_dir)), encoding="utf-8")
     return True
 
 
@@ -1605,7 +1632,7 @@ def run(config_path: Path, out_dir: Path, use_ai: bool = True, dry_run: bool = F
     (out_dir / "data").mkdir(parents=True, exist_ok=True)
     data_path.write_text(json.dumps(output, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (out_dir / "feed.xml").write_text(
-        build_rss(cfg, items, sources, now, prompt_feed_items(cfg, out_dir)), encoding="utf-8")
+        build_rss(cfg, items, sources, now, extra_feed_items(cfg, out_dir)), encoding="utf-8")
     return 0
 
 

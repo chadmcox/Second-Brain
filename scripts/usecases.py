@@ -198,3 +198,40 @@ def review_rows(usecases: list[dict]) -> list[dict]:
     return [{"id": u["id"], "title": u["title"], "category": u["category"], "tier": u["tier"],
              "original_product": u["original_product"], "source_urls": u.get("source_urls", [])}
             for u in usecases if u.get("status") == "draft"]
+
+
+SKILL_STATUSES = ["draft", "approved"]
+
+
+def validate_skill(skill: dict) -> list[str]:
+    """Problems with one skill example; empty when it is fine to keep."""
+    errs: list[str] = []
+    if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", str(skill.get("id", ""))):
+        errs.append("id must be lowercase words joined by hyphens")
+    if skill.get("status") not in SKILL_STATUSES:
+        errs.append(f"status must be one of {SKILL_STATUSES}")
+    if skill.get("original_product") not in PRODUCTS:
+        errs.append(f"original_product must be one of {PRODUCTS}")
+    if skill.get("tier") not in (1, 2, 3):
+        errs.append("tier must be 1, 2 or 3")
+    name, summary, use_when = (str(skill.get(k) or "").strip() for k in ("name", "summary", "use_when"))
+    if not 3 <= len(name) <= 60:
+        errs.append("name must be 3 to 60 characters")
+    if not 20 <= len(summary) <= 320:
+        errs.append("summary (what the skill does) must be 20 to 320 characters")
+    if not use_when or len(use_when) > 160:
+        errs.append("use_when must be one line under 160 characters")
+    if FOREIGN.search(f"{name} {summary} {use_when}"):
+        errs.append("text still names a non-Microsoft 365 tool")
+    urls = skill.get("source_urls")
+    if not isinstance(urls, list) or any(not (isinstance(u, str) and u.startswith("https://")) for u in urls):
+        errs.append("source_urls must be a list of https links")
+    elif skill.get("origin") != "seed" and not urls:
+        errs.append("source_urls needs at least one link")
+    return errs
+
+
+def skill_review_rows(skills: list[dict]) -> list[dict]:
+    """Drafts only, as the site's Review section may show them."""
+    return [{"id": x["id"], "title": x["name"], "tier": x["tier"], "original_product": x["original_product"],
+             "source_urls": x.get("source_urls", [])} for x in skills if x.get("status") == "draft"]

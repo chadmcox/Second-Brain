@@ -59,6 +59,9 @@ General → Workflow permissions** and choose **Read and write permissions**.
   **Review** section lists drafts waiting for approval. Nothing is ever posted to LinkedIn for
   you. The library is `data/cowork_usecases.json`; settings are under `[prompt_of_day]` in
   `config.toml`. See "Prompt of the Day" below.
+- **Skill of the Day**: one Copilot Cowork skill example each weekday (its name, what it does and
+  when to use it), with a page, a ready-to-paste LinkedIn version and a feed item. It works like
+  Prompt of the Day, from `data/cowork_skills.json`, which starts empty. See "Skill of the Day" below.
 - **Sources**: every source, how many posts it contributed, and whether the last read worked.
 - **`feed.xml`**: everything as one RSS feed, including the sites that have no feed of their
   own, so you can also follow it from a feed reader.
@@ -143,6 +146,23 @@ Run it on your own machine:
     python scripts/prompt_of_day.py --no-ai --date 2026-12-07   # writes into data/ and docs/
     python scripts/cowork_examples.py --no-ai                   # reads the pages, no AI
     python scripts/prompt_of_day.py --approve some-id,other-id  # approve drafts
+
+## Skill of the Day
+
+Same idea as Prompt of the Day, for reusable skills. The **Find Cowork examples** run also looks
+for skills, plugins and saved instruction sets on the pages it reads, rewrites each in its own
+words as a Copilot Cowork skill example and adds it to `data/cowork_skills.json` as a
+**draft**. The library starts empty, drafts arrive in the same weekly pull request, and a skill
+is never posted until you approve it: change its `status` to `"approved"` on github.com, or run
+**Skill of the Day > Run workflow** with `approve_ids` (that approves and posts nothing).
+
+**Skill of the Day** (weekdays, 6:10 am Phoenix) picks the next approved, unposted skill, found
+on the most sites first, and nothing repeats until all have been used. With none approved it does
+nothing. It writes `docs/skills/<date>-<id>.html`, the `.txt` for LinkedIn, `docs/data/skills.json`
+and the feed item. A post is plain text: the skill's name, what it does, "Use it when:", "Inspired
+by examples shared at ..." and the link, up to three hashtags, and "Personal views, not my
+employer's." Settings are under `[skill_of_day]`. To post a specific skill, run the workflow with
+`skill_id`.
 
 ## AI summaries (optional)
 

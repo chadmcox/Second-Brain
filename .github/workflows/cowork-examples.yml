@@ -63,13 +63,13 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/cowork_candidates.json data/cowork_usecases.json docs/data/prompts.json
+          git add data/cowork_candidates.json data/cowork_usecases.json data/cowork_skills.json docs/data/prompts.json docs/data/skills.json
           if git diff --cached --quiet; then
             echo "Nothing changed."
             exit 0
           fi
-          if git diff --cached --quiet -- data/cowork_usecases.json; then
-            # Only reading state changed: no use case to review.
+          if git diff --cached --quiet -- data/cowork_usecases.json data/cowork_skills.json; then
+            # Only reading state changed: no use case or skill to review.
             git commit -m "Update Cowork example pages"
             git pull --rebase --autostash
             git push
@@ -82,5 +82,5 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/pulls" \
             -f title="Cowork examples: new drafts to review ($(date -u +%Y-%m-%d))" \
             -f head="$branch" -f base="${{ github.event.repository.default_branch }}" \
-            -f body="New or updated use cases from the weekly search. Review each entry in data/cowork_usecases.json. New ones are status \"draft\" and are never posted until approved: after merging, run Prompt of the Day > Run workflow with approve_ids, or change status to \"approved\" on github.com. To undo, close this pull request." \
+            -f body="New or updated use cases from the weekly search. Review each entry in data/cowork_usecases.json and data/cowork_skills.json. New ones are status \"draft\" and are never posted until approved: after merging, run Prompt of the Day or Skill of the Day > Run workflow with approve_ids, or change status to \"approved\" on github.com. To undo, close this pull request." \
             || echo "::error::Could not open the pull request. Turn on Settings > Actions > General > Allow GitHub Actions to create and approve pull requests. The branch $branch was pushed."

@@ -89,6 +89,8 @@ class Base(unittest.TestCase):
         self.patches = [mock.patch.object(ce, "CANDIDATES", base / "data" / "cowork_candidates.json"),
                         mock.patch.object(ce, "LIBRARY", base / "data" / "cowork_usecases.json"),
                         mock.patch.object(ce, "ARCHIVE", base / "docs" / "data" / "prompts.json"),
+                        mock.patch.object(ce, "SKILLS", base / "data" / "cowork_skills.json"),
+                        mock.patch.object(ce, "SKILLS_ARCHIVE", base / "docs" / "data" / "skills.json"),
                         mock.patch.object(ce, "NEWS", base / "docs" / "data" / "news.json"),
                         mock.patch.dict(os.environ, NO_SECRETS)]
         for p in self.patches:
