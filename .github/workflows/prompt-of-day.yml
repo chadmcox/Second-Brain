@@ -59,6 +59,9 @@ jobs:
         run: python scripts/prompt_of_day.py --force "$FORCE_ID"
 
       - name: Publish
+        env:
+          APPROVE_IDS: ${{ github.event.inputs.approve_ids }}
+          FORCE_ID: ${{ github.event.inputs.use_case_id }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -67,6 +70,18 @@ jobs:
             echo "Nothing to publish."
           else
             git commit -m "Prompt of the day"
-            git pull --rebase --autostash
+            if ! git pull --rebase --autostash; then
+              # The discovery run changed the same data files while this run was going.
+              # Start again from the latest main and redo today's step, instead of merging by hand.
+              git rebase --abort
+              git reset --hard origin/main
+              if [ -n "$APPROVE_IDS" ]; then
+                python scripts/prompt_of_day.py --approve "$APPROVE_IDS"
+              else
+                python scripts/prompt_of_day.py --force "$FORCE_ID"
+              fi
+              git add data/cowork_usecases.json docs/data/prompts.json docs/prompts docs/feed.xml
+              git commit -m "Prompt of the day"
+            fi
             git push
           fi
