@@ -8,6 +8,7 @@
    "title": "Morning briefing",
    "category": "Briefing",
    "tier": 1,
+   "stage": "Start",
    "cadence": "Weekdays 7:30 AM",
    "m365_sources": [
     "Outlook calendar",
@@ -32,6 +33,7 @@
    "title": "Inbox triage",
    "category": "Triage",
    "tier": 1,
+   "stage": "Start",
    "cadence": "On demand",
    "m365_sources": [
     "Outlook mail"
@@ -54,6 +56,7 @@
    "title": "Customer meeting prep",
    "category": "Meetings",
    "tier": 1,
+   "stage": "Start",
    "cadence": "On demand",
    "m365_sources": [
     "Outlook mail",
@@ -78,6 +81,7 @@
    "title": "Meeting recap",
    "category": "Meetings",
    "tier": 1,
+   "stage": "Start",
    "cadence": "On demand",
    "m365_sources": [
     "Teams meeting transcripts",
@@ -101,6 +105,7 @@
    "title": "Weekly status report",
    "category": "Reporting",
    "tier": 1,
+   "stage": "Graduate",
    "cadence": "Fridays 2:00 PM",
    "m365_sources": [
     "Word template",
@@ -128,6 +133,7 @@
    "title": "Weekly competitor scan",
    "category": "Research",
    "tier": 1,
+   "stage": "Graduate",
    "cadence": "Mondays 8:00 AM",
    "m365_sources": [
     "Web search",
@@ -153,6 +159,7 @@
    "title": "Account research package",
    "category": "Research",
    "tier": 1,
+   "stage": "Graduate",
    "cadence": "On demand",
    "m365_sources": [
     "Web search",
@@ -179,6 +186,7 @@
    "title": "Expense report from receipts",
    "category": "Finance",
    "tier": 1,
+   "stage": "Build",
    "cadence": "On demand",
    "m365_sources": [
     "OneDrive or SharePoint folder",
@@ -202,6 +210,7 @@
    "title": "Research synthesis brief",
    "category": "Research",
    "tier": 1,
+   "stage": "Graduate",
    "cadence": "On demand",
    "m365_sources": [
     "OneDrive or SharePoint folder",
@@ -225,6 +234,7 @@
    "title": "Calendar cleanup",
    "category": "Triage",
    "tier": 1,
+   "stage": "Start",
    "cadence": "On demand",
    "m365_sources": [
     "Outlook calendar"
@@ -247,6 +257,7 @@
    "title": "Pre-call research",
    "category": "Sales",
    "tier": 2,
+   "stage": "Build",
    "cadence": "On demand",
    "m365_sources": [
     "Outlook calendar",
@@ -273,6 +284,7 @@
    "title": "Monday pipeline digest",
    "category": "Sales",
    "tier": 2,
+   "stage": "Build",
    "cadence": "Mondays 7:00 AM",
    "m365_sources": [
     "Dynamics 365 or an Excel workbook"
@@ -297,6 +309,7 @@
    "title": "Customer follow-up",
    "category": "Sales",
    "tier": 2,
+   "stage": "Start",
    "cadence": "On demand",
    "m365_sources": [
     "Teams meeting transcripts",
@@ -321,6 +334,7 @@
    "title": "File reconciliation",
    "category": "Finance",
    "tier": 2,
+   "stage": "Build",
    "cadence": "On demand",
    "m365_sources": [
     "Excel"
@@ -343,6 +357,7 @@
    "title": "Data cleanup",
    "category": "Ops",
    "tier": 2,
+   "stage": "Build",
    "cadence": "On demand",
    "m365_sources": [
     "Excel"
@@ -365,6 +380,7 @@
    "title": "Readout deck",
    "category": "Reporting",
    "tier": 2,
+   "stage": "Graduate",
    "cadence": "On demand",
    "m365_sources": [
     "PowerPoint",
@@ -388,6 +404,7 @@
    "title": "Steering committee pack",
    "category": "Reporting",
    "tier": 2,
+   "stage": "Graduate",
    "cadence": "On demand",
    "m365_sources": [
     "Outlook mail",
@@ -413,6 +430,7 @@
    "title": "Contract review against a playbook",
    "category": "Ops",
    "tier": 2,
+   "stage": "Build",
    "cadence": "On demand",
    "m365_sources": [
     "Word",
@@ -436,6 +454,7 @@
    "title": "Proposal or RFP draft",
    "category": "Sales",
    "tier": 2,
+   "stage": "Build",
    "cadence": "On demand",
    "m365_sources": [
     "Word",
@@ -459,6 +478,7 @@
    "title": "End-of-day wrap",
    "category": "Briefing",
    "tier": 2,
+   "stage": "Start",
    "cadence": "Weekdays 5:00 PM",
    "m365_sources": [
     "Outlook mail",
@@ -483,6 +503,7 @@
    "title": "Friday client digest",
    "category": "Sales",
    "tier": 2,
+   "stage": "Start",
    "cadence": "Fridays 4:00 PM",
    "m365_sources": [
     "Outlook mail",
@@ -507,6 +528,7 @@
    "title": "Vendor inbox triage",
    "category": "Ops",
    "tier": 2,
+   "stage": "Start",
    "cadence": "Every 2 hours, business hours",
    "m365_sources": [
     "Shared mailbox in Outlook",
@@ -530,6 +552,7 @@
    "title": "Overdue invoice reminders",
    "category": "Finance",
    "tier": 2,
+   "stage": "Start",
    "cadence": "Every morning",
    "m365_sources": [
     "Excel workbook",
@@ -553,6 +576,7 @@
    "title": "Support ticket triage",
    "category": "Triage",
    "tier": 2,
+   "stage": "Start",
    "cadence": "On demand",
    "m365_sources": [
     "Shared mailbox in Outlook",
@@ -578,6 +602,7 @@
    "title": "Project dashboard",
    "category": "Reporting",
    "tier": 2,
+   "stage": "Graduate",
    "cadence": "On demand",
    "m365_sources": [
     "Outlook mail",
@@ -604,6 +629,7 @@
    "title": "Catch-up after time away",
    "category": "Briefing",
    "tier": 2,
+   "stage": "Start",
    "cadence": "On demand",
    "m365_sources": [
     "Outlook mail",
@@ -627,6 +653,7 @@
    "title": "Out-of-office handover",
    "category": "Ops",
    "tier": 2,
+   "stage": "Start",
    "cadence": "On demand",
    "m365_sources": [
     "Word",
@@ -651,6 +678,7 @@
    "title": "Topic synthesis",
    "category": "Research",
    "tier": 2,
+   "stage": "Graduate",
    "cadence": "On demand",
    "m365_sources": [
     "Outlook mail",
@@ -675,6 +703,7 @@
    "title": "Onboarding checklist from SOPs",
    "category": "HR",
    "tier": 2,
+   "stage": "Build",
    "cadence": "On demand",
    "m365_sources": [
     "OneDrive or SharePoint folder of SOPs",
@@ -698,6 +727,7 @@
    "title": "New-hire welcome sequence",
    "category": "HR",
    "tier": 2,
+   "stage": "Start",
    "cadence": "On demand",
    "m365_sources": [
     "Outlook mail and calendar",
@@ -721,6 +751,7 @@
    "title": "Weekly LinkedIn drafts",
    "category": "Marketing",
    "tier": 3,
+   "stage": "Build",
    "cadence": "Mondays",
    "m365_sources": [
     "Web search",
@@ -746,6 +777,7 @@
    "title": "Weekly content ideas",
    "category": "Marketing",
    "tier": 3,
+   "stage": "Build",
    "cadence": "Sundays 8:00 PM",
    "m365_sources": [
     "Web search",
@@ -771,6 +803,7 @@
    "title": "Campaign brief from rough notes",
    "category": "Marketing",
    "tier": 3,
+   "stage": "Build",
    "cadence": "On demand",
    "m365_sources": [
     "Word",
@@ -794,6 +827,7 @@
    "title": "Weekly campaign analysis",
    "category": "Marketing",
    "tier": 3,
+   "stage": "Start",
    "cadence": "Fridays",
    "m365_sources": [
     "Excel export"
@@ -816,6 +850,7 @@
    "title": "Churn risk alerts",
    "category": "Sales",
    "tier": 3,
+   "stage": "Build",
    "cadence": "Mondays",
    "m365_sources": [
     "Excel or SharePoint list of usage data",
@@ -841,6 +876,7 @@
    "title": "Reorder alerts",
    "category": "Ops",
    "tier": 3,
+   "stage": "Build",
    "cadence": "Every day 6:00 AM",
    "m365_sources": [
     "Excel inventory workbook",
@@ -864,6 +900,7 @@
    "title": "Monday KPI update",
    "category": "Reporting",
    "tier": 3,
+   "stage": "Graduate",
    "cadence": "Mondays 10:00 AM",
    "m365_sources": [
     "Excel workbook"
@@ -886,6 +923,7 @@
    "title": "Budget variance commentary",
    "category": "Finance",
    "tier": 3,
+   "stage": "Build",
    "cadence": "On demand",
    "m365_sources": [
     "Excel budget workbook",
@@ -909,6 +947,7 @@
    "title": "File organization",
    "category": "Ops",
    "tier": 3,
+   "stage": "Build",
    "cadence": "On demand",
    "m365_sources": [
     "OneDrive or SharePoint folder"
@@ -931,6 +970,7 @@
    "title": "Transcript to requirements doc",
    "category": "Engineering",
    "tier": 3,
+   "stage": "Build",
    "cadence": "On demand",
    "m365_sources": [
     "Teams meeting transcripts",
@@ -954,6 +994,7 @@
    "title": "Call-notes analysis",
    "category": "Sales",
    "tier": 3,
+   "stage": "Build",
    "cadence": "On demand",
    "m365_sources": [
     "OneDrive or SharePoint folder of call notes",
@@ -977,6 +1018,7 @@
    "title": "Postmortem draft",
    "category": "Engineering",
    "tier": 3,
+   "stage": "Start",
    "cadence": "On demand",
    "m365_sources": [
     "Teams thread",
@@ -1003,6 +1045,7 @@
    "title": "Pull request summary",
    "category": "Engineering",
    "tier": 3,
+   "stage": "Build",
    "cadence": "On demand",
    "m365_sources": [
     "Word or Teams for the summary"
@@ -1027,6 +1070,7 @@
    "title": "Personal voice skill",
    "category": "Skills",
    "tier": 3,
+   "stage": "Start",
    "cadence": "On demand",
    "m365_sources": [
     "Outlook sent mail"
@@ -1049,6 +1093,7 @@
    "title": "Brand guidelines skill",
    "category": "Skills",
    "tier": 3,
+   "stage": "Build",
    "cadence": "On demand",
    "m365_sources": [
     "OneDrive or SharePoint brand guide",
@@ -1073,6 +1118,7 @@
    "title": "Knowledge base article",
    "category": "Engineering",
    "tier": 3,
+   "stage": "Build",
    "cadence": "On demand",
    "m365_sources": [
     "Word",
@@ -1096,6 +1142,7 @@
    "title": "Applying review comments",
    "category": "Ops",
    "tier": 3,
+   "stage": "Build",
    "cadence": "On demand",
    "m365_sources": [
     "Word"
@@ -1118,6 +1165,7 @@
    "title": "Event prep",
    "category": "Marketing",
    "tier": 3,
+   "stage": "Start",
    "cadence": "On demand",
    "m365_sources": [
     "Excel attendee list",
@@ -1141,6 +1189,7 @@
    "title": "Pricing scenario modeling",
    "category": "Finance",
    "tier": 3,
+   "stage": "Build",
    "cadence": "On demand",
    "m365_sources": [
     "Excel model workbook"
@@ -1163,6 +1212,7 @@
    "title": "End-of-day time tracking",
    "category": "Finance",
    "tier": 3,
+   "stage": "Build",
    "cadence": "Weekdays 5:30 PM",
    "m365_sources": [
     "Outlook calendar",

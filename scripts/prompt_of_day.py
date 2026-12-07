@@ -67,13 +67,16 @@ def clip(text: str, n: int) -> str:
 
 
 # ------------------------------------------------------------------ selection
-def pick(usecases: list[dict], posts: list[dict], force: str = "") -> tuple[dict, bool]:
+def pick(usecases: list[dict], posts: list[dict], force: str = "", order: str = "journey") -> tuple[dict, bool]:
     """The use case to post next, and whether a new cycle starts with it.
 
     posts is the archive, newest first. Rules: approved only; nothing repeats until
-    every approved one has been used; never the same category two posts in a row;
-    lowest tier first; then the category with the most left, so no category is stranded
-    at the end; then the order in the library.
+    every approved one has been used; never the same category two posts in a row.
+    order = "journey" (default): Start (email, inbox, calendar, briefings) before Build
+    (other routines) before Graduate (research and reporting); within a stage, lowest
+    tier first, and a scheduled task before an on-demand one at the same tier.
+    order = "tier": the same without the stage. Remaining ties go to the category with
+    the most left, so none is stranded at the end, then to the order in the library.
     """
     approved = [u for u in usecases if u.get("status") == "approved"]
     if force:
@@ -92,8 +95,12 @@ def pick(usecases: list[dict], posts: list[dict], force: str = "") -> tuple[dict
     previous = posts[0]["category"] if posts else ""
     allowed = [u for u in pool if u["category"] != previous] or pool
     left = Counter(u["category"] for u in pool)
-    order = {u["id"]: i for i, u in enumerate(usecases)}
-    return min(allowed, key=lambda u: (u["tier"], -left[u["category"]], order[u["id"]])), new_cycle
+    position = {u["id"]: i for i, u in enumerate(usecases)}
+
+    def rank(u: dict) -> tuple:
+        stage = (uc.STAGES.index(u.get("stage") or uc.stage_for(u)),) if order == "journey" else ()
+        return stage + (u["tier"], 0 if uc.is_scheduled(u) else 1, -left[u["category"]], position[u["id"]])
+    return min(allowed, key=rank), new_cycle
 
 
 # ----------------------------------------------------------------- LinkedIn
@@ -321,7 +328,7 @@ def run(cfg: dict, today: str, use_ai: bool = True, force: str = "", feed: bool 
             for ext in ("html", "txt"):
                 (PAGES / f"{today}-{replaced['id']}.{ext}").unlink(missing_ok=True)
 
-    case, new_cycle = pick(cases, posts, force)
+    case, new_cycle = pick(cases, posts, force, pod.get("order", "journey"))
     if new_cycle:
         for c in cases:
             if c.get("status") == "approved":
@@ -343,7 +350,7 @@ def run(cfg: dict, today: str, use_ai: bool = True, force: str = "", feed: bool 
 
     post = {
         "n": n, "date": today, "id": case["id"], "title": case["title"], "category": case["category"],
-        "tier": case["tier"], "original_product": case["original_product"], "cadence": case["cadence"],
+        "tier": case["tier"], "stage": case.get("stage") or uc.stage_for(case), "original_product": case["original_product"], "cadence": case["cadence"],
         "cycle": int(lib.get("cycle", 1)), "page": f"prompts/{name}.html", "linkedin": text,
         "hook_title": hook_for(case["title"], n), "prompt": case["copilot_prompt"],
         "problem": (polished or {}).get("situation") or case.get("problem", ""),

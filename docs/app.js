@@ -707,6 +707,7 @@
     meta.appendChild(el("span", { text: "#" + p.n }));
     meta.appendChild(el("span", { class: "tag", text: p.category }));
     meta.appendChild(el("span", { text: p.original_product }));
+    if (p.stage) meta.appendChild(el("span", { text: "Stage: " + p.stage }));
     var kids = [el("h3", null, [page ? el("a", { href: page, text: p.title }) : p.title]), meta,
                 el("p", { class: "post-text", text: p.problem || "" })];
     if (full) {

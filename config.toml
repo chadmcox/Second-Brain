@@ -60,6 +60,11 @@ enabled = true
 weekdays_only = true
 hashtags = ["CopilotCowork", "MicrosoftCopilot"]   # a third tag comes from the category
 max_chars = 1300                # the build fails when a post is longer
+# order: "journey" follows how people adopt Cowork: Start (email, inbox, calendar,
+# briefings), then Build (scheduled routines), then Graduate (research and reporting),
+# scheduled tasks first within each stage. "tier" orders by how many sources
+# mention a use case, ignoring the journey.
+order = "journey"
 site_link_base = ""             # empty = site.url + "prompts/"
 # Override a category's hashtag in this table, e.g. Finance = "FinanceOps"
 [prompt_of_day.category_tags]

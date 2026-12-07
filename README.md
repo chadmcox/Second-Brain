@@ -118,9 +118,14 @@ github.com, or run **Prompt of the Day > Run workflow** with `approve_ids` set t
 needs *Settings > Actions > General > Workflow permissions > Allow GitHub Actions to create and
 approve pull requests*.
 
-**Prompt of the Day** (weekdays, 6:05 am Phoenix) picks the next approved, unposted use case:
-tier 1 first, never the same category two days running, and nothing repeats until every approved
-use case has been used (then a new cycle starts). It writes the page, the `.txt`, the archive
+**Prompt of the Day** (weekdays, 6:05 am Phoenix) picks the next approved, unposted use case.
+The order follows how people adopt Cowork: email is where most start, most usage then comes from
+scheduled tasks, and people graduate to research and reporting. Each use case has a `stage`:
+**Start** (email, inbox, calendar, briefings), **Build** (other routines) or **Graduate**
+(research and reporting). Start comes before Build before Graduate; within a stage, lower tier
+first and a scheduled task before an on-demand one. It never posts the same category two days
+running, and nothing repeats until every approved use case has been used (then a new cycle
+starts). Set `order = "tier"` under `[prompt_of_day]` to ignore stages and order by tier only. It writes the page, the `.txt`, the archive
 (`docs/data/prompts.json`) and the feed items, and records `posted_on` in the library. To post a
 specific one, run the workflow by hand with `use_case_id`. If the LinkedIn text is longer than
 `max_chars` (1,300), the run fails and publishes nothing.

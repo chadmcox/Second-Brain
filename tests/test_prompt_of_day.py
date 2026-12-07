@@ -99,6 +99,42 @@ class SelectionTests(Base):
         self.assertEqual([p["n"] for p in self.run_days(6)], [1, 2, 3, 4, 5, 6])
 
 
+class JourneyOrderTests(Base):
+    """Email first, then scheduled routines, then research and reporting."""
+    sched = "Every weekday at 7 AM, build the list for [project]. Show me before sharing."
+    plain = "Build the list for [project] from my files. Show me before sharing."
+    cases = [
+        case("research", "Research", tier=1, stage="Graduate", copilot_prompt=plain),
+        case("routine", "Ops", tier=1, stage="Build", copilot_prompt=plain),
+        case("mail-late", "Triage", tier=3, stage="Start"),
+        case("briefing", "Briefing", tier=3, stage="Start", cadence="Weekdays 7 AM", copilot_prompt=sched),
+    ]
+
+    def test_journey_order_beats_tier(self):
+        # Start first (scheduled before on-demand at the same tier), then Build, then Graduate,
+        # even though the Graduate item is tier 1.
+        self.assertEqual([p["id"] for p in self.run_days(4)], ["briefing", "mail-late", "routine", "research"])
+
+    def test_posts_record_their_stage(self):
+        self.assertEqual(self.run_days(1)[0]["stage"], "Start")
+
+    def test_tier_order_can_be_switched_back_in_config(self):
+        cfg = dict(CFG, prompt_of_day={**CFG["prompt_of_day"], "order": "tier"})
+        ids = [pod.run(cfg, d, use_ai=False, feed=False)["id"] for d in weekdays(MONDAY, 4)]
+        self.assertEqual(ids[:2], ["research", "routine"])             # tier 1 first, journey ignored
+
+    def test_stage_rules(self):
+        f = uc.stage_for
+        self.assertEqual(f({"category": "Research"}), "Graduate")
+        self.assertEqual(f({"category": "Reporting", "copilot_prompt": "Email me the report"}), "Graduate")
+        self.assertEqual(f({"category": "Briefing"}), "Start")
+        self.assertEqual(f({"category": "Sales", "copilot_prompt": "Draft replies to my inbox"}), "Start")
+        self.assertEqual(f({"category": "Ops", "copilot_prompt": "Compare stock levels in a workbook"}), "Build")
+        self.assertTrue(uc.is_scheduled({"cadence": "Fridays 2:00 PM"}))
+        self.assertFalse(uc.is_scheduled({"cadence": "On demand"}))
+        self.assertTrue(uc.validate(case("x", "Ops", stage="Later")))
+
+
 class ReviewGateTests(Base):
     cases = [case("ok", "Briefing"), case("draft", "Triage", status="draft", origin="model",
                                           source_urls=["https://example.com/x"]),

@@ -240,6 +240,7 @@ def build_use_case(reply: dict, cand: dict, taken: set[str], page_text: str, ce:
             "m365_sources": list(dict.fromkeys(sources)), "prerequisites": list(dict.fromkeys(prereqs)),
             "copilot_prompt": texts["copilot_prompt"], "problem": texts["problem"],
             "why_it_helps": texts["why_it_helps"], "tip": texts["tip"], "claimed_time_saved": claim}
+    case["stage"] = uc.stage_for(case)
     retier(case, ce)
     errs = uc.validate(case)
     return (None, "; ".join(errs)) if errs else (case, "")

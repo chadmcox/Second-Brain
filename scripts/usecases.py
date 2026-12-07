@@ -15,6 +15,9 @@ CATEGORIES = ["Briefing", "Triage", "Meetings", "Reporting", "Research", "Sales"
               "Finance", "Ops", "HR", "Marketing", "Engineering", "Skills"]
 PRODUCTS = ["Copilot Cowork", "Claude Cowork", "Both"]
 STATUSES = ["draft", "approved", "not_applicable"]
+# The adoption path seen in practice: people start with email, most usage then comes from
+# scheduled tasks, and they graduate to research and reporting. Used to order the daily pick.
+STAGES = ["Start", "Build", "Graduate"]
 
 CONNECTOR_NOTE = "A plugin or Power Platform connector for {tool} (not built in)"
 
@@ -75,6 +78,23 @@ def domain(url: str) -> str:
     return host[4:] if host.startswith("www.") else host
 
 
+def is_scheduled(case: dict) -> bool:
+    return not str(case.get("cadence", "")).lower().startswith("on demand")
+
+
+EMAIL_WORDS = re.compile(r"\b(e-?mails?|inbox|mailbox|reminders?|repl(?:y|ies))\b", re.I)
+
+
+def stage_for(case: dict) -> str:
+    """Start: email, inbox, calendar and briefings. Graduate: research and reporting.
+    Build: every other routine, which is where scheduled tasks mostly live."""
+    if case.get("category") in ("Research", "Reporting"):
+        return "Graduate"
+    if case.get("category") in ("Briefing", "Triage") or EMAIL_WORDS.search(case.get("copilot_prompt", "")):
+        return "Start"
+    return "Build"
+
+
 def tier_for(distinct_sources: int, tier1_at: int = 4, tier2_at: int = 2) -> int:
     """1 = appears in many sources, 2 = several, 3 = few."""
     return 1 if distinct_sources >= tier1_at else 2 if distinct_sources >= tier2_at else 3
@@ -114,6 +134,8 @@ def validate(uc: dict) -> list[str]:
         errs.append(f"category must be one of {CATEGORIES}")
     if uc.get("original_product") not in PRODUCTS:
         errs.append(f"original_product must be one of {PRODUCTS}")
+    if uc.get("stage", STAGES[0]) not in STAGES:
+        errs.append(f"stage must be one of {STAGES}")
     if uc.get("tier") not in (1, 2, 3):
         errs.append("tier must be 1, 2 or 3")
     if need("title") and len(uc["title"]) > 70:
