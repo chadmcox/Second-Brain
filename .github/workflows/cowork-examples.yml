@@ -1,0 +1,86 @@
+name: Find Cowork examples
+
+# Once a week: read the pages in the cowork_examples group of config.toml (and new
+# Cowork posts from the tracked feeds), extract examples, and rewrite them as Copilot
+# Cowork use cases. New use cases are DRAFTS: they never post until you approve them.
+#
+# Drafts arrive as a pull request so you can review the diff. If nothing new was
+# drafted, the reading state is saved straight to main (like the news data).
+#
+# One-time setting for the pull request step: Settings > Actions > General >
+# Workflow permissions > "Allow GitHub Actions to create and approve pull requests".
+
+on:
+  schedule:
+    - cron: "20 13 * * 1"       # Mondays 13:20 UTC = 6:20 am in Phoenix
+  workflow_dispatch:
+
+permissions:
+  contents: write         # push the branch
+  pull-requests: write    # open the review pull request
+
+concurrency:
+  group: update-news
+  cancel-in-progress: false
+
+jobs:
+  examples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Skip while a review pull request is open
+        id: open
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(gh api "repos/$GITHUB_REPOSITORY/pulls?state=open&per_page=100" \
+              --jq '[.[] | select(.head.ref | startswith("cowork-examples/"))] | length')
+          echo "open=$n" >> "$GITHUB_OUTPUT"
+          if [ "$n" != "0" ]; then echo "A Cowork examples pull request is still open. Merge or close it first."; fi
+
+      - name: Check the pipeline
+        if: steps.open.outputs.open == '0'
+        run: python -m unittest discover -s tests
+
+      - name: Find examples and draft use cases
+        if: steps.open.outputs.open == '0'
+        env:   # needed for extraction and rewriting; without them pages are only listed as pending
+          SUMMARY_ENDPOINT: ${{ secrets.SUMMARY_ENDPOINT }}
+          SUMMARY_API_KEY: ${{ secrets.SUMMARY_API_KEY }}
+          SUMMARY_MODEL: ${{ secrets.SUMMARY_MODEL }}
+        run: python scripts/cowork_examples.py
+
+      - name: Publish
+        if: steps.open.outputs.open == '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/cowork_candidates.json data/cowork_usecases.json docs/data/prompts.json
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          if git diff --cached --quiet -- data/cowork_usecases.json; then
+            # Only reading state changed: no use case to review.
+            git commit -m "Update Cowork example pages"
+            git pull --rebase --autostash
+            git push
+            exit 0
+          fi
+          branch="cowork-examples/$(date -u +%Y-%m-%d)"
+          git checkout -b "$branch"
+          git commit -m "Weekly Cowork examples: new draft use cases"
+          git push origin "$branch"
+          gh api "repos/$GITHUB_REPOSITORY/pulls" \
+            -f title="Cowork examples: new drafts to review ($(date -u +%Y-%m-%d))" \
+            -f head="$branch" -f base="${{ github.event.repository.default_branch }}" \
+            -f body="New or updated use cases from the weekly search. Review each entry in data/cowork_usecases.json. New ones are status \"draft\" and are never posted until approved: after merging, run Prompt of the Day > Run workflow with approve_ids, or change status to \"approved\" on github.com. To undo, close this pull request." \
+            || echo "::error::Could not open the pull request. Turn on Settings > Actions > General > Allow GitHub Actions to create and approve pull requests. The branch $branch was pushed."

@@ -7,7 +7,7 @@
   var DAY = 86400000;
   var PAGE = 120;
   var KNOWN_LANES = ["copilot", "copilotstudio", "githubcopilot", "cowork", "autopilot", "agent365", "entra", "defender", "ai-threats", "incidents", "agent-registries", "security-agents", "foundry"];
-  var VIEWS = ["overview", "blog", "microsoft", "upcoming", "competitors", "security", "videos", "community", "models", "sources"];
+  var VIEWS = ["overview", "blog", "prompts", "microsoft", "upcoming", "competitors", "security", "videos", "community", "models", "sources"];
   var FEEDS = { microsoft: "microsoft", competitors: "competitor", security: "security", videos: "video" };
   var DEFAULTS = { scope: "", theme: "", status: "", range: "30", q: "", key: "", roadmap: "" };
 
@@ -673,6 +673,137 @@
     });
   }
 
+  // ------------------------------------------------- prompt of the day
+  // Written by scripts/prompt_of_day.py (posts, review) and scripts/cowork_examples.py (discovery).
+  var prompts = null;
+  var podFilter = { category: "", product: "" };
+
+  function loadPrompts(done) {
+    if (prompts && !prompts.loading) { done(); return; }
+    if (prompts) { prompts.waiting.push(done); return; }
+    prompts = { loading: true, waiting: [done] };
+    fetch("data/prompts.json", { cache: "no-cache" })
+      .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(function (json) { return json && Array.isArray(json.posts) ? json : { posts: [] }; })
+      .catch(function () { return { posts: [], failed: true }; })
+      .then(function (json) { var waiting = prompts.waiting; prompts = json; waiting.forEach(function (f) { f(); }); });
+  }
+
+  function copyButton(label, getText) {
+    var btn = el("button", { class: "tool", type: "button", text: label });
+    btn.addEventListener("click", function () {
+      function done(ok) { btn.textContent = ok ? "Copied" : "Copy failed: open the page"; setTimeout(function () { btn.textContent = label; }, 2500); }
+      if (navigator.clipboard) navigator.clipboard.writeText(getText() || "").then(function () { done(true); }, function () { done(false); });
+      else done(false);
+    });
+    return btn;
+  }
+
+  function promptCard(p, full) {
+    var page = safeUrl(new URL(p.page, location.href).href);
+    var meta = el("p", { class: "post-meta" });
+    var when = Date.parse(p.date || "");
+    if (when) meta.appendChild(el("span", { text: fmtShort.format(new Date(when + 12 * 3600000)) }));
+    meta.appendChild(el("span", { text: "#" + p.n }));
+    meta.appendChild(el("span", { class: "tag", text: p.category }));
+    meta.appendChild(el("span", { text: p.original_product }));
+    var kids = [el("h3", null, [page ? el("a", { href: page, text: p.title }) : p.title]), meta,
+                el("p", { class: "post-text", text: p.problem || "" })];
+    if (full) {
+      kids.push(el("pre", { class: "prompt-text", text: p.prompt || "" }));
+      kids.push(el("p", { class: "post-text", text: "Why it works: " + (p.why || "") }));
+      kids.push(el("p", { class: "post-text", text: "Tip: " + (p.tip || "") }));
+    }
+    var actions = [copyButton("Copy LinkedIn post", function () { return p.linkedin; })];
+    if (full) actions.push(copyButton("Copy prompt", function () { return p.prompt; }));
+    if (page) actions.push(el("a", { class: "tool", href: page, text: "Open page" }));
+    kids.push(el("p", { class: "blog-actions" }, actions));
+    return el("article", { class: "post" }, kids);
+  }
+
+  function renderPrompts() {
+    loadPrompts(function () {
+      if (state.view !== "prompts") return;
+      var posts = prompts.posts || [];
+      var today = clear($("prompt-today"));
+      $("prompt-today-title").textContent = posts.length && posts[0].date === (function (d) {
+        return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); })(new Date())
+        ? "Today's prompt" : "Latest prompt";
+      $("prompts-note").textContent = prompts.generated ? "Updated " + fmtFull.format(new Date(prompts.generated)) + "." : "";
+      if (!posts.length) {
+        today.appendChild(el("p", { class: "empty", text: prompts.failed
+          ? "No prompts yet. The first one appears after the “Prompt of the Day” workflow has run on a weekday."
+          : "No prompts yet." }));
+      } else {
+        today.appendChild(promptCard(posts[0], true));
+      }
+
+      var rest = posts.slice(1);
+      function pickFilter(key, value) { podFilter[key] = podFilter[key] === value ? "" : value; renderPrompts(); }
+      function chipsFor(id, key, values) {
+        var box = clear($(id));
+        var base = rest.filter(function (p) { return !podFilter[key === "category" ? "product" : "category"] || p[key === "category" ? "original_product" : "category"] === podFilter[key === "category" ? "product" : "category"]; });
+        box.appendChild(chip("All", base.length, !podFilter[key], "", function () { podFilter[key] = ""; renderPrompts(); }));
+        values.forEach(function (v) {
+          var n = base.filter(function (p) { return p[key === "category" ? "category" : "original_product"] === v; }).length;
+          box.appendChild(chip(v, n, podFilter[key] === v, "", function () { pickFilter(key, v); }));
+        });
+      }
+      var cats = [], prods = [];
+      rest.forEach(function (p) {
+        if (cats.indexOf(p.category) < 0) cats.push(p.category);
+        if (prods.indexOf(p.original_product) < 0) prods.push(p.original_product);
+      });
+      chipsFor("chips-prompt-cat", "category", cats.sort());
+      chipsFor("chips-prompt-product", "product", prods.sort());
+      var list = clear($("prompt-archive"));
+      var shown = rest.filter(function (p) {
+        return (!podFilter.category || p.category === podFilter.category) && (!podFilter.product || p.original_product === podFilter.product);
+      });
+      if (!shown.length) list.appendChild(el("p", { class: "empty", text: rest.length ? "No earlier prompts match." : "The archive fills up after the second prompt." }));
+      shown.forEach(function (p) { list.appendChild(promptCard(p, false)); });
+
+      var review = clear($("prompt-review"));
+      var drafts = prompts.review || [];
+      $("review-note").textContent = drafts.length ? drafts.length + " waiting." : "";
+      if (!drafts.length) review.appendChild(el("p", { class: "empty", text: "No drafts are waiting for review." }));
+      drafts.forEach(function (d) {
+        var meta = el("p", { class: "post-meta" }, [el("span", { class: "tag", text: d.category }), el("span", { text: d.original_product }),
+          el("span", { text: "Tier " + d.tier }), el("span", { class: "key", text: "Draft: not approved" })]);
+        var links = (d.source_urls || []).map(function (u) {
+          var s = safeUrl(u);
+          return s ? el("a", { class: "tool", href: s, target: "_blank", rel: "noopener noreferrer", text: new URL(s).hostname.replace(/^www\./, "") }) : "";
+        });
+        review.appendChild(el("article", { class: "post" }, [el("h3", { text: d.title }), meta,
+          links.length ? el("p", { class: "blog-actions" }, links) : ""]));
+      });
+    });
+  }
+
+  function renderDiscovery() {
+    loadPrompts(function () {
+      var d = prompts.discovery;
+      var wrap = $("discovery-wrap");
+      if (!d || !(d.pages || []).length) { wrap.hidden = true; return; }
+      wrap.hidden = false;
+      var note = "Last read " + fmtFull.format(new Date(d.generated)) + ". " + d.candidates + " example" + (d.candidates === 1 ? "" : "s") + " found.";
+      if (!d.ai) note += " The AI secrets are not set, so " + d.pending_pages + " page" + (d.pending_pages === 1 ? " is" : "s are") + " waiting to be read for examples and nothing unreviewed is published.";
+      else if (d.waiting) note += " " + d.waiting + " waiting to be turned into drafts.";
+      $("discovery-note").textContent = note;
+      var body = clear($("discovery-body"));
+      d.pages.forEach(function (p) {
+        var url = safeUrl(p.url);
+        body.appendChild(el("tr", null, [
+          el("td", null, [url ? el("a", { href: url, target: "_blank", rel: "noopener noreferrer", text: p.name }) : p.name]),
+          el("td", { text: p.product || "" }),
+          el("td", { text: String(p.count || 0) }),
+          el("td", null, [p.status === "failed" ? el("span", { class: "bad", text: "Could not read" }) : document.createTextNode(p.status === "extracted" ? "Read" : "Pending"),
+            p.status === "failed" && p.error ? el("small", { text: p.error }) : ""])
+        ]));
+      });
+    });
+  }
+
   // -------------------------------------------------------------- sources
   function renderSources() {
     var body = clear($("sources-body"));
@@ -698,6 +829,7 @@
       ]));
     });
     $("summary-state").textContent = data.summaries ? "AI summaries on the last run: " + data.summaries + "." : "";
+    renderDiscovery();
   }
 
   // --------------------------------------------------------------- render
@@ -714,11 +846,13 @@
     $("view-upcoming").hidden = state.view !== "upcoming";
     $("view-sources").hidden = state.view !== "sources";
     $("view-blog").hidden = state.view !== "blog";
+    $("view-prompts").hidden = state.view !== "prompts";
+    if (state.view === "prompts") { renderPrompts(); document.title = "Prompt of the Day | " + ((data && data.site.title) || "Copilot & Agent Watch"); return; }
     if (state.view === "blog") { renderBlog(); document.title = "Blog | " + ((data && data.site.title) || "Copilot & Agent Watch"); return; }
     if (!data) return;
     if (!data.generated) {
       // Nothing collected yet: the message below explains how to start.
-      ["view-overview", "view-feed", "view-models", "view-community", "view-upcoming", "view-sources", "view-blog"].forEach(function (id) { $(id).hidden = true; });
+      ["view-overview", "view-feed", "view-models", "view-community", "view-upcoming", "view-sources", "view-blog", "view-prompts"].forEach(function (id) { $(id).hidden = true; });
       return;
     }
     if (state.view === "overview") renderOverview();
@@ -728,7 +862,7 @@
     else if (state.view === "upcoming") renderUpcoming();
     else renderSources();
     var label = { overview: "Overview", microsoft: "Microsoft", competitors: "Competitors",
-      security: "Threat intel", videos: "Videos", community: "Community", upcoming: "Upcoming", models: "Models", blog: "Blog", sources: "Sources" }[state.view];
+      security: "Threat intel", videos: "Videos", community: "Community", upcoming: "Upcoming", models: "Models", blog: "Blog", prompts: "Prompt of the Day", sources: "Sources" }[state.view];
     document.title = label + " | " + data.site.title;
   }
 

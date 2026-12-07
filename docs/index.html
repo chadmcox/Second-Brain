@@ -32,6 +32,7 @@
   <nav class="tabs" aria-label="Sections">
     <a href="#overview" data-view="overview">Overview</a>
     <a href="#blog" data-view="blog">Blog</a>
+    <a href="#prompts" data-view="prompts">Prompt of the Day</a>
     <a href="#microsoft" data-view="microsoft">Microsoft</a>
     <a href="#upcoming" data-view="upcoming">Upcoming</a>
     <a href="#competitors" data-view="competitors">Competitors</a>
@@ -155,6 +156,27 @@
     <div id="blog-list" class="posts blog-list"></div>
   </section>
 
+  <section id="view-prompts" class="view" hidden>
+    <h2 id="prompt-today-title">Cowork Prompt of the Day</h2>
+    <p class="lede">One Copilot Cowork prompt each weekday, adapted for Microsoft 365 from examples people share publicly. Replace the [bracket] placeholders, try it, and check what Cowork produces before you rely on it. Time-saved figures appear only when a source reports one, and they are the source's claim, not ours. <span id="prompts-note"></span></p>
+    <div id="prompt-today" class="posts"></div>
+    <h2>Archive</h2>
+    <div class="filters community-filters">
+      <div class="filter-row">
+        <span class="filter-label" id="lbl-prompt-cat">Category</span>
+        <div class="chips" id="chips-prompt-cat" role="group" aria-labelledby="lbl-prompt-cat"></div>
+      </div>
+      <div class="filter-row">
+        <span class="filter-label" id="lbl-prompt-product">Original product</span>
+        <div class="chips" id="chips-prompt-product" role="group" aria-labelledby="lbl-prompt-product"></div>
+      </div>
+    </div>
+    <div id="prompt-archive" class="posts blog-list"></div>
+    <h2>Review</h2>
+    <p class="lede">Drafts found by the weekly search. They are not eligible for posting until they are approved, and the prompt text stays out of view until then. <span id="review-note"></span></p>
+    <div id="prompt-review" class="posts"></div>
+  </section>
+
   <section id="view-sources" class="view" hidden>
     <h2>Where the posts come from</h2>
     <p class="lede">The collector reads each source once a day. Sites without an RSS feed are read from their news page instead.</p>
@@ -162,6 +184,14 @@
       <table class="sources">
         <thead><tr><th scope="col">Source</th><th scope="col">Read as</th><th scope="col">Posts kept</th><th scope="col">Last read</th></tr></thead>
         <tbody id="sources-body"></tbody>
+      </table>
+    </div>
+    <h2>Cowork example pages</h2>
+    <p class="lede" id="discovery-note">The weekly search reads these pages for examples of Cowork tasks.</p>
+    <div class="table-wrap" id="discovery-wrap" hidden>
+      <table class="sources">
+        <thead><tr><th scope="col">Page</th><th scope="col">About</th><th scope="col">Examples found</th><th scope="col">State</th></tr></thead>
+        <tbody id="discovery-body"></tbody>
       </table>
     </div>
     <h2>About this page</h2>
