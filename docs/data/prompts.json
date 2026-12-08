@@ -1,6 +1,32 @@
 {
  "posts": [
   {
+   "n": 2,
+   "date": "2026-12-08",
+   "id": "inbox-triage",
+   "title": "Inbox triage",
+   "category": "Triage",
+   "tier": 1,
+   "stage": "Start",
+   "original_product": "Both",
+   "cadence": "On demand",
+   "cycle": 1,
+   "page": "prompts/2026-12-08-inbox-triage.html",
+   "linkedin": "Cowork prompt of the day #2: Inbox triage\n\nUnread mail piles up and the urgent messages hide among the rest.\n\nTry this in Copilot Cowork:\nGo through my unread email from the last 24 hours. Sort each into Reply today, This week, FYI or Escalate to [manager]. For each Reply today item, draft a two-to-three sentence reply in my tone. Don't send anything.\n\nWhy it works: Every message gets a bucket and the urgent ones arrive with a draft, so you review instead of write.\nTip: Run it once by hand and adjust the buckets before you ask Cowork to repeat it.\n\nhttps://chadmcox.github.io/Second-Brain/prompts/2026-12-08-inbox-triage.html\n\n#CopilotCowork #MicrosoftCopilot #Productivity\n\nPersonal views, not my employer's.",
+   "hook_title": "Cowork prompt of the day #2: Inbox triage",
+   "prompt": "Go through my unread email from the last 24 hours. Sort each into Reply today, This week, FYI or Escalate to [manager]. For each Reply today item, draft a two-to-three sentence reply in my tone. Don't send anything.",
+   "problem": "Unread mail piles up and the urgent messages hide among the rest.",
+   "why": "Every message gets a bucket and the urgent ones arrive with a draft, so you review instead of write.",
+   "tip": "Run it once by hand and adjust the buckets before you ask Cowork to repeat it.",
+   "m365_sources": [
+    "Outlook mail"
+   ],
+   "prerequisites": [],
+   "source_urls": [],
+   "claimed_time_saved": "",
+   "ai": false
+  },
+  {
    "n": 1,
    "date": "2026-12-07",
    "id": "morning-briefing",
@@ -199,5 +225,5 @@
    }
   ]
  },
- "generated": "2026-12-07T18:46:29+00:00"
+ "generated": "2026-12-08T23:58:05+00:00"
 }
