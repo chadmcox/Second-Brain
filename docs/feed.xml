@@ -4,7 +4,92 @@
     <title>Copilot &amp; Agent Watch</title>
     <link>https://chadmcox.github.io/Second-Brain/</link>
     <description>Microsoft Copilot, agent, Entra and Defender updates plus competitor moves, in one feed.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 20:59:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 01:58:43 +0000</lastBuildDate>
+    <item>
+      <title>[BleepingComputer] AARP takes systems offline over AI-related security concerns</title>
+      <link>https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/</link>
+      <guid isPermaLink="false">6a72d12fd233</guid>
+      <pubDate>Tue, 08 Dec 2026 01:25:53 +0000</pubDate>
+      <description>AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]</description>
+      <category>ai-threats</category>
+    </item>
+    <item>
+      <title>[Microsoft Developer] Fabric IQ: Ontology to Working Fabric Experiences</title>
+      <link>https://www.youtube.com/watch?v=K-Gvgb4MZx4</link>
+      <guid isPermaLink="false">226869d9fc1b</guid>
+      <pubDate>Mon, 07 Dec 2026 23:28:15 +0000</pubDate>
+      <description>Learn how Fabric IQ ontology gives AI agents a shared, governed understanding of enterprise data. Explore how ontologies connect business concepts, relationships, metrics, rules, and real-time data without duplicating it. See how the Ontology Agent can generate models from existing Fabric data and support agents, dashboards, and custom applications. The session concludes with practical guidance for applying…</description>
+    </item>
+    <item>
+      <title>[NVIDIA] American Manufacturing Needs You, NVIDIA’s Suppliers Say</title>
+      <link>https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/</link>
+      <guid isPermaLink="false">9dc88386aad0</guid>
+      <pubDate>Mon, 07 Dec 2026 23:05:46 +0000</pubDate>
+      <description>In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But […]</description>
+    </item>
+    <item>
+      <title>[BleepingComputer] Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach</title>
+      <link>https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/</link>
+      <guid isPermaLink="false">cf2ee3bf2ebd</guid>
+      <pubDate>Mon, 07 Dec 2026 22:15:18 +0000</pubDate>
+      <description>Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[NVIDIA] NVIDIA Open Models Invite Researchers to Break Ground Across Fields</title>
+      <link>https://blogs.nvidia.com/blog/neurips-open-models-research/</link>
+      <guid isPermaLink="false">f54128ca3bfc</guid>
+      <pubDate>Mon, 07 Dec 2026 22:09:17 +0000</pubDate>
+      <description>Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta […]</description>
+    </item>
+    <item>
+      <title>[Microsoft] Hosted agents on your own AKS cluster, in public preview</title>
+      <link>https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/</link>
+      <guid isPermaLink="false">be98d7e70bd3</guid>
+      <pubDate>Mon, 07 Dec 2026 21:32:38 +0000</pubDate>
+      <description>Hosted agents in Foundry Agent Service can now be deployed to your own Azure Kubernetes Service (AKS) cluster, in public preview. Foundry manages and invokes the agents with the same APIs, azd flow and endpoint; the compute runs on your cluster. Here's how it works and how to get started.</description>
+      <category>foundry</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] LG Energy Solution cyberattack disrupts global production</title>
+      <link>https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/</link>
+      <guid isPermaLink="false">cc94864bdd52</guid>
+      <pubDate>Mon, 07 Dec 2026 20:30:40 +0000</pubDate>
+      <description>LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[Google] Sheets canvas is now available in 28 additional languages</title>
+      <link>https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html</link>
+      <guid isPermaLink="false">a27f6f99c2d6</guid>
+      <pubDate>Mon, 07 Dec 2026 18:51:31 +0000</pubDate>
+      <description>Earlier this year, we introduced Sheets canvas, a Gemini-powered capability that turns your spreadsheet data into custom, interactive mini-apps using simple natural language prompts. Previously available in English, Sheets canvas is now expanding to 28 additional languages: Spanish, Portuguese, Japanese, Korean, Italian, French, German, Chinese Simplified, Dutch, Hebrew, Polish, Turkish, Czech, Indonesian, Malay…</description>
+    </item>
+    <item>
+      <title>[BleepingComputer] HashiCorp GitHub breach exposes keys used to publish software</title>
+      <link>https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/</link>
+      <guid isPermaLink="false">4f7e68e6c7ce</guid>
+      <pubDate>Mon, 07 Dec 2026 18:25:28 +0000</pubDate>
+      <description>Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[Microsoft] Announcing Azure Speech LLM 11-2026: 103 Languages Across 166 Locales</title>
+      <link>https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/</link>
+      <guid isPermaLink="false">a894ca2c48eb</guid>
+      <pubDate>Mon, 07 Dec 2026 18:02:11 +0000</pubDate>
+      <description>Azure Speech LLM 11-2026 expands multilingual transcription to 103 languages across 114 locales, with faster processing and improved recognition.</description>
+      <category>foundry</category>
+    </item>
+    <item>
+      <title>[The Hacker News] AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets</title>
+      <link>https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html</link>
+      <guid isPermaLink="false">d045c31613bf</guid>
+      <pubDate>Mon, 07 Dec 2026 17:50:04 +0000</pubDate>
+      <description>An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack "faster and more technically complex than the last." According to CrowdStrike Counter Adversary Operations (CAO), the "human guided agentic attack" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo</description>
+      <category>ai-threats</category>
+      <category>incidents</category>
+    </item>
     <item>
       <title>[Microsoft] What makes a @premierleague legend?</title>
       <link>https://www.youtube.com/shorts/Jq9D97LSjQg</link>
@@ -374,7 +459,7 @@
       <category>ai-threats</category>
     </item>
     <item>
-      <title>[Salesforce] Don’t vibe code your CRM — vibe code with it</title>
+      <title>[Salesforce] Don’t Vibe Code Your CRM — Vibe Code With It</title>
       <link>https://www.salesforce.com/news/stories/vibe-code-with-your-crm/</link>
       <guid isPermaLink="false">a15013035909</guid>
       <pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
@@ -568,88 +653,6 @@
       <pubDate>Thu, 03 Dec 2026 20:26:56 +0000</pubDate>
       <description>Catching up on an issue shouldn’t mean scrolling through events or repeatedly selecting Load more to follow the conversation.</description>
       <category>githubcopilot</category>
-    </item>
-    <item>
-      <title>[Microsoft] Connect Azure DevOps, Trello, Cypress, and more to Copilot</title>
-      <link>https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/</link>
-      <guid isPermaLink="false">0f31db0be004</guid>
-      <pubDate>Thu, 03 Dec 2026 20:05:47 +0000</pubDate>
-      <description>You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you c…</description>
-      <category>githubcopilot</category>
-    </item>
-    <item>
-      <title>[Google] Faster, more accurate real-time speech translation in Google Meet with Gemini 4 Live Translate</title>
-      <link>https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html</link>
-      <guid isPermaLink="false">eeee3b1e9edd</guid>
-      <pubDate>Thu, 03 Dec 2026 20:05:07 +0000</pubDate>
-      <description>Starting today, real-time speech translation in Google Meet is upgrading to Gemini 4 Live Translate, our latest real-time speech-to-speech translation model. Building on our recent expansion to 63 languages across web, Android, and iOS (with listening support on Google Meet hardware devices), this update cuts initial translation wait times nearly in half so multilingual meetings move closer to the pace of live…</description>
-    </item>
-    <item>
-      <title>[Google] Introducing mid-conversation instructions in the Gemini API</title>
-      <link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</link>
-      <guid isPermaLink="false">cc1f9018dde7</guid>
-      <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
-      <description>Mid-conversation instruction and tool changes preview</description>
-    </item>
-    <item>
-      <title>[Google] Catch up on missed meetings with video recaps in Google Meet</title>
-      <link>https://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html</link>
-      <guid isPermaLink="false">5ea276156660</guid>
-      <pubDate>Thu, 03 Dec 2026 17:54:29 +0000</pubDate>
-      <description>To help you quickly catch up on discussions you may have missed, Google Meet now creates a short video recap for meetings when recording and Take notes for me are active. Powered by Google Vids, your meeting recap will provide a synthesis of key moments from the discussion with an AI-narrated summary, derived from the meeting notes and video recording. Instead of watching a full recording or reading a long…</description>
-    </item>
-    <item>
-      <title>[The Hacker News] ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories</title>
-      <link>https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html</link>
-      <guid isPermaLink="false">8ec3d30069e3</guid>
-      <pubDate>Thu, 03 Dec 2026 17:45:35 +0000</pubDate>
-      <description>It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,</description>
-      <category>ai-threats</category>
-    </item>
-    <item>
-      <title>[Microsoft] SHA-256 Git repositories are now in public preview</title>
-      <link>https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/</link>
-      <guid isPermaLink="false">d1f734b58091</guid>
-      <pubDate>Thu, 03 Dec 2026 17:11:20 +0000</pubDate>
-      <description>Support for Git repositories that use SHA-256 is now available in public preview on github.com and GitHub Enterprise Cloud with data residency, giving you a more secure alternative to SHA-1 for new r…</description>
-      <category>githubcopilot</category>
-    </item>
-    <item>
-      <title>[The Hacker News] Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware</title>
-      <link>https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html</link>
-      <guid isPermaLink="false">e1d559ef09a5</guid>
-      <pubDate>Thu, 03 Dec 2026 17:04:49 +0000</pubDate>
-      <description>Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the</description>
-      <category>ai-threats</category>
-    </item>
-    <item>
-      <title>[Microsoft Developer] Simplify Database Troubleshooting with Database Agents | Data Exposed</title>
-      <link>https://www.youtube.com/watch?v=9GFsX1UwIQE</link>
-      <guid isPermaLink="false">14ea14e92215</guid>
-      <pubDate>Thu, 03 Dec 2026 17:00:38 +0000</pubDate>
-      <description>Discover how Database Agents can help you proactively identify, investigate, and resolve database performance issues. In this episode of Data Exposed, Patrick LeBlanc joins Anna Hoffman to explore what Database Agents are, how to configure them, and how the new contextual Copilot experience helps you better understand issues and determine what actions to take. You'll here what's next for Database Agents and the…</description>
-      <category>copilot</category>
-    </item>
-    <item>
-      <title>[Google] Introducing MedGemma 2: our most advanced open model for healthcare</title>
-      <link>https://blog.google/innovation-and-ai/technology/health/medgemma-2/</link>
-      <guid isPermaLink="false">bebb008f859a</guid>
-      <pubDate>Thu, 03 Dec 2026 17:00:00 +0000</pubDate>
-      <description>MedGemma 2 The foundation of agentic health AI</description>
-    </item>
-    <item>
-      <title>[NVIDIA] NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench</title>
-      <link>https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/</link>
-      <guid isPermaLink="false">2823d63cdd31</guid>
-      <pubDate>Thu, 03 Dec 2026 16:00:33 +0000</pubDate>
-      <description>At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences […]</description>
-    </item>
-    <item>
-      <title>[Hugging Face] Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</title>
-      <link>https://huggingface.co/blog/allenai/molmo3</link>
-      <guid isPermaLink="false">c794660dc50f</guid>
-      <pubDate>Thu, 03 Dec 2026 15:55:32 +0000</pubDate>
-      <description />
     </item>
   </channel>
 </rss>
