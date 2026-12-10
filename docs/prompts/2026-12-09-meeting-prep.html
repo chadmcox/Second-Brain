@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cowork prompt of the day #3: Customer meeting prep | Copilot &amp; Agent Watch</title>
+<meta name="description" content="Walking into a customer meeting means digging through a month of mail, chats and files first. You get one page with what changed, what is owed on both sides and what to ask.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cowork prompt of the day #3: Customer meeting prep">
+<meta property="og:description" content="Walking into a customer meeting means digging through a month of mail, chats and files first. You get one page with what changed, what is owed on both sides and what to ask.">
+<meta property="og:site_name" content="Copilot &amp; Agent Watch">
+<meta property="og:url" content="https://chadmcox.github.io/Second-Brain/prompts/2026-12-09-meeting-prep.html">
+<meta property="article:published_time" content="2026-12-09">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../style.css">
+<style>
+  .article { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1rem 2rem; }
+  .article h1 { font: 700 clamp(1.9rem, 5vw, 2.8rem)/1.05 var(--display); letter-spacing: -0.02em; margin: 0.4rem 0 0.8rem; }
+  .article h2 { font-size: 1.25rem; margin-top: 2rem; }
+  .article .meta { color: var(--muted); margin: 0; }
+  .article .lead { font-size: 1.2rem; }
+  .article li { margin-bottom: 0.35rem; }
+  .article pre.prompt { white-space: pre-wrap; word-break: break-word; font: inherit; margin: 0 0 0.8rem; padding: 1rem 1.2rem; border-left: 3px solid var(--accent); background: var(--surface); }
+</style>
+</head>
+<body>
+<main class="article">
+  <p class="meta"><a href="../#prompts">← Copilot &amp; Agent Watch: Prompt of the Day</a></p>
+  <h1>Cowork prompt of the day #3: Customer meeting prep</h1>
+  <p class="meta">Dec 9, 2026 · Prompt #3 · Meetings · Works in: Both</p>
+  <p class="lead">Walking into a customer meeting means digging through a month of mail, chats and files first.</p>
+  <h2>Try this in Copilot Cowork</h2>
+  <pre class="prompt" id="prompt">I meet [customer] about [topic] at [time]. Pull our last 30 days of email, Teams chats, the most recent deck and notes from the last meeting. Give me a one-page brief: three things to know going in, open commitments on both sides, and two questions to ask.</pre>
+  <p><button class="tool" type="button" id="copy">Copy prompt</button></p>
+  <h2>Why it works</h2>
+  <p>You get one page with what changed, what is owed on both sides and what to ask.</p>
+  <h2>Tip</h2>
+  <p>Add the meeting goal in one line so the questions point at it.</p>
+  <h2>What you need</h2>
+  <ul><li>Outlook mail</li><li>Teams chats</li><li>OneDrive and SharePoint files</li></ul>
+  
+</main>
+<footer class="footer">
+  <p>Not affiliated with Microsoft. Personal project; prompts are suggestions, so review what Cowork produces before you rely on it.</p>
+</footer>
+<script>
+  document.getElementById("copy").addEventListener("click", function () {
+    var b = this, t = document.getElementById("prompt").textContent;
+    function done(ok) { b.textContent = ok ? "Copied" : "Copy failed: select the text"; setTimeout(function () { b.textContent = "Copy prompt"; }, 2500); }
+    if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { done(true); }, function () { done(false); });
+    else done(false);
+  });
+</script>
+</body>
+</html>

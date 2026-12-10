@@ -1,6 +1,34 @@
 {
  "posts": [
   {
+   "n": 3,
+   "date": "2026-12-09",
+   "id": "meeting-prep",
+   "title": "Customer meeting prep",
+   "category": "Meetings",
+   "tier": 1,
+   "stage": "Start",
+   "original_product": "Both",
+   "cadence": "On demand",
+   "cycle": 1,
+   "page": "prompts/2026-12-09-meeting-prep.html",
+   "linkedin": "Cowork prompt of the day #3: Customer meeting prep\n\nWalking into a customer meeting means digging through a month of mail, chats and files first.\n\nTry this in Copilot Cowork:\nI meet [customer] about [topic] at [time]. Pull our last 30 days of email, Teams chats, the most recent deck and notes from the last meeting. Give me a one-page brief: three things to know going in, open commitments on both sides, and two questions to ask.\n\nWhy it works: You get one page with what changed, what is owed on both sides and what to ask.\nTip: Add the meeting goal in one line so the questions point at it.\n\nhttps://chadmcox.github.io/Second-Brain/prompts/2026-12-09-meeting-prep.html\n\n#CopilotCowork #MicrosoftCopilot #Meetings\n\nPersonal views, not my employer's.",
+   "hook_title": "Cowork prompt of the day #3: Customer meeting prep",
+   "prompt": "I meet [customer] about [topic] at [time]. Pull our last 30 days of email, Teams chats, the most recent deck and notes from the last meeting. Give me a one-page brief: three things to know going in, open commitments on both sides, and two questions to ask.",
+   "problem": "Walking into a customer meeting means digging through a month of mail, chats and files first.",
+   "why": "You get one page with what changed, what is owed on both sides and what to ask.",
+   "tip": "Add the meeting goal in one line so the questions point at it.",
+   "m365_sources": [
+    "Outlook mail",
+    "Teams chats",
+    "OneDrive and SharePoint files"
+   ],
+   "prerequisites": [],
+   "source_urls": [],
+   "claimed_time_saved": "",
+   "ai": false
+  },
+  {
    "n": 2,
    "date": "2026-12-08",
    "id": "inbox-triage",
@@ -225,5 +253,5 @@
    }
   ]
  },
- "generated": "2026-12-08T23:58:05+00:00"
+ "generated": "2026-12-10T03:59:25+00:00"
 }
