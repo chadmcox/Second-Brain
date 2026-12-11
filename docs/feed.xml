@@ -4,7 +4,377 @@
     <title>Copilot &amp; Agent Watch</title>
     <link>https://chadmcox.github.io/Second-Brain/</link>
     <description>Microsoft Copilot, agent, Entra and Defender updates plus competitor moves, in one feed.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 04:07:20 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:51:58 +0000</lastBuildDate>
+    <item>
+      <title>[The Hacker News] Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw</title>
+      <link>https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html</link>
+      <guid isPermaLink="false">9675ffafb6da</guid>
+      <pubDate>Fri, 11 Dec 2026 05:03:54 +0000</pubDate>
+      <description>Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. "Successful exploitation requires an affected application to use ASP.NET Forms</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[Microsoft Mechanics] Microsoft Execution Containers in Windows 11</title>
+      <link>https://www.youtube.com/shorts/yr998ik2zO4</link>
+      <guid isPermaLink="false">1bf54d8761c4</guid>
+      <pubDate>Fri, 11 Dec 2026 03:00:32 +0000</pubDate>
+      <description>Can you stop a local AI agent from saving files where it shouldn't? Microsoft Execution Containers in Windows 11 isolate local agents from the operations they perform. Here, an agent comparing invoices tries to save missing invoices to a cloud-synced OneDrive folder and is stopped immediately — Execution Containers and Intune policies set the boundaries for where the agent can operate. ▶ Full video…</description>
+    </item>
+    <item>
+      <title>[BleepingComputer] Exposed ransomware server reveals 238 compromised FortiGate firewalls</title>
+      <link>https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/</link>
+      <guid isPermaLink="false">2a67482d8c89</guid>
+      <pubDate>Thu, 10 Dec 2026 23:15:51 +0000</pubDate>
+      <description>An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[Microsoft] Update on the May 2026 GitHub security incident</title>
+      <link>https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</link>
+      <guid isPermaLink="false">55d125d93b23</guid>
+      <pubDate>Thu, 10 Dec 2026 22:01:44 +0000</pubDate>
+      <description>We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing.</description>
+      <category>githubcopilot</category>
+    </item>
+    <item>
+      <title>[Microsoft Copilot] Get help with your busywork | Copilot Cowork</title>
+      <link>https://www.youtube.com/watch?v=sutAuNuwAEc</link>
+      <guid isPermaLink="false">9032b0a09119</guid>
+      <pubDate>Thu, 10 Dec 2026 22:00:32 +0000</pubDate>
+      <description>Too much on your plate? Copilot Cowork can help take on complex tasks for you, so you can focus on what matters most. Just ask, step away, and come back to finished work. With Copilot Cowork, you describe what you need and Copilot makes a plan, and gets to work. Learn more: https://msft.it/6056xJwGG #MicrosoftCopilot #CopilotCowork #AIatWork</description>
+      <category>copilot</category>
+      <category>cowork</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] Microsoft releases emergency patch for new IIS zero-day exploited in attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/</link>
+      <guid isPermaLink="false">df5ee73f28a9</guid>
+      <pubDate>Thu, 10 Dec 2026 20:18:19 +0000</pubDate>
+      <description>Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[Microsoft] Issue statuses and repository boards preview improvements</title>
+      <link>https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/</link>
+      <guid isPermaLink="false">502e80a538e4</guid>
+      <pubDate>Thu, 10 Dec 2026 19:43:04 +0000</pubDate>
+      <description>Since launching the public preview of issue statuses and repository boards, we've made several improvements based on your feedback.</description>
+      <category>githubcopilot</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] ShinyHunters FBI breach exposed sensitive data of at least 100,000 people</title>
+      <link>https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/</link>
+      <guid isPermaLink="false">a5106e5cf597</guid>
+      <pubDate>Thu, 10 Dec 2026 19:39:59 +0000</pubDate>
+      <description>The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[Microsoft] Programmatic tool calling in GitHub Copilot</title>
+      <link>https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/</link>
+      <guid isPermaLink="false">a17f8b3538be</guid>
+      <pubDate>Thu, 10 Dec 2026 19:34:24 +0000</pubDate>
+      <description>You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview.</description>
+      <category>githubcopilot</category>
+    </item>
+    <item>
+      <title>[Hugging Face] The Open Data Behind Nemotron Models</title>
+      <link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
+      <guid isPermaLink="false">d144f5d457de</guid>
+      <pubDate>Thu, 10 Dec 2026 19:15:09 +0000</pubDate>
+      <description />
+    </item>
+    <item>
+      <title>[The Record] Trump cyber chief nominee vows to address escalating threats, dodges questions about 2020 election</title>
+      <link>https://therecord.media/national-cyber-director-trump</link>
+      <guid isPermaLink="false">fd233be8ebdc</guid>
+      <pubDate>Thu, 10 Dec 2026 18:45:00 +0000</pubDate>
+      <description>President Donald Trump’s nominee to be the next White House cyber czar offered vague plans on how to address the rise of AI-enabled hacks and restore the hollowed-out federal cyber workforce.</description>
+      <category>ai-threats</category>
+    </item>
+    <item>
+      <title>[The Hacker News] Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation</title>
+      <link>https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html</link>
+      <guid isPermaLink="false">e05dc292a20c</guid>
+      <pubDate>Thu, 10 Dec 2026 18:44:25 +0000</pubDate>
+      <description>A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. "An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[Microsoft] Issue artifacts are now generally available</title>
+      <link>https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/</link>
+      <guid isPermaLink="false">6e0c6d0e95f8</guid>
+      <pubDate>Thu, 10 Dec 2026 18:37:50 +0000</pubDate>
+      <description>Issue artifacts are now generally available, giving you a place to attach agent-generated outputs and other important context directly to an issue. By keeping plans, research, links, and visualizatio…</description>
+      <category>githubcopilot</category>
+    </item>
+    <item>
+      <title>[Salesforce] As Shopping Goes AI, Brand Agents Step up as Stores’ Star Associates</title>
+      <link>https://www.salesforce.com/news/stories/ai-shopping-brand-agents/</link>
+      <guid isPermaLink="false">a08e1785eb47</guid>
+      <pubDate>Thu, 10 Dec 2026 18:30:00 +0000</pubDate>
+      <description>Personal agents can automate the shopping list — but brands looking to provide a premium shopping experience need agents of their own.</description>
+      <category>personal-agents</category>
+    </item>
+    <item>
+      <title>[The Hacker News] Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls</title>
+      <link>https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html</link>
+      <guid isPermaLink="false">781c85401a2d</guid>
+      <pubDate>Thu, 10 Dec 2026 18:18:28 +0000</pubDate>
+      <description>Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Hacker News] ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories</title>
+      <link>https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html</link>
+      <guid isPermaLink="false">2871dee3b193</guid>
+      <pubDate>Thu, 10 Dec 2026 18:07:02 +0000</pubDate>
+      <description>How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There’s also a strange gap between what attackers are already doing with AI and what researchers are still trying to understand about it. Meanwhile, some</description>
+      <category>ai-threats</category>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[Google] Get more done in Chrome with 3 updates to skills</title>
+      <link>https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/</link>
+      <guid isPermaLink="false">e44053f237fe</guid>
+      <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
+      <description>With their team’s brand guide open in Chrome, a user asks Gemini in Chrome to create a skill that checks drafts against it. Later, on a colleague’s draft in Gmail, they ask “Is this ready to send?” and Gemini applies the skill and lists three fixes from t</description>
+    </item>
+    <item>
+      <title>[Microsoft] View and remove organization access to your npm packages</title>
+      <link>https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/</link>
+      <guid isPermaLink="false">0cac06b68588</guid>
+      <pubDate>Thu, 10 Dec 2026 17:57:14 +0000</pubDate>
+      <description>You can now view and remove organization access from a new Organizations section in your package settings on npmjs.com. This section is available if you maintain an npm package and have access grante…</description>
+      <category>githubcopilot</category>
+    </item>
+    <item>
+      <title>[Microsoft] GitHub Desktop 4.0: Copilot-assisted and per-account commits</title>
+      <link>https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/</link>
+      <guid isPermaLink="false">1e0058fde12f</guid>
+      <pubDate>Thu, 10 Dec 2026 17:56:49 +0000</pubDate>
+      <description>GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot groups your changes into focused commits for you.</description>
+      <category>githubcopilot</category>
+    </item>
+    <item>
+      <title>[The Hacker News] Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws</title>
+      <link>https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html</link>
+      <guid isPermaLink="false">5788999d8be2</guid>
+      <pubDate>Thu, 10 Dec 2026 17:43:18 +0000</pubDate>
+      <description>Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing. No fixed orjson release exists, and the</description>
+      <category>ai-threats</category>
+    </item>
+    <item>
+      <title>[Microsoft] Image generation in GitHub Copilot is generally available</title>
+      <link>https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/</link>
+      <guid isPermaLink="false">4cccde66b211</guid>
+      <pubDate>Thu, 10 Dec 2026 17:42:01 +0000</pubDate>
+      <description>You can describe the image you need in chat and get a file you can use in your project now that this feature is generally available.</description>
+      <category>githubcopilot</category>
+    </item>
+    <item>
+      <title>[Google] Accurate, robust transcription for real-world audio</title>
+      <link>https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/</link>
+      <guid isPermaLink="false">1bfd07aab824</guid>
+      <pubDate>Thu, 10 Dec 2026 17:06:40 +0000</pubDate>
+      <description />
+    </item>
+    <item>
+      <title>[Google] Edit HTML files from Google Drive in Google Sites</title>
+      <link>https://workspaceupdates.googleblog.com/2026/12/edit-html-files-from-google-drive-in-google-sites.html</link>
+      <guid isPermaLink="false">f8d186a3ef05</guid>
+      <pubDate>Thu, 10 Dec 2026 17:03:55 +0000</pubDate>
+      <description>You can now open HTML files stored in Google Drive directly in Google Sites on the web. With one click, your file is added to a new, private site draft — fully interactive and ready to customize. From there, you can add more content, publish the site, and share it just like any other Google Site. This makes it easy to take the dashboards, prototypes, and trackers you build with AI tools and share them with your…</description>
+    </item>
+    <item>
+      <title>[NVIDIA] Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents</title>
+      <link>https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/</link>
+      <guid isPermaLink="false">baf7193e75c1</guid>
+      <pubDate>Thu, 10 Dec 2026 17:00:35 +0000</pubDate>
+      <description>Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]</description>
+    </item>
+    <item>
+      <title>[Google] Hand off more to-dos with new connected apps in Gemini.</title>
+      <link>https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/</link>
+      <guid isPermaLink="false">e734ce7f6997</guid>
+      <pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
+      <description>We’ve launched more than 70 connected apps in Gemini to date, making it easier to hand off busywork and get more done. Instead of switching between different apps, you c…</description>
+    </item>
+    <item>
+      <title>[Google] Accurate, robust transcription for real-world audio</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/</link>
+      <guid isPermaLink="false">5c32d3a91dda</guid>
+      <pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
+      <description>Text "Introducing Gemini Transcribe Live 1 and Gemini Transcribe 1" all over a light blue background with a person icon and the Gemini spark</description>
+    </item>
+    <item>
+      <title>[Google] Preview HTML files natively in Google Drive</title>
+      <link>https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html</link>
+      <guid isPermaLink="false">aafa1e009d4c</guid>
+      <pubDate>Thu, 10 Dec 2026 16:39:32 +0000</pubDate>
+      <description>We’re introducing the ability to preview HTML (.html) files directly in Google Drive. Instead of a wall of raw code, you can now view a fully rendered, interactive version of HTML files right in the Drive file previewer on the web. With the rise of AI tools like Gemini, users are increasingly creating self-contained HTML files, such as interactive dashboards, reports, and prototypes, that bundle data, presentation…</description>
+    </item>
+    <item>
+      <title>[Google] Get more out of the Gemini app with new plugins</title>
+      <link>https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html</link>
+      <guid isPermaLink="false">47efa10d2a0d</guid>
+      <pubDate>Thu, 10 Dec 2026 16:36:31 +0000</pubDate>
+      <description>Plugins are rolling out in the Gemini app to help students, teachers, and other professionals set up useful skills and discover relevant apps for topics they care about. Plugins are bundles of Connected Apps and skills in categories like business or travel to help users get more done. Users can install plugins to access their skills and connect recommended apps for a more tailored chat experience, then call on them…</description>
+    </item>
+    <item>
+      <title>[Meta] Less busywork, more room to grow: Muse for Small Business launches in Australia</title>
+      <link>https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/</link>
+      <guid isPermaLink="false">76274f19c82a</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:49 +0000</pubDate>
+      <description>Muse for Small Business launches in Australia today bringing connected business tools and Meta activity together to help owners get work done.</description>
+      <category>personal-agents</category>
+    </item>
+    <item>
+      <title>[Hugging Face] Training the next Olmo with Google Cloud TPUs</title>
+      <link>https://huggingface.co/blog/allenai/google-cloud-neurips</link>
+      <guid isPermaLink="false">cf110853a2fa</guid>
+      <pubDate>Thu, 10 Dec 2026 15:05:52 +0000</pubDate>
+      <description />
+    </item>
+    <item>
+      <title>[GitHub] Running 10 trillion AI tokens a day at 100x lower cost: Ahmad Awais</title>
+      <link>https://www.youtube.com/shorts/MhUmAKLfpRg</link>
+      <guid isPermaLink="false">86167d55ca59</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:35 +0000</pubDate>
+      <description>What does it actually cost to run AI coding agents at trillion-token scale? In this clip from The GitHub Podcast, Command Code founder and CEO Ahmad Awais breaks down the token economics behind processing 3 to 10 trillion tokens a day. Running a single trillion tokens on frontier models like Claude Opus 5 or GPT would cost $5 million, roughly eight hours of Command Code's daily workload, whereas open-weight models…</description>
+    </item>
+    <item>
+      <title>[Microsoft Mechanics] High-Risk AI Agent Blocked by Conditional Access</title>
+      <link>https://www.youtube.com/shorts/XPBLTMwv-TA</link>
+      <guid isPermaLink="false">a89e4d6aa89c</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:18 +0000</pubDate>
+      <description>What stops an AI agent once it's high risk? A local agent asked to look up a customer by Social Security number is blocked, and Endpoint data loss prevention flags the sensitive information. Now marked high risk, the agent can't even build a Q3 revenue dashboard from Snowflake — the call never reaches the API, based on a Microsoft Entra Conditional Access rule. ▶ Full video: https://youtu.be/xBCxDEcCxH0 ▶ Learn…</description>
+      <category>entra</category>
+    </item>
+    <item>
+      <title>[The Record] Nestlé confirms data breach after two hacking groups claim responsibility</title>
+      <link>https://therecord.media/nestle-data-breach-two-groups-claim-hack</link>
+      <guid isPermaLink="false">e4915617cbe5</guid>
+      <pubDate>Thu, 10 Dec 2026 14:21:00 +0000</pubDate>
+      <description>Two cybercrime groups claimed data breaches of food and beverage giant Nestlé. The Swiss company confirmed a data breach but did not offer more specifics.</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] Nestlé confirms cyberattack impacting customer, partner data</title>
+      <link>https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/</link>
+      <guid isPermaLink="false">fc8150cb31ac</guid>
+      <pubDate>Thu, 10 Dec 2026 14:04:41 +0000</pubDate>
+      <description>Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[Google] AlphaFold Kinome: Mapping the internal wiring of the cell</title>
+      <link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</link>
+      <guid isPermaLink="false">59e896b56ef6</guid>
+      <pubDate>Thu, 10 Dec 2026 13:59:25 +0000</pubDate>
+      <description>AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.</description>
+    </item>
+    <item>
+      <title>[BleepingComputer] ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix</title>
+      <link>https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/</link>
+      <guid isPermaLink="false">6f35db08a1d7</guid>
+      <pubDate>Thu, 10 Dec 2026 12:15:11 +0000</pubDate>
+      <description>ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]</description>
+      <category>ai-threats</category>
+    </item>
+    <item>
+      <title>[The Hacker News] Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs</title>
+      <link>https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html</link>
+      <guid isPermaLink="false">9c30a7e47502</guid>
+      <pubDate>Thu, 10 Dec 2026 10:45:54 +0000</pubDate>
+      <description>Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. "The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box," the tech giant said. "The command downloads an installer that adds a malicious PDF</description>
+      <category>ai-threats</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] Cisco warns of new Secure Email Gateway zero-day exploited in attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/</link>
+      <guid isPermaLink="false">c7bf1a67ef6e</guid>
+      <pubDate>Thu, 10 Dec 2026 09:44:22 +0000</pubDate>
+      <description>Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[Hugging Face] QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU</title>
+      <link>https://huggingface.co/blog/qvac/transcribepsy2</link>
+      <guid isPermaLink="false">2a964702e794</guid>
+      <pubDate>Thu, 10 Dec 2026 09:18:08 +0000</pubDate>
+      <description />
+    </item>
+    <item>
+      <title>[BleepingComputer] Texas, Maryland confirm cyber incidents as unemployment sites go dark</title>
+      <link>https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/</link>
+      <guid isPermaLink="false">081b0cf5ae6e</guid>
+      <pubDate>Thu, 10 Dec 2026 08:01:11 +0000</pubDate>
+      <description>The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states. [...]</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[Microsoft Developer] Fixing AI's Knowledge Gap</title>
+      <link>https://www.youtube.com/shorts/_Vnu6k-NPRQ</link>
+      <guid isPermaLink="false">65b4b06984b4</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:38 +0000</pubDate>
+      <description>AI coding assistants learn from public web data, so when Azure ships a big change, they can fall behind and give you inaccurate code or answers. Watch the full episode of the Azure Essentials Show to see how the Microsoft Learn MCP Server keeps your agent current.</description>
+    </item>
+    <item>
+      <title>[Microsoft Developer] Path to Production for Agents: Defining the Decision Boundary</title>
+      <link>https://www.youtube.com/watch?v=1MwdP7SNazg</link>
+      <guid isPermaLink="false">83e9e13c24af</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:21 +0000</pubDate>
+      <description>Path to Production for Agents is a masterclass series for teams that already know what the Microsoft AI platform can do and now need to answer tougher questions from compliance teams, auditors, and regulators. Each standalone episode starts with a real stakeholder question from a regulated organization, weighs the trade-offs, clarifies what Microsoft provides and what the customer owns, and ends with a reusable…</description>
+    </item>
+    <item>
+      <title>[OpenAI] Reconstructing molecular structures with AI</title>
+      <link>https://openai.com/index/reconstructing-molecular-structures-with-ai</link>
+      <guid isPermaLink="false">f21ee4ef23ad</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+      <description>OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.</description>
+    </item>
+    <item>
+      <title>[Microsoft] Work with Word, Excel and PowerPoint files in the GitHub Copilot app</title>
+      <link>https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/</link>
+      <guid isPermaLink="false">a6ddb3058b45</guid>
+      <pubDate>Thu, 10 Dec 2026 06:51:01 +0000</pubDate>
+      <description>Not all your work happens in code, and now you can work with Word, Excel, and PowerPoint files without leaving the GitHub Copilot app. Draft a product plan, build a release presentation, or analyze p…</description>
+      <category>githubcopilot</category>
+    </item>
+    <item>
+      <title>[The Hacker News] F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability</title>
+      <link>https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html</link>
+      <guid isPermaLink="false">d9556e38583a</guid>
+      <pubDate>Thu, 10 Dec 2026 06:25:53 +0000</pubDate>
+      <description>Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team. "When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set</description>
+      <category>security-agents</category>
+      <category>ai-threats</category>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Hacker News] Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access</title>
+      <link>https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html</link>
+      <guid isPermaLink="false">226662514f44</guid>
+      <pubDate>Thu, 10 Dec 2026 06:20:08 +0000</pubDate>
+      <description>Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[CrowdStrike] CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security</title>
+      <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/</link>
+      <guid isPermaLink="false">896552123e66</guid>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+      <description />
+    </item>
+    <item>
+      <title>[Microsoft Mechanics] AI Agent Prompt Injection, Caught Live</title>
+      <link>https://www.youtube.com/shorts/C2mYexqluao</link>
+      <guid isPermaLink="false">63b8d87e9944</guid>
+      <pubDate>Thu, 10 Dec 2026 03:30:01 +0000</pubDate>
+      <description>What happens when an AI agent gets a malicious instruction? In Claude Desktop, a local agent rated low risk creates a new Microsoft Entra security group. Add one malicious line to the next prompt and the request is blocked — and the agent's risk is elevated to Medium on the back end. ▶ Full video: https://youtu.be/xBCxDEcCxH0 ▶ Learn more: https://aka.ms/SecureLocalAgents #Shorts #AIAgents #PromptInjection…</description>
+      <category>entra</category>
+    </item>
     <item>
       <title>[Microsoft] GitHub availability report: November 2026</title>
       <link>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</link>
@@ -12,6 +382,34 @@
       <pubDate>Thu, 10 Dec 2026 01:36:41 +0000</pubDate>
       <description>In November, we experienced five incidents that resulted in degraded performance across GitHub services.</description>
       <category>githubcopilot</category>
+    </item>
+    <item>
+      <title>[Hugging Face] Accelerating Color’s beta development with open models</title>
+      <link>https://huggingface.co/blog/color-speech</link>
+      <guid isPermaLink="false">f213d469e569</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description />
+    </item>
+    <item>
+      <title>[Hugging Face] Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations</title>
+      <link>https://huggingface.co/blog/evaleval-eu-ai-office</link>
+      <guid isPermaLink="false">3b535143f8aa</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description />
+    </item>
+    <item>
+      <title>[Hugging Face] Phonon TTS now speaks 15 languages</title>
+      <link>https://huggingface.co/blog/phonon-15-languages</link>
+      <guid isPermaLink="false">349bca1a08cc</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description />
+    </item>
+    <item>
+      <title>[Anthropic] Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</title>
+      <link>https://www.anthropic.com/news/risk-report-updates</link>
+      <guid isPermaLink="false">27d1cb96a513</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.</description>
     </item>
     <item>
       <title>[BleepingComputer] HashiCorp confirms Terraform cloud breach, suspends services</title>
@@ -50,6 +448,14 @@
       <pubDate>Wed, 09 Dec 2026 22:00:05 +0000</pubDate>
       <description>Microsoft Copilot may already be available in the apps you use every day—and accessing it is simpler than you might think. A common misconception is that getting started with Microsoft Copilot requires some kind of setup. But for many subscribers, there's nothing to install. If you have a Microsoft 365 Personal, Family, or Premium subscription, Microsoft Copilot may already be available in the apps you use every…</description>
       <category>copilot</category>
+    </item>
+    <item>
+      <title>[Microsoft] Help prevent risky changes before they happen with Microsoft Entra resource policy</title>
+      <link>https://techcommunity.microsoft.com/t5/microsoft-entra-blog/help-prevent-risky-changes-before-they-happen-with-microsoft/ba-p/4580046</link>
+      <guid isPermaLink="false">c477d996e5aa</guid>
+      <pubDate>Wed, 09 Dec 2026 21:27:12 +0000</pubDate>
+      <description>Managing identity securely means more than just detecting changes after they’ve occurred. In dynamic environments, administrators, automation systems, or AI agents can inadvertently make modifications that conflict with organizational standards. Microsoft Entra resource policy transforms those standards into enforceable rules, automatically evaluating them against matching Microsoft Graph requests. When enforcement…</description>
+      <category>entra</category>
     </item>
     <item>
       <title>[BleepingComputer] Bare metal host Latitude.sh breach led to customer server hacks</title>
@@ -229,313 +635,6 @@
       <description>New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.</description>
     </item>
     <item>
-      <title>[CrowdStrike] CrowdStrike Named a Market Shaper in the Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026</title>
-      <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/</link>
-      <guid isPermaLink="false">8f1de172c96b</guid>
-      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-      <description />
-    </item>
-    <item>
-      <title>[The Hacker News] Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography</title>
-      <link>https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html</link>
-      <guid isPermaLink="false">2e324e0132d8</guid>
-      <pubDate>Wed, 09 Dec 2026 04:52:38 +0000</pubDate>
-      <description>Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security</description>
-      <category>ai-threats</category>
-    </item>
-    <item>
-      <title>[Hugging Face] Can Your Agent's Memory Find the Answer? Introducing recall-eval</title>
-      <link>https://huggingface.co/blog/recall-eval</link>
-      <guid isPermaLink="false">26005cd2c688</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description />
-    </item>
-    <item>
-      <title>[BleepingComputer] Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness</title>
-      <link>https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/</link>
-      <guid isPermaLink="false">d889040e2603</guid>
-      <pubDate>Tue, 08 Dec 2026 22:56:57 +0000</pubDate>
-      <description>Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]</description>
-      <category>ai-threats</category>
-    </item>
-    <item>
-      <title>[BleepingComputer] AI-assisted hackers stole auth secrets in Apereo CAS attacks</title>
-      <link>https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/</link>
-      <guid isPermaLink="false">dfc49212c98e</guid>
-      <pubDate>Tue, 08 Dec 2026 22:26:09 +0000</pubDate>
-      <description>A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]</description>
-      <category>ai-threats</category>
-    </item>
-    <item>
-      <title>[Microsoft] Dependabot self-hosted runners will require Docker 23+</title>
-      <link>https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/</link>
-      <guid isPermaLink="false">1dc7e3cfdd23</guid>
-      <pubDate>Tue, 08 Dec 2026 22:21:55 +0000</pubDate>
-      <description>Starting February 1, 2027, Dependabot updates on self-hosted runners using Docker will require Docker Engine 23.0.0 or higher (released February 2023). If you manually pull Dependabot images for an a…</description>
-      <category>githubcopilot</category>
-    </item>
-    <item>
-      <title>[Microsoft] Dependabot alerts now pause on inactive repositories</title>
-      <link>https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/</link>
-      <guid isPermaLink="false">fc52e55b6af7</guid>
-      <pubDate>Tue, 08 Dec 2026 21:56:45 +0000</pubDate>
-      <description>GitHub now turns off Dependabot alerts on most repositories with no activity in the past year. Their existing alerts are archived, not deleted, and you can restore them at any time. With vulnerabilit…</description>
-      <category>githubcopilot</category>
-    </item>
-    <item>
-      <title>[Microsoft] Manage custom pattern dry runs via REST API</title>
-      <link>https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/</link>
-      <guid isPermaLink="false">7a54ac3fc8a9</guid>
-      <pubDate>Tue, 08 Dec 2026 21:56:25 +0000</pubDate>
-      <description>You can now start, monitor, and request cancellation of secret scanning custom pattern dry runs with the REST API.</description>
-      <category>githubcopilot</category>
-    </item>
-    <item>
-      <title>[BleepingComputer] AGCO cyberattack disrupts manufacturing, delays customer orders</title>
-      <link>https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/</link>
-      <guid isPermaLink="false">22e2fb28a2b5</guid>
-      <pubDate>Tue, 08 Dec 2026 21:55:55 +0000</pubDate>
-      <description>AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[Microsoft] Secret scanning for GitHub Actions workflow logs is generally available</title>
-      <link>https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/</link>
-      <guid isPermaLink="false">5390ccb451a0</guid>
-      <pubDate>Tue, 08 Dec 2026 21:48:06 +0000</pubDate>
-      <description>Secret scanning alerts for GitHub Actions workflow logs are now generally available. They flag supported secrets exposed in workflow logs, in addition to the masking that Actions already applies.</description>
-      <category>githubcopilot</category>
-    </item>
-    <item>
-      <title>[Microsoft Copilot] Create successful marketing briefs with Copilot Cowork</title>
-      <link>https://www.youtube.com/shorts/8DaJDCtE2OE</link>
-      <guid isPermaLink="false">507abc4f8166</guid>
-      <pubDate>Tue, 08 Dec 2026 21:00:25 +0000</pubDate>
-      <description>From prepping weekly reviews to building launch plans and campaign briefs—this is how Copilot Cowork can enhance your marketing workflows. Stay tuned for more. #MicrosoftCopilot #CopilotCowork</description>
-      <category>copilot</category>
-      <category>cowork</category>
-    </item>
-    <item>
-      <title>[BleepingComputer] ExtendThemes supply chain attack creates rogue WordPress admins</title>
-      <link>https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/</link>
-      <guid isPermaLink="false">2bc4ae3d49c2</guid>
-      <pubDate>Tue, 08 Dec 2026 20:55:48 +0000</pubDate>
-      <description>A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[Microsoft] Secure your repository in two minutes with gh secure</title>
-      <link>https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</link>
-      <guid isPermaLink="false">170c13f7447a</guid>
-      <pubDate>Tue, 08 Dec 2026 20:06:26 +0000</pubDate>
-      <description>Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass.</description>
-      <category>githubcopilot</category>
-    </item>
-    <item>
-      <title>[Hugging Face] SPECTER3: Embeddings for scientific search and patent retrieval</title>
-      <link>https://huggingface.co/blog/allenai/specter3</link>
-      <guid isPermaLink="false">7f54199f24ce</guid>
-      <pubDate>Tue, 08 Dec 2026 20:06:21 +0000</pubDate>
-      <description />
-    </item>
-    <item>
-      <title>[BleepingComputer] Texas Workforce Commission down for days amid account hijack reports</title>
-      <link>https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/</link>
-      <guid isPermaLink="false">8eda00cb7d4d</guid>
-      <pubDate>Tue, 08 Dec 2026 19:34:56 +0000</pubDate>
-      <description>The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing "emergency maintenance." The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, bank details and MFA settings. [...]</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[Microsoft] New Lightfield detector, fewer Google false positives</title>
-      <link>https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga/</link>
-      <guid isPermaLink="false">c0e2cfbd71a9</guid>
-      <pubDate>Tue, 08 Dec 2026 19:32:08 +0000</pubDate>
-      <description>This update expands secret scanning's detection coverage:</description>
-      <category>githubcopilot</category>
-    </item>
-    <item>
-      <title>[Microsoft] ClickFix campaign targets crypto users with AI coding agent</title>
-      <link>https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/</link>
-      <guid isPermaLink="false">dedb8d5ba319</guid>
-      <pubDate>Tue, 08 Dec 2026 19:31:32 +0000</pubDate>
-      <description>Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data.</description>
-      <category>ai-threats</category>
-    </item>
-    <item>
-      <title>[BleepingComputer] Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days</title>
-      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/</link>
-      <guid isPermaLink="false">2ce83e887d1b</guid>
-      <pubDate>Tue, 08 Dec 2026 19:03:53 +0000</pubDate>
-      <description>Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[Microsoft Copilot] How marketing teams use Copilot Cowork in their workflow</title>
-      <link>https://www.youtube.com/watch?v=r1A380ru_i4</link>
-      <guid isPermaLink="false">59fda8e55066</guid>
-      <pubDate>Tue, 08 Dec 2026 18:26:02 +0000</pubDate>
-      <description>As a Product Marketing Manager, Rajiv uses Copilot Cowork to turn data into marketing campaigns that help grow the business. How will you use Cowork in your workflow? Learn more: https://msft.it/6051xTaFd #MicrosoftCopilot #CopilotCowork</description>
-      <category>copilot</category>
-      <category>cowork</category>
-    </item>
-    <item>
-      <title>[The Record] Australian postal service hack impacts 5 million, exposes employee salary and investment data</title>
-      <link>https://therecord.media/australia-post-hacked-employee-customer-data-breached</link>
-      <guid isPermaLink="false">f5bcae1797f8</guid>
-      <pubDate>Tue, 08 Dec 2026 18:08:00 +0000</pubDate>
-      <description>Australia Post's current and former employees fared worse in a recent data breach than customers did — their stolen information included salary information and retirement fund names.</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[OpenAI] Scaling a coordinated response to critical vulnerabilities</title>
-      <link>https://openai.com/index/vulnerability-response-with-ai</link>
-      <guid isPermaLink="false">32a73805d662</guid>
-      <pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
-      <description>Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.</description>
-    </item>
-    <item>
-      <title>[Salesforce] SmallBusinessLoans Launches Alto, an AI Agent Powered by Salesforce, to Modernize Small Business Marketplace Experiences</title>
-      <link>https://www.salesforce.com/news/linked-content/smallbusinessloans-launches-alto-an-ai-agent-powered-by-salesforce-to-modernize-small-business-marketplace-experiences/</link>
-      <guid isPermaLink="false">5c782255d8cd</guid>
-      <pubDate>Tue, 08 Dec 2026 17:43:30 +0000</pubDate>
-      <description />
-    </item>
-    <item>
-      <title>[Google] Create comics with Gemini Notebook.</title>
-      <link>https://blog.google/innovation-and-ai/products/gemini-notebook/comic/</link>
-      <guid isPermaLink="false">e1db7cbefbeb</guid>
-      <pubDate>Tue, 08 Dec 2026 17:00:00 +0000</pubDate>
-      <description>Turn your notes into comics with Google's Gemini Notebook and the Nano Banana 3 model. Customize styles and see how to create your own.</description>
-    </item>
-    <item>
-      <title>[Google] Create and edit images in Search with Nano Banana 3, our best image model yet.</title>
-      <link>https://blog.google/products-and-platforms/products/search/nano-banana-3-search/</link>
-      <guid isPermaLink="false">6beea8712156</guid>
-      <pubDate>Tue, 08 Dec 2026 17:00:00 +0000</pubDate>
-      <description>Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.</description>
-    </item>
-    <item>
-      <title>[Microsoft] Extend Copilot with the expertise and systems your business already runs on</title>
-      <link>https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/extend-copilot-with-the-expertise-and-systems-your-business/ba-p/4580082</link>
-      <guid isPermaLink="false">509465b6598d</guid>
-      <pubDate>Tue, 08 Dec 2026 17:00:00 +0000</pubDate>
-      <description>At Microsoft Ignite last month, we shared how Copilot is expanding with Home, Cowork, Code, Autopilot, and new plugins for functional teams. The most valuable AI at work is grounded in the context of your work, and as organizations become Frontier Firms, where people and AI agents work side by side, connecting Copilot to the knowledge, processes, and systems the business already runs on helps shape it around the…</description>
-      <category>copilot</category>
-      <category>cowork</category>
-      <category>autopilot</category>
-    </item>
-    <item>
-      <title>[Google] Introducing Nano Banana 3 and a fresh new image experience in Gemini</title>
-      <link>https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/</link>
-      <guid isPermaLink="false">279f7439f928</guid>
-      <pubDate>Tue, 08 Dec 2026 17:00:00 +0000</pubDate>
-      <description>a YouTube video showing Nano Banana 3 in Gemini</description>
-    </item>
-    <item>
-      <title>[Google] See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.</title>
-      <link>https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/</link>
-      <guid isPermaLink="false">2539737451c2</guid>
-      <pubDate>Tue, 08 Dec 2026 17:00:00 +0000</pubDate>
-      <description>Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.</description>
-    </item>
-    <item>
-      <title>[BleepingComputer] Nestlé investigates cyberattack claimed by two hacking groups</title>
-      <link>https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/</link>
-      <guid isPermaLink="false">a4adf45fc6d3</guid>
-      <pubDate>Tue, 08 Dec 2026 16:41:24 +0000</pubDate>
-      <description>Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[The Hacker News] 531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories</title>
-      <link>https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html</link>
-      <guid isPermaLink="false">2da8441cf1ff</guid>
-      <pubDate>Tue, 08 Dec 2026 16:41:03 +0000</pubDate>
-      <description>Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign "tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a</description>
-      <category>ai-threats</category>
-    </item>
-    <item>
-      <title>[NVIDIA] Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA</title>
-      <link>https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/</link>
-      <guid isPermaLink="false">f86062a39cd2</guid>
-      <pubDate>Tue, 08 Dec 2026 16:12:03 +0000</pubDate>
-      <description>Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]</description>
-    </item>
-    <item>
-      <title>[Microsoft Mechanics] Find and Secure Local Agents with Microsoft Agent 365</title>
-      <link>https://www.youtube.com/watch?v=xBCxDEcCxH0</link>
-      <guid isPermaLink="false">ae40823119cc</guid>
-      <pubDate>Tue, 08 Dec 2026 16:00:12 +0000</pubDate>
-      <description>Bring the AI agents that run locally on your endpoints under the same identity, policy and security controls you already use. See every local agent on your managed devices with Agent 365, isolate its execution in Microsoft Execution Containers on Windows 11, and define read, write and deny paths for each agent with Intune Agent Containment policies. Give each agent its own identity and scope its access with…</description>
-      <category>agent365</category>
-    </item>
-    <item>
-      <title>[Salesforce] SMB Leaders Say AI Helps Them Stay Competitive and Lean, Even as 54% Lack In-House Agent-Building Expertise</title>
-      <link>https://www.salesforce.com/news/stories/smb-ai-trends/</link>
-      <guid isPermaLink="false">5d77041f8b42</guid>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <description>A survey of 3,100 SMB leaders across 18 markets finds most say AI lets their small teams do more, and 89% expect to increase their AI investment.</description>
-    </item>
-    <item>
-      <title>[Microsoft] Secure and govern Microsoft Copilot and Cowork: Ignite 2026 updates</title>
-      <link>https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/secure-and-govern-microsoft-copilot-and-cowork-ignite-2026/ba-p/4580096</link>
-      <guid isPermaLink="false">3702814779d9</guid>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <description>Every conversation about AI adoption eventually becomes a conversation about trust. Leaders already know Copilot is useful. They want to know whether they can turn it on broadly without losing control of their data. Microsoft Copilot is built on trust, through our commitments and protections and the tools and controls you configure. This year’s updates help you: Protect what AI can access and use Safeguard sensitive…</description>
-      <category>copilot</category>
-      <category>cowork</category>
-    </item>
-    <item>
-      <title>[The Record] Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack</title>
-      <link>https://therecord.media/agco-agriculture-company-ptx-hacked</link>
-      <guid isPermaLink="false">96005a4e359c</guid>
-      <pubDate>Tue, 08 Dec 2026 15:45:00 +0000</pubDate>
-      <description>Georgia-based AGCO reported to the SEC that a cyberattack has shut down PTx — its flagship smart farming and autonomous system — since November.</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[The Record] California lawmakers push aggressive new AI safety legislation</title>
-      <link>https://therecord.media/california-lawmakers-push-ai-safety-legislation</link>
-      <guid isPermaLink="false">747fb8ed275d</guid>
-      <pubDate>Tue, 08 Dec 2026 15:08:00 +0000</pubDate>
-      <description>The bill, released at the start of the state’s new legislative session, mandates that AI developers publish periodic reports documenting how much time they spend on model safety efforts and retain independent third-parties to assess them.</description>
-      <category>ai-threats</category>
-    </item>
-    <item>
-      <title>[BleepingComputer] When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks</title>
-      <link>https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/</link>
-      <guid isPermaLink="false">02d9e4e0324b</guid>
-      <pubDate>Tue, 08 Dec 2026 15:01:11 +0000</pubDate>
-      <description>Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[Microsoft] Foundry hosted agents: run coding harnesses like OpenCode and Pi</title>
-      <link>https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/</link>
-      <guid isPermaLink="false">1e34820a7880</guid>
-      <pubDate>Tue, 08 Dec 2026 14:34:28 +0000</pubDate>
-      <description>Run an open-source coding harness such as OpenCode or Pi as a Microsoft Foundry hosted agent, calling Foundry models directly with the agent's own Entra identity, with no AI gateway and no API key. Every session gets its own sandbox and keeps its home folder. Tested end to end on December 3, 2026.</description>
-      <category>foundry</category>
-      <category>entra</category>
-    </item>
-    <item>
-      <title>[Google] Nano Banana 3 brings precise creative control to your images</title>
-      <link>https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/</link>
-      <guid isPermaLink="false">00e8920eed20</guid>
-      <pubDate>Tue, 08 Dec 2026 14:20:38 +0000</pubDate>
-      <description />
-    </item>
-    <item>
-      <title>[The Hacker News] Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack</title>
-      <link>https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html</link>
-      <guid isPermaLink="false">7553aa309634</guid>
-      <pubDate>Tue, 08 Dec 2026 13:31:48 +0000</pubDate>
-      <description>Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven "cybersecurity event." Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted. Last week, Fortra said it took immediate precautionary measures,</description>
-      <category>ai-threats</category>
-      <category>incidents</category>
-    </item>
-    <item>
       <title>[Skill of the Day] #2 Inbox triage rules</title>
       <link>https://chadmcox.github.io/Second-Brain/skills/2026-12-08-inbox-triage-rules.html</link>
       <guid isPermaLink="false">skill-2026-12-08-inbox-triage-rules</guid>
@@ -552,113 +651,6 @@
       <description>Unread mail piles up and the urgent messages hide among the rest. Every message gets a bucket and the urgent ones arrive with a draft, so you review instead of write.</description>
       <category>Copilot Cowork</category>
       <category>Triage</category>
-    </item>
-    <item>
-      <title>[The Hacker News] 5 AI Attacks of 2026: What to Test on Your Website Now</title>
-      <link>https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html</link>
-      <guid isPermaLink="false">6e42c3d280e3</guid>
-      <pubDate>Tue, 08 Dec 2026 11:39:46 +0000</pubDate>
-      <description>TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your web app exposes. Start your 30-day free trial → The systems in these attacks were familiar:</description>
-      <category>ai-threats</category>
-    </item>
-    <item>
-      <title>[BleepingComputer] CISA orders feds to mitigate exploited Exchange flaw by Thursday</title>
-      <link>https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/</link>
-      <guid isPermaLink="false">85e6e5cbc307</guid>
-      <pubDate>Tue, 08 Dec 2026 11:35:20 +0000</pubDate>
-      <description>The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[BleepingComputer] Australia Post discloses data breach affecting 5 million customers</title>
-      <link>https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/</link>
-      <guid isPermaLink="false">1163ce3ad3d7</guid>
-      <pubDate>Tue, 08 Dec 2026 09:57:06 +0000</pubDate>
-      <description>Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[BleepingComputer] Woolworths shuts down website, online shopping after new breach</title>
-      <link>https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/</link>
-      <guid isPermaLink="false">dc67830f2927</guid>
-      <pubDate>Tue, 08 Dec 2026 08:38:40 +0000</pubDate>
-      <description>Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[Microsoft Developer] Introduction to the Customer Scenario</title>
-      <link>https://www.youtube.com/watch?v=ffIzLfEg2zQ</link>
-      <guid isPermaLink="false">0b8a0d99dd73</guid>
-      <pubDate>Tue, 08 Dec 2026 08:00:07 +0000</pubDate>
-      <description>Path to Production for Agents is a masterclass series for teams that already know what the Microsoft AI platform can do and now need to answer the harder questions that come from compliance teams, auditors, and regulators. Each standalone episode starts with a real question from a stakeholder in a regulated organization, weighs the trade-offs, makes clear what Microsoft provides and what stays with the customer, and…</description>
-    </item>
-    <item>
-      <title>[OpenAI] Perplexity builds and secures AI search with Codex and Daybreak</title>
-      <link>https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex</link>
-      <guid isPermaLink="false">cc87b25e8611</guid>
-      <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
-      <description>See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.</description>
-      <category>security-agents</category>
-    </item>
-    <item>
-      <title>[BleepingComputer] Fortra revokes all Cobalt Strike license keys after cyberattack</title>
-      <link>https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/</link>
-      <guid isPermaLink="false">b2fc4fa53f79</guid>
-      <pubDate>Tue, 08 Dec 2026 07:36:09 +0000</pubDate>
-      <description>Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an "AI-driven cybersecurity event." [...]</description>
-      <category>ai-threats</category>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[CrowdStrike] CrowdStrike Advances Open Standards for AI Agent Security</title>
-      <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/</link>
-      <guid isPermaLink="false">78257cacf45b</guid>
-      <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-      <description />
-    </item>
-    <item>
-      <title>[OpenAI] Millennium expands access to OpenAI models and expertise</title>
-      <link>https://openai.com/index/millennium-expands-openai-access</link>
-      <guid isPermaLink="false">9d8294588bf0</guid>
-      <pubDate>Tue, 08 Dec 2026 05:00:00 +0000</pubDate>
-      <description>Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.</description>
-    </item>
-    <item>
-      <title>[BleepingComputer] AARP takes systems offline over AI-related security concerns</title>
-      <link>https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/</link>
-      <guid isPermaLink="false">6a72d12fd233</guid>
-      <pubDate>Tue, 08 Dec 2026 01:25:53 +0000</pubDate>
-      <description>AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]</description>
-      <category>ai-threats</category>
-    </item>
-    <item>
-      <title>[Hugging Face] Post-quantum SSH on the Hub</title>
-      <link>https://huggingface.co/blog/ssh-post-quantum</link>
-      <guid isPermaLink="false">58b934a41ffd</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description />
-    </item>
-    <item>
-      <title>[Microsoft] GitHub Copilot in Visual Studio — November update</title>
-      <link>https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/</link>
-      <guid isPermaLink="false">eaddcded09da</guid>
-      <pubDate>Mon, 07 Dec 2026 23:47:58 +0000</pubDate>
-      <description>You can now customize GitHub Copilot in Visual Studio with more control over context, permissions, and tools in the November 2026 update.</description>
-      <category>githubcopilot</category>
-    </item>
-    <item>
-      <title>[Microsoft Developer] Fabric IQ: Ontology to Working Fabric Experiences</title>
-      <link>https://www.youtube.com/watch?v=K-Gvgb4MZx4</link>
-      <guid isPermaLink="false">226869d9fc1b</guid>
-      <pubDate>Mon, 07 Dec 2026 23:28:15 +0000</pubDate>
-      <description>Learn how Fabric IQ ontology gives AI agents a shared, governed understanding of enterprise data. Explore how ontologies connect business concepts, relationships, metrics, rules, and real-time data without duplicating it. See how the Ontology Agent can generate models from existing Fabric data and support agents, dashboards, and custom applications. The session concludes with practical guidance for applying…</description>
-    </item>
-    <item>
-      <title>[NVIDIA] American Manufacturing Needs You, NVIDIA’s Suppliers Say</title>
-      <link>https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/</link>
-      <guid isPermaLink="false">9dc88386aad0</guid>
-      <pubDate>Mon, 07 Dec 2026 23:05:46 +0000</pubDate>
-      <description>In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But […]</description>
     </item>
     <item>
       <title>[Skill of the Day] #1 Email reply voice</title>
