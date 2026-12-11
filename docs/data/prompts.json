@@ -1,6 +1,32 @@
 {
  "posts": [
   {
+   "n": 4,
+   "date": "2026-12-10",
+   "id": "calendar-cleanup",
+   "title": "Calendar cleanup",
+   "category": "Triage",
+   "tier": 1,
+   "stage": "Start",
+   "original_product": "Both",
+   "cadence": "On demand",
+   "cycle": 1,
+   "page": "prompts/2026-12-10-calendar-cleanup.html",
+   "linkedin": "Cowork prompt of the day #4: Calendar cleanup\n\nNext week's calendar fills up with conflicts and meetings nobody prepared for.\n\nTry this in Copilot Cowork:\nReview my calendar for next week. Flag conflicts, meetings with no agenda, and recurring meetings I've declined three or more times. Propose two 2-hour focus blocks. Show me the changes before applying any.\n\nWhy it works: You see the problems and a proposed fix, and nothing changes until you approve it.\nTip: Run it on Friday afternoon so you can decline meetings before the week starts.\n\nhttps://chadmcox.github.io/Second-Brain/prompts/2026-12-10-calendar-cleanup.html\n\n#CopilotCowork #MicrosoftCopilot #Productivity\n\nPersonal views, not my employer's.",
+   "hook_title": "Cowork prompt of the day #4: Calendar cleanup",
+   "prompt": "Review my calendar for next week. Flag conflicts, meetings with no agenda, and recurring meetings I've declined three or more times. Propose two 2-hour focus blocks. Show me the changes before applying any.",
+   "problem": "Next week's calendar fills up with conflicts and meetings nobody prepared for.",
+   "why": "You see the problems and a proposed fix, and nothing changes until you approve it.",
+   "tip": "Run it on Friday afternoon so you can decline meetings before the week starts.",
+   "m365_sources": [
+    "Outlook calendar"
+   ],
+   "prerequisites": [],
+   "source_urls": [],
+   "claimed_time_saved": "",
+   "ai": false
+  },
+  {
    "n": 3,
    "date": "2026-12-09",
    "id": "meeting-prep",
@@ -253,5 +279,5 @@
    }
   ]
  },
- "generated": "2026-12-10T03:59:25+00:00"
+ "generated": "2026-12-11T06:29:22+00:00"
 }
