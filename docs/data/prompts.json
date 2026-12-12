@@ -1,6 +1,33 @@
 {
  "posts": [
   {
+   "n": 5,
+   "date": "2026-12-11",
+   "id": "meeting-recap",
+   "title": "Meeting recap",
+   "category": "Meetings",
+   "tier": 1,
+   "stage": "Start",
+   "original_product": "Both",
+   "cadence": "On demand",
+   "cycle": 1,
+   "page": "prompts/2026-12-11-meeting-recap.html",
+   "linkedin": "Cowork prompt of the day #5: Meeting recap\n\nDecisions and owners get lost when nobody writes the recap.\n\nTry this in Copilot Cowork:\nUse the transcript from today's [meeting name]. List decisions, action items with owners and dates, and open questions. Then draft a follow-up email to attendees for my review.\n\nWhy it works: Decisions, owners and dates come straight from the transcript, and the follow-up is a draft you approve.\nTip: Turn on transcription before the meeting starts, since Cowork can only use what was recorded.\n\nhttps://chadmcox.github.io/Second-Brain/prompts/2026-12-11-meeting-recap.html\n\n#CopilotCowork #MicrosoftCopilot #Meetings\n\nPersonal views, not my employer's.",
+   "hook_title": "Cowork prompt of the day #5: Meeting recap",
+   "prompt": "Use the transcript from today's [meeting name]. List decisions, action items with owners and dates, and open questions. Then draft a follow-up email to attendees for my review.",
+   "problem": "Decisions and owners get lost when nobody writes the recap.",
+   "why": "Decisions, owners and dates come straight from the transcript, and the follow-up is a draft you approve.",
+   "tip": "Turn on transcription before the meeting starts, since Cowork can only use what was recorded.",
+   "m365_sources": [
+    "Teams meeting transcripts",
+    "Outlook mail"
+   ],
+   "prerequisites": [],
+   "source_urls": [],
+   "claimed_time_saved": "",
+   "ai": false
+  },
+  {
    "n": 4,
    "date": "2026-12-10",
    "id": "calendar-cleanup",
@@ -279,5 +306,5 @@
    }
   ]
  },
- "generated": "2026-12-11T06:29:22+00:00"
+ "generated": "2026-12-12T06:26:38+00:00"
 }
