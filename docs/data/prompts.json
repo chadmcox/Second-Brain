@@ -1,6 +1,34 @@
 {
  "posts": [
   {
+   "n": 6,
+   "date": "2026-12-15",
+   "id": "friday-client-digest",
+   "title": "Friday client digest",
+   "category": "Sales",
+   "tier": 2,
+   "stage": "Start",
+   "original_product": "Both",
+   "cadence": "Fridays 4:00 PM",
+   "cycle": 1,
+   "page": "prompts/2026-12-15-friday-client-digest.html",
+   "linkedin": "Cowork prompt of the day #6: Friday client digest\n\nPromises made during the week are scattered across mail, meetings and notes.\n\nTry this in Copilot Cowork:\nEvery Friday at 4 PM, group this week's meetings, emails and notes by customer. For each customer, list decisions, open items and what we promised by when.\n\nWhy it works: Everything you owe each customer sits in one list before the weekend.\nTip: Use the digest to plan Monday's follow-ups.\n\nhttps://chadmcox.github.io/Second-Brain/prompts/2026-12-15-friday-client-digest.html\n\n#CopilotCowork #MicrosoftCopilot #Sales\n\nPersonal views, not my employer's.",
+   "hook_title": "Cowork prompt of the day #6: Friday client digest",
+   "prompt": "Every Friday at 4 PM, group this week's meetings, emails and notes by customer. For each customer, list decisions, open items and what we promised by when.",
+   "problem": "Promises made during the week are scattered across mail, meetings and notes.",
+   "why": "Everything you owe each customer sits in one list before the weekend.",
+   "tip": "Use the digest to plan Monday's follow-ups.",
+   "m365_sources": [
+    "Outlook mail",
+    "Outlook calendar",
+    "OneNote or Word notes"
+   ],
+   "prerequisites": [],
+   "source_urls": [],
+   "claimed_time_saved": "",
+   "ai": false
+  },
+  {
    "n": 5,
    "date": "2026-12-11",
    "id": "meeting-recap",
@@ -306,5 +334,5 @@
    }
   ]
  },
- "generated": "2026-12-12T06:26:38+00:00"
+ "generated": "2026-12-15T10:41:12+00:00"
 }
