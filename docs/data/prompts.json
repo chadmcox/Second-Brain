@@ -1,6 +1,33 @@
 {
  "posts": [
   {
+   "n": 7,
+   "date": "2026-12-16",
+   "id": "vendor-inbox-triage",
+   "title": "Vendor inbox triage",
+   "category": "Ops",
+   "tier": 2,
+   "stage": "Start",
+   "original_product": "Both",
+   "cadence": "Every 2 hours, business hours",
+   "cycle": 1,
+   "page": "prompts/2026-12-16-vendor-inbox-triage.html",
+   "linkedin": "Cowork prompt of the day #7: Vendor inbox triage\n\nDelays and quality problems get buried in a shared mailbox full of routine mail.\n\nTry this in Copilot Cowork:\nEvery 2 hours during business hours, review new mail in [shared mailbox]. Label each Routine, Price change, Delay, Quality issue or Needs decision. Post delays and quality issues to [Teams channel] with vendor, impact and affected orders.\n\nWhy it works: Problems reach the team's channel with the vendor and impact, and routine mail stays out of the way.\nTip: Start with a draft post for review, and let it post on its own only after you trust the labels.\n\nhttps://chadmcox.github.io/Second-Brain/prompts/2026-12-16-vendor-inbox-triage.html\n\n#CopilotCowork #MicrosoftCopilot #Operations\n\nPersonal views, not my employer's.",
+   "hook_title": "Cowork prompt of the day #7: Vendor inbox triage",
+   "prompt": "Every 2 hours during business hours, review new mail in [shared mailbox]. Label each Routine, Price change, Delay, Quality issue or Needs decision. Post delays and quality issues to [Teams channel] with vendor, impact and affected orders.",
+   "problem": "Delays and quality problems get buried in a shared mailbox full of routine mail.",
+   "why": "Problems reach the team's channel with the vendor and impact, and routine mail stays out of the way.",
+   "tip": "Start with a draft post for review, and let it post on its own only after you trust the labels.",
+   "m365_sources": [
+    "Shared mailbox in Outlook",
+    "Teams channel"
+   ],
+   "prerequisites": [],
+   "source_urls": [],
+   "claimed_time_saved": "",
+   "ai": false
+  },
+  {
    "n": 6,
    "date": "2026-12-15",
    "id": "friday-client-digest",
@@ -334,5 +361,5 @@
    }
   ]
  },
- "generated": "2026-12-15T10:53:25+00:00"
+ "generated": "2026-12-16T21:36:12+00:00"
 }

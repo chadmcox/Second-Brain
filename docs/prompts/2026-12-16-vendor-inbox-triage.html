@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cowork prompt of the day #7: Vendor inbox triage | Copilot &amp; Agent Watch</title>
+<meta name="description" content="Delays and quality problems get buried in a shared mailbox full of routine mail. Problems reach the team&#x27;s channel with the vendor and impact, and routine mail stays out of the way.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cowork prompt of the day #7: Vendor inbox triage">
+<meta property="og:description" content="Delays and quality problems get buried in a shared mailbox full of routine mail. Problems reach the team&#x27;s channel with the vendor and impact, and routine mail stays out of the way.">
+<meta property="og:site_name" content="Copilot &amp; Agent Watch">
+<meta property="og:url" content="https://chadmcox.github.io/Second-Brain/prompts/2026-12-16-vendor-inbox-triage.html">
+<meta property="article:published_time" content="2026-12-16">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../style.css">
+<style>
+  .article { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1rem 2rem; }
+  .article h1 { font: 700 clamp(1.9rem, 5vw, 2.8rem)/1.05 var(--display); letter-spacing: -0.02em; margin: 0.4rem 0 0.8rem; }
+  .article h2 { font-size: 1.25rem; margin-top: 2rem; }
+  .article .meta { color: var(--muted); margin: 0; }
+  .article .lead { font-size: 1.2rem; }
+  .article li { margin-bottom: 0.35rem; }
+  .article pre.prompt { white-space: pre-wrap; word-break: break-word; font: inherit; margin: 0 0 0.8rem; padding: 1rem 1.2rem; border-left: 3px solid var(--accent); background: var(--surface); }
+</style>
+</head>
+<body>
+<main class="article">
+  <p class="meta"><a href="../#prompts">← Copilot &amp; Agent Watch: Prompt of the Day</a></p>
+  <h1>Cowork prompt of the day #7: Vendor inbox triage</h1>
+  <p class="meta">Dec 16, 2026 · Prompt #7 · Ops · Works in: Both</p>
+  <p class="lead">Delays and quality problems get buried in a shared mailbox full of routine mail.</p>
+  <h2>Try this in Copilot Cowork</h2>
+  <pre class="prompt" id="prompt">Every 2 hours during business hours, review new mail in [shared mailbox]. Label each Routine, Price change, Delay, Quality issue or Needs decision. Post delays and quality issues to [Teams channel] with vendor, impact and affected orders.</pre>
+  <p><button class="tool" type="button" id="copy">Copy prompt</button></p>
+  <h2>Why it works</h2>
+  <p>Problems reach the team&#x27;s channel with the vendor and impact, and routine mail stays out of the way.</p>
+  <h2>Tip</h2>
+  <p>Start with a draft post for review, and let it post on its own only after you trust the labels.</p>
+  <h2>What you need</h2>
+  <ul><li>Shared mailbox in Outlook</li><li>Teams channel</li></ul>
+  
+</main>
+<footer class="footer">
+  <p>Not affiliated with Microsoft. Personal project; prompts are suggestions, so review what Cowork produces before you rely on it.</p>
+</footer>
+<script>
+  document.getElementById("copy").addEventListener("click", function () {
+    var b = this, t = document.getElementById("prompt").textContent;
+    function done(ok) { b.textContent = ok ? "Copied" : "Copy failed: select the text"; setTimeout(function () { b.textContent = "Copy prompt"; }, 2500); }
+    if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { done(true); }, function () { done(false); });
+    else done(false);
+  });
+</script>
+</body>
+</html>
