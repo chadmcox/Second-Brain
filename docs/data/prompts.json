@@ -1,6 +1,33 @@
 {
  "posts": [
   {
+   "n": 8,
+   "date": "2026-12-17",
+   "id": "overdue-invoice-reminders",
+   "title": "Overdue invoice reminders",
+   "category": "Finance",
+   "tier": 2,
+   "stage": "Start",
+   "original_product": "Both",
+   "cadence": "Every morning",
+   "cycle": 1,
+   "page": "prompts/2026-12-17-overdue-invoice-reminders.html",
+   "linkedin": "Cowork prompt of the day #8: Overdue invoice reminders\n\nOverdue invoices wait because writing the reminders is tedious.\n\nTry this in Copilot Cowork:\nEach morning, check [AR workbook] for overdue invoices. Draft a friendly reminder for 1–7 days overdue and a firmer one for 8–14 days. List anything 15+ days overdue for me to call. Drafts only.\n\nWhy it works: Reminders are drafted at the right tone for each age, and the serious cases come to you for a call.\nTip: Keep the invoice number and customer in separate columns so the drafts stay accurate.\n\nhttps://chadmcox.github.io/Second-Brain/prompts/2026-12-17-overdue-invoice-reminders.html\n\n#CopilotCowork #MicrosoftCopilot #Finance\n\nPersonal views, not my employer's.",
+   "hook_title": "Cowork prompt of the day #8: Overdue invoice reminders",
+   "prompt": "Each morning, check [AR workbook] for overdue invoices. Draft a friendly reminder for 1–7 days overdue and a firmer one for 8–14 days. List anything 15+ days overdue for me to call. Drafts only.",
+   "problem": "Overdue invoices wait because writing the reminders is tedious.",
+   "why": "Reminders are drafted at the right tone for each age, and the serious cases come to you for a call.",
+   "tip": "Keep the invoice number and customer in separate columns so the drafts stay accurate.",
+   "m365_sources": [
+    "Excel workbook",
+    "Outlook mail drafts"
+   ],
+   "prerequisites": [],
+   "source_urls": [],
+   "claimed_time_saved": "",
+   "ai": false
+  },
+  {
    "n": 7,
    "date": "2026-12-16",
    "id": "vendor-inbox-triage",
@@ -361,5 +388,5 @@
    }
   ]
  },
- "generated": "2026-12-16T21:36:12+00:00"
+ "generated": "2026-12-17T18:16:31+00:00"
 }
