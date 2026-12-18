@@ -1,6 +1,34 @@
 {
  "posts": [
   {
+   "n": 9,
+   "date": "2026-12-18",
+   "id": "end-of-day-wrap",
+   "title": "End-of-day wrap",
+   "category": "Briefing",
+   "tier": 2,
+   "stage": "Start",
+   "original_product": "Both",
+   "cadence": "Weekdays 5:00 PM",
+   "cycle": 1,
+   "page": "prompts/2026-12-18-end-of-day-wrap.html",
+   "linkedin": "Cowork prompt of the day #9: End-of-day wrap\n\nOpen loops follow you home because nothing records where the day ended.\n\nTry this in Copilot Cowork:\nEvery weekday at 5 PM, summarize what I worked on today from my sent mail, meetings and edited files. List open loops and the first thing I should do tomorrow.\n\nWhy it works: You close the day with a list of open items and a clear first task for tomorrow.\nTip: Read it before you shut the laptop and delete anything that is not real.\n\nhttps://chadmcox.github.io/Second-Brain/prompts/2026-12-18-end-of-day-wrap.html\n\n#CopilotCowork #MicrosoftCopilot #Productivity\n\nPersonal views, not my employer's.",
+   "hook_title": "Cowork prompt of the day #9: End-of-day wrap",
+   "prompt": "Every weekday at 5 PM, summarize what I worked on today from my sent mail, meetings and edited files. List open loops and the first thing I should do tomorrow.",
+   "problem": "Open loops follow you home because nothing records where the day ended.",
+   "why": "You close the day with a list of open items and a clear first task for tomorrow.",
+   "tip": "Read it before you shut the laptop and delete anything that is not real.",
+   "m365_sources": [
+    "Outlook mail",
+    "Outlook calendar",
+    "OneDrive and SharePoint files"
+   ],
+   "prerequisites": [],
+   "source_urls": [],
+   "claimed_time_saved": "",
+   "ai": false
+  },
+  {
    "n": 8,
    "date": "2026-12-17",
    "id": "overdue-invoice-reminders",
@@ -388,5 +416,5 @@
    }
   ]
  },
- "generated": "2026-12-17T18:16:31+00:00"
+ "generated": "2026-12-18T18:00:21+00:00"
 }
