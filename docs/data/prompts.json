@@ -276,11 +276,11 @@
  ],
  "review": [],
  "discovery": {
-  "generated": "2026-12-15T10:53:25+00:00",
+  "generated": "2026-12-21T21:42:57+00:00",
   "ai": false,
   "candidates": 0,
   "waiting": 0,
-  "pending_pages": 18,
+  "pending_pages": 20,
   "pages": [
    {
     "name": "A Guide to Cloud: Copilot Cowork use cases by role",
@@ -301,8 +301,8 @@
    {
     "name": "Claude AI Trainer: Claude Cowork use cases",
     "url": "https://claudeaitrainer.com/blog/claude-cowork-use-cases/",
-    "status": "failed",
-    "error": "HTTP 403 Forbidden",
+    "status": "pending",
+    "error": "",
     "count": 0,
     "product": "Claude Cowork"
    },
@@ -435,6 +435,14 @@
     "product": "Claude Cowork"
    },
    {
+    "name": "Your plugins, available across all apps",
+    "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/your-plugins-available-across-all-apps/ba-p/4582076",
+    "status": "pending",
+    "error": "",
+    "count": 0,
+    "product": "Copilot Cowork"
+   },
+   {
     "name": "claudecowork.im: scheduled tasks guide",
     "url": "https://claudecowork.im/blog/scheduled-tasks-guide",
     "status": "pending",
@@ -444,5 +452,5 @@
    }
   ]
  },
- "generated": "2026-12-21T21:34:26+00:00"
+ "generated": "2026-12-21T21:42:57+00:00"
 }
