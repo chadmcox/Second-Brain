@@ -4,13 +4,196 @@
     <title>Copilot &amp; Agent Watch</title>
     <link>https://chadmcox.github.io/Second-Brain/</link>
     <description>Microsoft Copilot, agent, Entra and Defender updates plus competitor moves, in one feed.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 19:54:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:58:59 +0000</lastBuildDate>
+    <item>
+      <title>[Microsoft] Secret scanning adds CrowdStrike and GoDaddy detectors</title>
+      <link>https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/</link>
+      <guid isPermaLink="false">a9eac28fbfb8</guid>
+      <pubDate>Wed, 23 Dec 2026 18:35:45 +0000</pubDate>
+      <description>This update expands secret scanning's detection coverage:</description>
+      <category>githubcopilot</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] W3C resets all account passwords after hackers breach its systems</title>
+      <link>https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/</link>
+      <guid isPermaLink="false">c14f20ea4642</guid>
+      <pubDate>Wed, 23 Dec 2026 18:33:14 +0000</pubDate>
+      <description>The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[Microsoft Security] Microsoft Perception | Detect Emerging Threats Playbook to Stay Ahead of AI-Powered Attacks</title>
+      <link>https://www.youtube.com/watch?v=Jv07jpqFsEU</link>
+      <guid isPermaLink="false">ee438b3edb34</guid>
+      <pubDate>Wed, 23 Dec 2026 18:30:22 +0000</pubDate>
+      <description>What if you could go from a threat intelligence blog post to a working detection without spending hours or days on analysis? In this video, our team takes a blog about ARTEX, an open-source pen testing tool that threat actors have started using, and runs it through the Detect Emerging Threats agentic playbook in Perception. You'll see how: • You can start the playbook from inside the product with an article or an…</description>
+    </item>
+    <item>
+      <title>[Microsoft Security] Contain risky AI agents, not your people: Microsoft Security for AI</title>
+      <link>https://www.youtube.com/watch?v=M30OfCTktfM</link>
+      <guid isPermaLink="false">9e1e99a0c3ef</guid>
+      <pubDate>Wed, 23 Dec 2026 17:00:20 +0000</pubDate>
+      <description>The agent you approved yesterday isn't the same agent today. So how do you keep AI moving fast without losing control? Yina Arenas, Chief Product Officer for Microsoft Entra and Secure AI, is joined by Alym Rayani (VP, Microsoft Security Marketing) and Dareen Radwan (Principal Software Engineer) to walk through a four-part model for securing AI agents: know, contain, protect, and adapt. Greg Schellenberg, Director…</description>
+      <category>entra</category>
+    </item>
+    <item>
+      <title>[The Record] Fidelity becomes latest UK investment platform to report data breach</title>
+      <link>https://therecord.media/fidelity-uk-investment-platform-data-breach</link>
+      <guid isPermaLink="false">e893e1ee6018</guid>
+      <pubDate>Wed, 23 Dec 2026 16:30:00 +0000</pubDate>
+      <description>The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Hacker News] Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware</title>
+      <link>https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html</link>
+      <guid isPermaLink="false">f53af1ab990d</guid>
+      <pubDate>Wed, 23 Dec 2026 15:29:06 +0000</pubDate>
+      <description>Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lair, MyRealGames, Ziperto,</description>
+      <category>ai-threats</category>
+    </item>
+    <item>
+      <title>[GitHub] What Octoverse 2026 reveals about AI agents and developer growth | S02E10 | The GitHub Podcast</title>
+      <link>https://www.youtube.com/watch?v=8yOpC2schvk</link>
+      <guid isPermaLink="false">f2a1ef16e534</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:26 +0000</pubDate>
+      <description>In episode 10 of The GitHub Podcast Season 2, Cassidy Williams sits down with Tala from GitHub's Business Insights team to unpack the Octoverse 2026 report. Tala breaks down the "hockey stick" surge in developer activity starting in June driven by infrastructure-backed agentic workflows rather than vibe coding, as agent-authored pull requests climbed from roughly 17% in March to over 40% by September. They explore…</description>
+    </item>
+    <item>
+      <title>[BleepingComputer] InfraTrust warns of exploited network device flaws, AI-powered attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/</link>
+      <guid isPermaLink="false">df3144809d9f</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:10 +0000</pubDate>
+      <description>Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]</description>
+      <category>ai-threats</category>
+    </item>
+    <item>
+      <title>[The Record] Hackers test bank accounts after cyberattack on French accounting software firm</title>
+      <link>https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm</link>
+      <guid isPermaLink="false">8601db45fcda</guid>
+      <pubDate>Wed, 23 Dec 2026 14:33:00 +0000</pubDate>
+      <description>Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was “investigating a security problem" affecting two of its services.</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] Game marketplace itch.io discloses data breach affecting early users</title>
+      <link>https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/</link>
+      <guid isPermaLink="false">b818d4dd1419</guid>
+      <pubDate>Wed, 23 Dec 2026 13:54:39 +0000</pubDate>
+      <description>Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Hacker News] Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach</title>
+      <link>https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html</link>
+      <guid isPermaLink="false">f8548b41fbc0</guid>
+      <pubDate>Wed, 23 Dec 2026 12:09:21 +0000</pubDate>
+      <description>Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which systems the credentials unlocked, when the access began, and who was behind it remain</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] Financial services giant Voya discloses data breach affecting advisors</title>
+      <link>https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/</link>
+      <guid isPermaLink="false">6a2f2ad436db</guid>
+      <pubDate>Wed, 23 Dec 2026 10:40:05 +0000</pubDate>
+      <description>American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] ServiceNow warns of AI Platform zero-day exploited in attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/</link>
+      <guid isPermaLink="false">d4b7e7c996af</guid>
+      <pubDate>Wed, 23 Dec 2026 09:34:17 +0000</pubDate>
+      <description>ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]</description>
+      <category>ai-threats</category>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Hacker News] Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created</title>
+      <link>https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html</link>
+      <guid isPermaLink="false">d99de7097230</guid>
+      <pubDate>Wed, 23 Dec 2026 08:06:55 +0000</pubDate>
+      <description>Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company matched key IDs recorded in later successful sign-ins to client secrets that</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[Microsoft] Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access</title>
+      <link>https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/</link>
+      <guid isPermaLink="false">9a35b8d8d09e</guid>
+      <pubDate>Wed, 23 Dec 2026 03:35:12 +0000</pubDate>
+      <description>Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover.</description>
+      <category>entra</category>
+    </item>
+    <item>
+      <title>[Microsoft] Defending against a critical JSON.parse vulnerability in Node.js</title>
+      <link>https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/</link>
+      <guid isPermaLink="false">85955e349144</guid>
+      <pubDate>Wed, 23 Dec 2026 02:43:08 +0000</pubDate>
+      <description>CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps.</description>
+    </item>
+    <item>
+      <title>[Microsoft Security] Find and Fix Code Vulnerabilities Faster with Codename MDASH</title>
+      <link>https://www.youtube.com/watch?v=DeIzhz23bRQ</link>
+      <guid isPermaLink="false">5d5517441c90</guid>
+      <pubDate>Wed, 23 Dec 2026 01:00:03 +0000</pubDate>
+      <description>A FreeBSD remote code execution flaw hid for more than 20 years before AI helped find it. What is still hiding in your code? In this session, Principal Product Manager John Nix and Senior Product Manager Henrique Oliveira of Microsoft's customer value creation team introduce Codename MDASH, Microsoft Security's multi-model agentic scanning system. More than 100 specialized AI agents prepare, scan, debate, and…</description>
+      <category>security-agents</category>
+    </item>
+    <item>
+      <title>[Microsoft] Defender for SQL on Machines protection based on Microsoft Monitoring Agent (MMA) retirement</title>
+      <link>https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes#december-2026</link>
+      <guid isPermaLink="false">bc41e5ead62a</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>On February 23, 2027, MMA-based protection retires only for the Defender for SQL on Machines plan in Azure Public and Azure Government clouds. If your non-Azure SQL Server instances are protected through MMA, connect each affected machine to Azure Arc before that date to keep protection. Otherwise, protection and billing under this plan stop for those instances. You can restore protection later by completing the…</description>
+      <category>defender</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] Insurance giant Sompo warns of breach exposing 27.6 million records</title>
+      <link>https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/</link>
+      <guid isPermaLink="false">51f151ad4a65</guid>
+      <pubDate>Tue, 22 Dec 2026 22:32:06 +0000</pubDate>
+      <description>Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[Microsoft] Available today: Anthropic's Claude Opus 5.6 and Claude Sonnet 5.6 in Microsoft Copilot</title>
+      <link>https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-anthropic-s-claude-opus-5-6-and-claude-sonnet-5/ba-p/4584239</link>
+      <guid isPermaLink="false">5de816c03d3e</guid>
+      <pubDate>Tue, 22 Dec 2026 21:37:08 +0000</pubDate>
+      <description>Different work calls for different models. That's why we bring models from multiple providers into Microsoft Copilot, so you can match the model to the task. Today, we're adding Anthropic's Claude Opus 5.6 and Claude Sonnet 5.6 to that lineup. Opus 5.6 and Sonnet 5.6 are rolling out to Copilot Cowork, Copilot Studio, Copilot Chat, Word, Excel, and PowerPoint, so you can put them to work where your work already…</description>
+      <category>copilot</category>
+      <category>copilotstudio</category>
+      <category>cowork</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] Hackers breach Microsoft Cloud Partner environments at Dicker Data</title>
+      <link>https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/</link>
+      <guid isPermaLink="false">084bd074643d</guid>
+      <pubDate>Tue, 22 Dec 2026 21:25:12 +0000</pubDate>
+      <description>Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[Google] How we got Gemini back to the frontier</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</link>
+      <guid isPermaLink="false">5bc965fbf3e5</guid>
+      <pubDate>Tue, 22 Dec 2026 19:20:00 +0000</pubDate>
+      <description>Portrait of Melvin Johnson smiling, surrounded by Gemini model cards including Helium and Neon against a dark blue nebula.</description>
+    </item>
     <item>
       <title>[OpenAI] The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
       <link>https://openai.com/index/chatgpt-financial-services-updates</link>
       <guid isPermaLink="false">aeb6ccc70b9b</guid>
       <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
       <description>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</description>
+    </item>
+    <item>
+      <title>[The Record] Guitar Center says 4.3 million had payment card info stolen during Black Friday breach</title>
+      <link>https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach</link>
+      <guid isPermaLink="false">8f586e49341d</guid>
+      <pubDate>Tue, 22 Dec 2026 18:51:00 +0000</pubDate>
+      <description>The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications.</description>
+      <category>incidents</category>
     </item>
     <item>
       <title>[BleepingComputer] German police investigate teen behind AI-built Prime Market drug platform</title>
@@ -96,7 +279,7 @@
       <link>https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</link>
       <guid isPermaLink="false">7633dadf49bd</guid>
       <pubDate>Tue, 22 Dec 2026 14:53:38 +0000</pubDate>
-      <description>Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline. The</description>
+      <description>Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release</description>
       <category>ai-threats</category>
       <category>incidents</category>
     </item>
@@ -236,6 +419,14 @@
       <pubDate>Mon, 21 Dec 2026 23:15:28 +0000</pubDate>
       <description>Already have something written but want to make it clearer? Learn how Microsoft Copilot can help you rephrase a sentence, improve sentence structure and check spelling and grammar right in Word. You don’t need to start from scratch or write the perfect prompt. Start with a sentence you’ve already written, highlight what isn’t working and tell Copilot what you want to improve. You can continue the conversation to…</description>
       <category>copilot</category>
+    </item>
+    <item>
+      <title>[Microsoft] Holiday how-to, Part 2: Swap your VPN for Zero Trust access with Microsoft Entra Suite</title>
+      <link>https://techcommunity.microsoft.com/t5/microsoft-entra-blog/holiday-how-to-part-2-swap-your-vpn-for-zero-trust-access-with/ba-p/4583091</link>
+      <guid isPermaLink="false">4e2155ff1520</guid>
+      <pubDate>Mon, 21 Dec 2026 23:13:23 +0000</pubDate>
+      <description>Welcome to Part 2 of our holiday how-to series. If you missed it, start with Part 1 on least-privilege access. Start a Microsoft Entra Suite trial to build along over the break. A VPN puts people on the network, not on an app. Once someone connects, whether an employee or an attacker with stolen credentials, a compromised device can move laterally well beyond the one app they need. Running identity and network…</description>
+      <category>entra</category>
     </item>
     <item>
       <title>[BleepingComputer] Yazio data breach exposes personal data of 26.5 million users</title>
@@ -485,188 +676,6 @@
       <guid isPermaLink="false">f96f7f70a0ce</guid>
       <pubDate>Mon, 21 Dec 2026 08:00:32 +0000</pubDate>
       <description>Most AI agents look great in a pilot, then stall on governance, security, scalability and rising token costs. This episode walks through the Path to Production for Agents framework and its six pillars, which can take your agents from pilot to real impact in as little as 12 weeks. Check it out: https://www.youtube.com/watch?v=VZPAjGP3EH0</description>
-    </item>
-    <item>
-      <title>[OpenAI] GPT-Ada helps physicists make progress on decades-old problems</title>
-      <link>https://openai.com/index/gpt-ada-physics</link>
-      <guid isPermaLink="false">161319e6b534</guid>
-      <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-      <description>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.</description>
-    </item>
-    <item>
-      <title>[OpenAI] The next generation of game development</title>
-      <link>https://openai.com/index/next-generation-game-development</link>
-      <guid isPermaLink="false">f63c4d8b71c5</guid>
-      <pubDate>Mon, 21 Dec 2026 05:44:00 +0000</pubDate>
-      <description>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</description>
-    </item>
-    <item>
-      <title>[Anthropic] Updating Claude’s constitution</title>
-      <link>https://www.anthropic.com/news/updating-claudes-constitution</link>
-      <guid isPermaLink="false">ab58cf1a1316</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.</description>
-    </item>
-    <item>
-      <title>[OpenAI] Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak</title>
-      <link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
-      <guid isPermaLink="false">996a2b0ffaad</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</description>
-      <category>security-agents</category>
-    </item>
-    <item>
-      <title>[OpenAI] Hebbia gets the right answer in 40% fewer steps with GPT-6.3</title>
-      <link>https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</link>
-      <guid isPermaLink="false">1c9692f31592</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.</description>
-    </item>
-    <item>
-      <title>[Anthropic] Piloting a speed limit on AI self-improvement</title>
-      <link>https://www.anthropic.com/news/piloting-a-speed-limit</link>
-      <guid isPermaLink="false">02568edd5c6a</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>What we learned from holding a new frontier model back from capabilities research for 14 days.</description>
-    </item>
-    <item>
-      <title>[BleepingComputer] Hacker sentenced for Russian-backed attacks on U.S. energy sector</title>
-      <link>https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/</link>
-      <guid isPermaLink="false">4c1e91f01a2e</guid>
-      <pubDate>Sun, 20 Dec 2026 15:26:44 +0000</pubDate>
-      <description>A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[Microsoft Security] How Microsoft secures 1M+ AI agents: Inside look at Agent 365</title>
-      <link>https://www.youtube.com/watch?v=OQnewmQqbKo</link>
-      <guid isPermaLink="false">d36fce0f4eff</guid>
-      <pubDate>Sat, 19 Dec 2026 21:00:02 +0000</pubDate>
-      <description>What does it take to govern more than a million AI agents? Microsoft is finding out firsthand. Karen Dahmen, Principal Technical Advisor, and Vivek Vinod Sharma, Principal Security Architect, both from Microsoft's Office of the CISO, share the Customer Zero story behind Agent 365. They explain how Microsoft's internal agent registries helped shape the product, and how IT, security, and agent makers share…</description>
-      <category>agent365</category>
-      <category>agent-registries</category>
-    </item>
-    <item>
-      <title>[BleepingComputer] Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware</title>
-      <link>https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/</link>
-      <guid isPermaLink="false">f595eb2636fc</guid>
-      <pubDate>Sat, 19 Dec 2026 15:26:32 +0000</pubDate>
-      <description>Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]</description>
-      <category>ai-threats</category>
-    </item>
-    <item>
-      <title>[BleepingComputer] Konami breach impacts up to 2.24 million accounts dating back to 2003</title>
-      <link>https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/</link>
-      <guid isPermaLink="false">dd53c142f6d7</guid>
-      <pubDate>Sat, 19 Dec 2026 15:17:34 +0000</pubDate>
-      <description>Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[The Hacker News] Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA</title>
-      <link>https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html</link>
-      <guid isPermaLink="false">2bccd7938749</guid>
-      <pubDate>Sat, 19 Dec 2026 06:57:04 +0000</pubDate>
-      <description>Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. "This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations," the social media giant said. The company has described Interests as</description>
-      <category>ai-threats</category>
-    </item>
-    <item>
-      <title>[Salesforce] The Three Shifts That Will Define Enterprise AI Next Year</title>
-      <link>https://www.salesforce.com/news/linked-content/the-three-shifts-that-will-define-enterprise-ai-next-year/</link>
-      <guid isPermaLink="false">efa0c52362bc</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:12 +0000</pubDate>
-      <description />
-    </item>
-    <item>
-      <title>[Microsoft] Disable Preview Features on the Foundry Project API</title>
-      <link>https://devblogs.microsoft.com/foundry/disable-preview-features-on-the-foundry-project-api/</link>
-      <guid isPermaLink="false">fcfaa954d879</guid>
-      <pubDate>Fri, 18 Dec 2026 23:55:03 +0000</pubDate>
-      <description>Microsoft Foundry resource administrators can now block preview calls to the Foundry project API. For teams that need to keep production or regulated workloads on GA capabilities, hiding previews in the portal isn’t enough. Applications can still call preview APIs through SDKs, REST clients, or custom integrations. The new control enforces the same rule at […]</description>
-      <category>foundry</category>
-    </item>
-    <item>
-      <title>[Microsoft Security] Microsoft Perception Roadmap: Agents That Find, Fix and Defend</title>
-      <link>https://www.youtube.com/watch?v=JerO3uv4K1I</link>
-      <guid isPermaLink="false">4e6a9f0554c2</guid>
-      <pubDate>Fri, 18 Dec 2026 23:00:20 +0000</pubDate>
-      <description>What if every analyst had a team of AI agents, and you could find the way in before attackers do? Hari Pulapaka, VP AI &amp; Security at Microsoft, announces the general availability of Microsoft Perception and shares what's next. He explains how red, blue and green agents work together in playbooks, with humans in the loop. Customers Will Pocknell of Insight and David Miller of St. Luke's University Health Network…</description>
-    </item>
-    <item>
-      <title>[BleepingComputer] Quest Diagnostics breach exposes health data of 2.45 million patients</title>
-      <link>https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/</link>
-      <guid isPermaLink="false">f2bf7c7ca86f</guid>
-      <pubDate>Fri, 18 Dec 2026 22:41:27 +0000</pubDate>
-      <description>Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[Google] More ways to learn with Immersive Audio Overviews and comics in Gemini Notebook</title>
-      <link>https://workspaceupdates.googleblog.com/2026/12/more-ways-to-learn-with-immersive-audio-Overviews-and-comics-in-Gemini-Notebook.html</link>
-      <guid isPermaLink="false">b02f22995d4e</guid>
-      <pubDate>Fri, 18 Dec 2026 22:14:01 +0000</pubDate>
-      <description>Gemini Notebook is expanding Studio artifacts with an immersive format in beta for Audio Overviews and a new comic creation experience powered by Nano Banana 3. Both updates support different ways for people to process complex information. With this new immersive format, people can customize their own experience with music, sound effects, and multiple speakers, languages, and accents. Notebook will suggest formats…</description>
-    </item>
-    <item>
-      <title>[Google] New Workspace MCP and CLI updates and Workspace Studio approval controls</title>
-      <link>https://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html</link>
-      <guid isPermaLink="false">0c4d92c63b30</guid>
-      <pubDate>Fri, 18 Dec 2026 21:07:37 +0000</pubDate>
-      <description>We’re expanding the Google Workspace Model Context Protocol (MCP) toolset and Workspace CLI commands across Google Tasks and Chat, and giving users new visibility and control in Workspace Studio over third-party AI agents using MCP and CLI. New Workspace MCP tools and CLI commands for Google Tasks and Google Chat We’re expanding the actions third-party AI agents can take on a user's behalf via Workspace MCP and CLI…</description>
-    </item>
-    <item>
-      <title>[Microsoft Security] Threat Intelligence at AI Speed: From Signal to Protection</title>
-      <link>https://www.youtube.com/watch?v=sglcqKfN8ro</link>
-      <guid isPermaLink="false">8701163cad13</guid>
-      <pubDate>Fri, 18 Dec 2026 21:00:23 +0000</pubDate>
-      <description>What happens when a single compromised identity and one AI agent can map a network for 15 hours, then destroy data in just 7 minutes? Tanmay Ganacharya, CVP, who leads security research and threat intelligence for Microsoft, breaks down the two shifts driving today's threat landscape: AI-powered attacks that move faster and reach further, and supply chain attacks happening at scale. He shows how attackers hand more…</description>
-    </item>
-    <item>
-      <title>[Microsoft Mechanics] Set Up Autopilot in Microsoft Copilot, No Code</title>
-      <link>https://www.youtube.com/shorts/1MPuwpy0Zk8</link>
-      <guid isPermaLink="false">4f9aa0bbac93</guid>
-      <pubDate>Fri, 18 Dec 2026 20:45:38 +0000</pubDate>
-      <description>How do you set up Autopilot in Microsoft Copilot? Select Create your Autopilot, pick its shape and color, and give it a name. No coding or technical expertise needed. Your new Autopilot gets its own unique identity and appears in the org chart, reporting to you. ▶ Full video: https://youtu.be/KtV_f3chj9A ▶ Get started: https://aka.ms/YourAutopilot #Shorts #MicrosoftCopilot #Autopilot #Microsoft365</description>
-      <category>copilot</category>
-    </item>
-    <item>
-      <title>[BleepingComputer] Polish energy giants hit by cyberattacks disrupting gas station sales</title>
-      <link>https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/</link>
-      <guid isPermaLink="false">8e65929329f3</guid>
-      <pubDate>Fri, 18 Dec 2026 20:12:09 +0000</pubDate>
-      <description>Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[Meta] Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future</title>
-      <link>https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/</link>
-      <guid isPermaLink="false">4a0e8d6fb275</guid>
-      <pubDate>Fri, 18 Dec 2026 20:00:47 +0000</pubDate>
-      <description>This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products.</description>
-      <category>personal-agents</category>
-    </item>
-    <item>
-      <title>[Microsoft] GitHub Copilot models deprecated on December 18, 2026</title>
-      <link>https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/</link>
-      <guid isPermaLink="false">401c45935444</guid>
-      <pubDate>Fri, 18 Dec 2026 19:18:01 +0000</pubDate>
-      <description>As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).</description>
-      <category>githubcopilot</category>
-    </item>
-    <item>
-      <title>[Microsoft] GitHub Apps now trust Actions workflows as credentials</title>
-      <link>https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/</link>
-      <guid isPermaLink="false">951e473787e7</guid>
-      <pubDate>Fri, 18 Dec 2026 19:13:01 +0000</pubDate>
-      <description>As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can…</description>
-      <category>githubcopilot</category>
-    </item>
-    <item>
-      <title>[Microsoft Security] Microsoft Perception: AI Agents That Investigate, Test, and Fix</title>
-      <link>https://www.youtube.com/watch?v=5TXTbf7J_tQ</link>
-      <guid isPermaLink="false">ab5a9b861145</guid>
-      <pubDate>Fri, 18 Dec 2026 19:00:30 +0000</pubDate>
-      <description>Attackers rarely outsmart defenders. They outpace them. What if a team of AI agents could turn threat intelligence and alerts into action before the attack lands? In this session, Corina Feuerstein and Naama Ben Dov, who lead product development for Microsoft Perception, show how the agentic security system coordinates blue, red, and green team agents to move from incidents to answers, find and fix weaknesses before…</description>
     </item>
     <item>
       <title>[Skill of the Day] #9 Follow-up tracker</title>
