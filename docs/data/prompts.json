@@ -1,6 +1,33 @@
 {
  "posts": [
   {
+   "n": 12,
+   "date": "2026-12-23",
+   "id": "new-hire-sequence",
+   "title": "New-hire welcome sequence",
+   "category": "HR",
+   "tier": 2,
+   "stage": "Start",
+   "original_product": "Both",
+   "cadence": "On demand",
+   "cycle": 1,
+   "page": "prompts/2026-12-23-new-hire-sequence.html",
+   "linkedin": "Cowork prompt of the day #12: New-hire welcome sequence\n\nThe first week for a new hire depends on several people each remembering a step.\n\nTry this in Copilot Cowork:\nFor [new hire], starting [date], draft the welcome email, schedule orientation with [HR, manager, buddy], and set day-3 and day-7 check-in reminders. Track each step in [list].\n\nWhy it works: The welcome, orientation and check-ins are set up and tracked in one place.\nTip: Ask for drafts of the invites first and send them yourself.\n\nhttps://chadmcox.github.io/Second-Brain/prompts/2026-12-23-new-hire-sequence.html\n\n#CopilotCowork #MicrosoftCopilot #HR\n\nPersonal views, not my employer's.",
+   "hook_title": "Cowork prompt of the day #12: New-hire welcome sequence",
+   "prompt": "For [new hire], starting [date], draft the welcome email, schedule orientation with [HR, manager, buddy], and set day-3 and day-7 check-in reminders. Track each step in [list].",
+   "problem": "The first week for a new hire depends on several people each remembering a step.",
+   "why": "The welcome, orientation and check-ins are set up and tracked in one place.",
+   "tip": "Ask for drafts of the invites first and send them yourself.",
+   "m365_sources": [
+    "Outlook mail and calendar",
+    "Planner or a SharePoint list"
+   ],
+   "prerequisites": [],
+   "source_urls": [],
+   "claimed_time_saved": "",
+   "ai": false
+  },
+  {
    "n": 11,
    "date": "2026-12-22",
    "id": "out-of-office-handover",
@@ -480,5 +507,5 @@
    }
   ]
  },
- "generated": "2026-12-22T19:51:12+00:00"
+ "generated": "2026-12-23T19:30:08+00:00"
 }
