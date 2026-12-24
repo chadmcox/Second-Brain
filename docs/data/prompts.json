@@ -1,6 +1,35 @@
 {
  "posts": [
   {
+   "n": 13,
+   "date": "2026-12-24",
+   "id": "support-ticket-triage",
+   "title": "Support ticket triage",
+   "category": "Triage",
+   "tier": 2,
+   "stage": "Start",
+   "original_product": "Both",
+   "cadence": "On demand",
+   "cycle": 1,
+   "page": "prompts/2026-12-24-support-ticket-triage.html",
+   "linkedin": "Cowork prompt of the day #13: Support ticket triage\n\nNew cases sit unsorted until someone has time to read them.\n\nTry this in Copilot Cowork:\nReview new cases in [queue or mailbox]. Classify each by type and urgency, suggest an owner, and draft a reply from our knowledge base where the answer is clear. Mark every draft for review.\n\nWhy it works: Each case is classified and routed, and clear answers come with a draft reply.\nTip: Keep the knowledge base current, since the drafts are only as good as it is.\n\nhttps://chadmcox.github.io/Second-Brain/prompts/2026-12-24-support-ticket-triage.html\n\n#CopilotCowork #MicrosoftCopilot #Productivity\n\nPersonal views, not my employer's.",
+   "hook_title": "Cowork prompt of the day #13: Support ticket triage",
+   "prompt": "Review new cases in [queue or mailbox]. Classify each by type and urgency, suggest an owner, and draft a reply from our knowledge base where the answer is clear. Mark every draft for review.",
+   "problem": "New cases sit unsorted until someone has time to read them.",
+   "why": "Each case is classified and routed, and clear answers come with a draft reply.",
+   "tip": "Keep the knowledge base current, since the drafts are only as good as it is.",
+   "m365_sources": [
+    "Shared mailbox in Outlook",
+    "SharePoint knowledge base"
+   ],
+   "prerequisites": [
+    "If cases live in a ticketing tool, a plugin or Power Platform connector for it"
+   ],
+   "source_urls": [],
+   "claimed_time_saved": "",
+   "ai": false
+  },
+  {
    "n": 12,
    "date": "2026-12-23",
    "id": "new-hire-sequence",
@@ -507,5 +536,5 @@
    }
   ]
  },
- "generated": "2026-12-23T19:30:08+00:00"
+ "generated": "2026-12-24T19:27:24+00:00"
 }
