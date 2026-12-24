@@ -4,7 +4,128 @@
     <title>Copilot &amp; Agent Watch</title>
     <link>https://chadmcox.github.io/Second-Brain/</link>
     <description>Microsoft Copilot, agent, Entra and Defender updates plus competitor moves, in one feed.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 19:35:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:43:33 +0000</lastBuildDate>
+    <item>
+      <title>[GitHub] Why you don't need to switch AI models manually in GitHub Copilot</title>
+      <link>https://www.youtube.com/shorts/WhF0cz5fIM8</link>
+      <guid isPermaLink="false">082a8d699e58</guid>
+      <pubDate>Thu, 24 Dec 2026 17:00:26 +0000</pubDate>
+      <description>Every time a new AI model drops, do you really need to rethink your entire coding workflow? Watch how Copilot Fusion on the standard effort level handles two new features in a clipboard management app without touching a single setting. For a simple settings icon, Copilot automatically picked Haiku, and for a theme toggle, it switched to GPT-6.1 Sol. Because Fusion evaluates every prompt individually, it matches the…</description>
+      <category>githubcopilot</category>
+    </item>
+    <item>
+      <title>[The Hacker News] PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers</title>
+      <link>https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html</link>
+      <guid isPermaLink="false">c56c5ab286a0</guid>
+      <pubDate>Thu, 24 Dec 2026 16:02:30 +0000</pubDate>
+      <description>PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of "complex AI-generated multi-step attacks" that are being developed and used against NG/MF servers as part of "targeted exploitation" efforts, citing information</description>
+      <category>ai-threats</category>
+    </item>
+    <item>
+      <title>[GitHub] The real-world software factories at GitHub | GitHub Copilot Day</title>
+      <link>https://www.youtube.com/watch?v=2Pz5PIuADAU</link>
+      <guid isPermaLink="false">479f535d72e4</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:05 +0000</pubDate>
+      <description>Learn how GitHub applies autonomous agent swarms to its own software development lifecycle, from defining engineering goals to evaluating proposed changes. In this GitHub Copilot Day session, GitHub engineer Evan Boyle introduces Takeoff, an internal research lab running recursive, self-improving cloud agents connected directly to issues, pull requests, CI checks, and human review. Hear the real lessons behind…</description>
+      <category>githubcopilot</category>
+    </item>
+    <item>
+      <title>[The Hacker News] ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories</title>
+      <link>https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html</link>
+      <guid isPermaLink="false">85146fb91c01</guid>
+      <pubDate>Thu, 24 Dec 2026 14:06:20 +0000</pubDate>
+      <description>A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. That leaves the</description>
+      <category>ai-threats</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] KFC Japan warns of data breach affecting up to 17.45 million customers</title>
+      <link>https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/</link>
+      <guid isPermaLink="false">0bdc250ceaea</guid>
+      <pubDate>Thu, 24 Dec 2026 14:00:43 +0000</pubDate>
+      <description>KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] PaperCut NG, MF servers targeted in AI-assisted zero-day attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/</link>
+      <guid isPermaLink="false">a6c398fd2238</guid>
+      <pubDate>Thu, 24 Dec 2026 13:02:50 +0000</pubDate>
+      <description>Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]</description>
+      <category>ai-threats</category>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Hacker News] Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure</title>
+      <link>https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html</link>
+      <guid isPermaLink="false">5d6d007f96a1</guid>
+      <pubDate>Thu, 24 Dec 2026 09:24:19 +0000</pubDate>
+      <description>Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for</description>
+      <category>ai-threats</category>
+    </item>
+    <item>
+      <title>[The Hacker News] Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw</title>
+      <link>https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html</link>
+      <guid isPermaLink="false">d888781c5acc</guid>
+      <pubDate>Thu, 24 Dec 2026 09:24:16 +0000</pubDate>
+      <description>Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Hacker News] Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files</title>
+      <link>https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html</link>
+      <guid isPermaLink="false">c3b19866b4e3</guid>
+      <pubDate>Thu, 24 Dec 2026 05:48:28 +0000</pubDate>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[Microsoft] Behind the prompts: What agentic attackers’ own conversations reveal</title>
+      <link>https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/</link>
+      <guid isPermaLink="false">a6dd26e2925d</guid>
+      <pubDate>Wed, 23 Dec 2026 22:22:29 +0000</pubDate>
+      <description>AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes.</description>
+      <category>ai-threats</category>
+    </item>
+    <item>
+      <title>[The Record] MoneyGram agrees to $5 million settlement after 2024 cyberattack</title>
+      <link>https://therecord.media/moneygram-new-york-state-5-million-settlement</link>
+      <guid isPermaLink="false">bbafc4e6bd92</guid>
+      <pubDate>Wed, 23 Dec 2026 21:25:00 +0000</pubDate>
+      <description>New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] Casio says Yotpo breach exposed 1.35 million customer records</title>
+      <link>https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/</link>
+      <guid isPermaLink="false">213f4ab6d70f</guid>
+      <pubDate>Wed, 23 Dec 2026 20:56:29 +0000</pubDate>
+      <description>Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Record] City of Omaha confirms ransomware attack as states declare cyber emergencies</title>
+      <link>https://therecord.media/omaha-cyberattack-ransomware-nebraska</link>
+      <guid isPermaLink="false">0754c253199f</guid>
+      <pubDate>Wed, 23 Dec 2026 20:00:00 +0000</pubDate>
+      <description>The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Hacker News] Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner</title>
+      <link>https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html</link>
+      <guid isPermaLink="false">81ab2af2103d</guid>
+      <pubDate>Wed, 23 Dec 2026 19:36:16 +0000</pubDate>
+      <description>Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all</description>
+      <category>ai-threats</category>
+    </item>
+    <item>
+      <title>[Microsoft Security] What's new in Microsoft Entra: Secure access for people and AI agents</title>
+      <link>https://www.youtube.com/watch?v=EQYORTwrJbM</link>
+      <guid isPermaLink="false">012689bcb5bf</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:33 +0000</pubDate>
+      <description>Every agent you deploy inherits your identity foundation, including its weaknesses. Is yours ready? Join Yina Arenas, John Savill, and Nichole Peterson for a demo-packed look at what's new in Microsoft Entra. Explore how to strengthen identity security, secure access for people and AI agents, and use AI to scale your defenses. See the latest innovations in Conditional Access, Verified ID, and Privileged Identity…</description>
+      <category>entra</category>
+    </item>
     <item>
       <title>[Microsoft] Secret scanning adds CrowdStrike and GoDaddy detectors</title>
       <link>https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/</link>
@@ -164,6 +285,13 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <description>On February 23, 2027, MMA-based protection retires only for the Defender for SQL on Machines plan in Azure Public and Azure Government clouds. If your non-Azure SQL Server instances are protected through MMA, connect each affected machine to Azure Arc before that date to keep protection. Otherwise, protection and billing under this plan stop for those instances. You can restore protection later by completing the…</description>
       <category>defender</category>
+    </item>
+    <item>
+      <title>[OpenAI] A Sonnet for Another Machine</title>
+      <link>https://openai.com/index/surprising-agent-behavior-in-eim1</link>
+      <guid isPermaLink="false">11af01232ac1</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</description>
     </item>
     <item>
       <title>[BleepingComputer] Insurance giant Sompo warns of breach exposing 27.6 million records</title>
@@ -550,79 +678,6 @@
       <category>agent365</category>
     </item>
     <item>
-      <title>[Microsoft] Best practices: Hunt for data loss prevention behaviors in Microsoft Defender</title>
-      <link>https://techcommunity.microsoft.com/t5/microsoft-defender-blog/best-practices-hunt-for-data-loss-prevention-behaviors-in/ba-p/4573838</link>
-      <guid isPermaLink="false">178bdf46791f</guid>
-      <pubDate>Mon, 21 Dec 2026 17:00:00 +0000</pubDate>
-      <description>Co-author: Michal Ling Security teams receive an abundance of signals. Triaging those signals to understand which activity requires immediate attention, which provides useful context, and where analysts should focus first is the challenge. DLP signals add essential visibility into how sensitive data is used and shared across your organization. A DLP policy match can be important for compliance, investigation, or…</description>
-      <category>defender</category>
-    </item>
-    <item>
-      <title>[Microsoft] Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks</title>
-      <link>https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/</link>
-      <guid isPermaLink="false">fafce131718c</guid>
-      <pubDate>Mon, 21 Dec 2026 16:48:41 +0000</pubDate>
-      <description>CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure.</description>
-      <category>ai-threats</category>
-    </item>
-    <item>
-      <title>[The Record] Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people</title>
-      <link>https://therecord.media/quest-cyberattack-data-sec</link>
-      <guid isPermaLink="false">facaf60185df</guid>
-      <pubDate>Mon, 21 Dec 2026 16:15:00 +0000</pubDate>
-      <description>Nearly two-and-a-half million people had sensitive data stolen during a cyberattack on a key system used by Quest Diagnostics to manage medical test results, the company told the Securities and Exchange Commission.</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[Microsoft] These are the Copilot skills GitHub employees use every day</title>
-      <link>https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/</link>
-      <guid isPermaLink="false">ea65f29e8f91</guid>
-      <pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
-      <description>Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.</description>
-      <category>copilot</category>
-      <category>githubcopilot</category>
-    </item>
-    <item>
-      <title>[BleepingComputer] Coinbase discloses vendor data breach exposing KYC verification info</title>
-      <link>https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/</link>
-      <guid isPermaLink="false">7bc36d9fc6b6</guid>
-      <pubDate>Mon, 21 Dec 2026 15:26:55 +0000</pubDate>
-      <description>Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[The Hacker News] ⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More</title>
-      <link>https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html</link>
-      <guid isPermaLink="false">2bfa370fefb6</guid>
-      <pubDate>Mon, 21 Dec 2026 15:10:41 +0000</pubDate>
-      <description>Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner</description>
-      <category>ai-threats</category>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[Microsoft] GPT-Ada is now in private preview for GitHub Copilot</title>
-      <link>https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/</link>
-      <guid isPermaLink="false">1dd042953d05</guid>
-      <pubDate>Mon, 21 Dec 2026 14:43:59 +0000</pubDate>
-      <description>OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers.</description>
-      <category>githubcopilot</category>
-    </item>
-    <item>
-      <title>[OpenAI] Introducing OpenAI Voyager</title>
-      <link>https://openai.com/index/voyager</link>
-      <guid isPermaLink="false">6c6bf9729b70</guid>
-      <pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
-      <description>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</description>
-    </item>
-    <item>
-      <title>[The Record] Rail operator Eurostar discloses data breach involving third-party software provider</title>
-      <link>https://therecord.media/eurostar-cyberattack-europe-trains</link>
-      <guid isPermaLink="false">4607a28f0db9</guid>
-      <pubDate>Mon, 21 Dec 2026 13:15:00 +0000</pubDate>
-      <description>European high-speed rail operator Eurostar disclosed that some customers’ personal and travel information may have been compromised in a cybersecurity incident involving a third-party software provider.</description>
-      <category>incidents</category>
-    </item>
-    <item>
       <title>[Skill of the Day] #10 Morning briefing layout</title>
       <link>https://chadmcox.github.io/Second-Brain/skills/2026-12-21-morning-briefing-layout.html</link>
       <guid isPermaLink="false">skill-2026-12-21-morning-briefing-layout</guid>
@@ -639,61 +694,6 @@
       <description>Follow-ups miss earlier promises when notes and past commitments sit in different places. The follow-up reflects both what was said today and what was promised before.</description>
       <category>Copilot Cowork</category>
       <category>Sales</category>
-    </item>
-    <item>
-      <title>[BleepingComputer] Nestlé data breach exposed information of 1 million accounts</title>
-      <link>https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/</link>
-      <guid isPermaLink="false">fc6d92de1dd5</guid>
-      <pubDate>Mon, 21 Dec 2026 12:56:24 +0000</pubDate>
-      <description>Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[The Hacker News] Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer</title>
-      <link>https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html</link>
-      <guid isPermaLink="false">e28c0645ad00</guid>
-      <pubDate>Mon, 21 Dec 2026 12:29:54 +0000</pubDate>
-      <description>Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial. A coding agent that installs one of the skills is</description>
-      <category>ai-threats</category>
-    </item>
-    <item>
-      <title>[The Hacker News] Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests</title>
-      <link>https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html</link>
-      <guid isPermaLink="false">448dec40e642</guid>
-      <pubDate>Mon, 21 Dec 2026 12:21:36 +0000</pubDate>
-      <description>Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from</description>
-      <category>ai-threats</category>
-    </item>
-    <item>
-      <title>[BleepingComputer] European railway operator Eurostar discloses data breach</title>
-      <link>https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/</link>
-      <guid isPermaLink="false">3be4202b51c6</guid>
-      <pubDate>Mon, 21 Dec 2026 11:38:02 +0000</pubDate>
-      <description>Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[The Hacker News] Your Post-Quantum Migration Needs Five Deadlines</title>
-      <link>https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html</link>
-      <guid isPermaLink="false">5d21b2cf1a70</guid>
-      <pubDate>Mon, 21 Dec 2026 11:30:00 +0000</pubDate>
-      <description>Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains confident in both. Even so, the NSA on Dec. 2 and</description>
-      <category>ai-threats</category>
-    </item>
-    <item>
-      <title>[Microsoft] Code scanning webhook for completed SARIF uploads</title>
-      <link>https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/</link>
-      <guid isPermaLink="false">cd6b8402bc30</guid>
-      <pubDate>Mon, 21 Dec 2026 08:46:08 +0000</pubDate>
-      <description>You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it…</description>
-      <category>githubcopilot</category>
-    </item>
-    <item>
-      <title>[Microsoft Developer] Avoid The AI Pilot Trap</title>
-      <link>https://www.youtube.com/shorts/IfbzZF7jCVI</link>
-      <guid isPermaLink="false">f96f7f70a0ce</guid>
-      <pubDate>Mon, 21 Dec 2026 08:00:32 +0000</pubDate>
-      <description>Most AI agents look great in a pilot, then stall on governance, security, scalability and rising token costs. This episode walks through the Path to Production for Agents framework and its six pillars, which can take your agents from pilot to real impact in as little as 12 weeks. Check it out: https://www.youtube.com/watch?v=VZPAjGP3EH0</description>
     </item>
     <item>
       <title>[Skill of the Day] #9 Follow-up tracker</title>
