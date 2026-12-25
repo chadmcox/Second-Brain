@@ -4,7 +4,32 @@
     <title>Copilot &amp; Agent Watch</title>
     <link>https://chadmcox.github.io/Second-Brain/</link>
     <description>Microsoft Copilot, agent, Entra and Defender updates plus competitor moves, in one feed.</description>
-    <lastBuildDate>Thu, 24 Dec 2026 19:30:16 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:42:58 +0000</lastBuildDate>
+    <item>
+      <title>[GitHub] Copilot Fusion: how we built frontier quality at a fraction of the cost | GitHub Copilot Day</title>
+      <link>https://www.youtube.com/watch?v=8guZ2QbuBA8</link>
+      <guid isPermaLink="false">5e4b72231db3</guid>
+      <pubDate>Fri, 25 Dec 2026 15:00:30 +0000</pubDate>
+      <description>Learn how GitHub Copilot Fusion decides when to use a single model and when to combine multiple models for demanding tasks. In this GitHub Copilot Day session, Product Manager Nhu Do walks through the engineering behind model routing and orchestration, from the Hydra task intent classifier and sticky multi-turn routing to single, cascade, and critique execution patterns. See how standard, high, and max effort levels…</description>
+      <category>githubcopilot</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] Singapore healthcare data breach impacts 1.1 million people</title>
+      <link>https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/</link>
+      <guid isPermaLink="false">ffab61f442dd</guid>
+      <pubDate>Thu, 24 Dec 2026 20:35:45 +0000</pubDate>
+      <description>Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]</description>
+      <category>ai-threats</category>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[Microsoft] Automations cron trigger and more in Copilot for JetBrains</title>
+      <link>https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/</link>
+      <guid isPermaLink="false">aef2c6991d41</guid>
+      <pubDate>Thu, 24 Dec 2026 19:35:18 +0000</pubDate>
+      <description>This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y…</description>
+      <category>githubcopilot</category>
+    </item>
     <item>
       <title>[GitHub] Why you don't need to switch AI models manually in GitHub Copilot</title>
       <link>https://www.youtube.com/shorts/WhF0cz5fIM8</link>
@@ -14,12 +39,13 @@
       <category>githubcopilot</category>
     </item>
     <item>
-      <title>[The Hacker News] PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers</title>
+      <title>[The Hacker News] PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers</title>
       <link>https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html</link>
       <guid isPermaLink="false">c56c5ab286a0</guid>
       <pubDate>Thu, 24 Dec 2026 16:02:30 +0000</pubDate>
-      <description>PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of "complex AI-generated multi-step attacks" that are being developed and used against NG/MF servers as part of "targeted exploitation" efforts, citing information</description>
+      <description>PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about</description>
       <category>ai-threats</category>
+      <category>incidents</category>
     </item>
     <item>
       <title>[GitHub] The real-world software factories at GitHub | GitHub Copilot Day</title>
@@ -670,30 +696,6 @@
       <pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
       <description>Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.</description>
       <category>githubcopilot</category>
-    </item>
-    <item>
-      <title>[Hugging Face] From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</title>
-      <link>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</link>
-      <guid isPermaLink="false">d7185ea5b9e1</guid>
-      <pubDate>Mon, 21 Dec 2026 17:08:49 +0000</pubDate>
-      <description />
-    </item>
-    <item>
-      <title>[Microsoft] How we're building a better Copilot for legal work</title>
-      <link>https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/how-we-re-building-a-better-copilot-for-legal-work/ba-p/4583404</link>
-      <guid isPermaLink="false">0c1d9349107c</guid>
-      <pubDate>Mon, 21 Dec 2026 17:08:09 +0000</pubDate>
-      <description>Why legal work needs its own evaluations Legal teams live in Word. Contracts are drafted, negotiated, reviewed and signed there, often under time pressure and with real obligations at stake. Copilot for Legal brings AI into that work: answering questions about a contract, drafting from a template or precedent, making requested edits and reviewing an agreement against a company playbook. That is a step beyond general…</description>
-      <category>copilot</category>
-    </item>
-    <item>
-      <title>[Microsoft Security] Observability for Every AI Agent: Agent 365 and Microsoft Perception</title>
-      <link>https://www.youtube.com/watch?v=ucwop3ZfcSc</link>
-      <guid isPermaLink="false">ee0bc3fe029d</guid>
-      <pubDate>Mon, 21 Dec 2026 17:01:02 +0000</pubDate>
-      <description>As AI agents scale across your organization, can you see what they're doing, what they cost, and what risks they create? In this innovation session, Charles Lamanna, Executive Vice President, Copilot, Agents, and Platform, and Hayete Gallot, Executive Vice President, Microsoft Security, show how observability at every layer helps you govern, secure, and get value from AI. Charles introduces Agent 365 as one place to…</description>
-      <category>copilot</category>
-      <category>agent365</category>
     </item>
     <item>
       <title>[Skill of the Day] #10 Morning briefing layout</title>
