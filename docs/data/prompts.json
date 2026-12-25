@@ -1,6 +1,33 @@
 {
  "posts": [
   {
+   "n": 14,
+   "date": "2026-12-25",
+   "id": "catch-up-after-time-away",
+   "title": "Catch-up after time away",
+   "category": "Briefing",
+   "tier": 2,
+   "stage": "Start",
+   "original_product": "Both",
+   "cadence": "On demand",
+   "cycle": 1,
+   "page": "prompts/2026-12-25-catch-up-after-time-away.html",
+   "linkedin": "Cowork prompt of the day #14: Catch-up after time away\n\nComing back from time off means a pile of mail and chat with no order.\n\nTry this in Copilot Cowork:\nI was out [dates]. Summarize what I missed: decisions made, anything assigned to me, threads waiting on me, and meetings I need to know about. Rank by urgency.\n\nWhy it works: You get what changed, what is waiting on you and what is most urgent, in that order.\nTip: Run it the evening before you return so the first morning is already planned.\n\nhttps://chadmcox.github.io/Second-Brain/prompts/2026-12-25-catch-up-after-time-away.html\n\n#CopilotCowork #MicrosoftCopilot #Productivity\n\nPersonal views, not my employer's.",
+   "hook_title": "Cowork prompt of the day #14: Catch-up after time away",
+   "prompt": "I was out [dates]. Summarize what I missed: decisions made, anything assigned to me, threads waiting on me, and meetings I need to know about. Rank by urgency.",
+   "problem": "Coming back from time off means a pile of mail and chat with no order.",
+   "why": "You get what changed, what is waiting on you and what is most urgent, in that order.",
+   "tip": "Run it the evening before you return so the first morning is already planned.",
+   "m365_sources": [
+    "Outlook mail",
+    "Teams chats and meetings"
+   ],
+   "prerequisites": [],
+   "source_urls": [],
+   "claimed_time_saved": "",
+   "ai": false
+  },
+  {
    "n": 13,
    "date": "2026-12-24",
    "id": "support-ticket-triage",
@@ -536,5 +563,5 @@
    }
   ]
  },
- "generated": "2026-12-24T19:27:24+00:00"
+ "generated": "2026-12-25T19:14:39+00:00"
 }
