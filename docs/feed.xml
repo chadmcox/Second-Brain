@@ -4,7 +4,39 @@
     <title>Copilot &amp; Agent Watch</title>
     <link>https://chadmcox.github.io/Second-Brain/</link>
     <description>Microsoft Copilot, agent, Entra and Defender updates plus competitor moves, in one feed.</description>
-    <lastBuildDate>Fri, 25 Dec 2026 19:18:16 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:39:51 +0000</lastBuildDate>
+    <item>
+      <title>[GitHub] Are we building a separate internet for AI bots?</title>
+      <link>https://www.youtube.com/shorts/3oTseMO_-yI</link>
+      <guid isPermaLink="false">93696c4b68e5</guid>
+      <pubDate>Sat, 26 Dec 2026 17:00:03 +0000</pubDate>
+      <description>Will 2027 split the web into the human internet and the bot internet? In this clip from The GitHub Podcast featuring Tala Karadsheh, Cassidy Williams shares her prediction on why AI agents are moving past fragile web scraping and button-clicking. With emerging standards like WebMCP and headless, API-first interfaces, platforms are starting to design separate pathways for software agents to navigate the web reliably.…</description>
+    </item>
+    <item>
+      <title>[BleepingComputer] Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack</title>
+      <link>https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/</link>
+      <guid isPermaLink="false">ada30f1d438a</guid>
+      <pubDate>Sat, 26 Dec 2026 16:49:38 +0000</pubDate>
+      <description>Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]</description>
+      <category>ai-threats</category>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[GitHub] Building factories on the Copilot SDK | GitHub Copilot Day</title>
+      <link>https://www.youtube.com/watch?v=YFESqMTwimQ</link>
+      <guid isPermaLink="false">78c4cea67753</guid>
+      <pubDate>Sat, 26 Dec 2026 15:00:04 +0000</pubDate>
+      <description>Take the factory pattern beyond coding using the same durable agent runtime that powers Copilot CLI, the Copilot app, and VS Code. In this GitHub Copilot Day session, Product Manager Eli Coon demos a real 7-step PM factory built end-to-end on the Copilot SDK that continuously classifies customer feedback, groups feature requests, builds prototypes, and runs evals, stopping at two human checkpoints for prioritization…</description>
+      <category>githubcopilot</category>
+    </item>
+    <item>
+      <title>[The Hacker News] Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs</title>
+      <link>https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html</link>
+      <guid isPermaLink="false">b9394972bca7</guid>
+      <pubDate>Sat, 26 Dec 2026 08:47:44 +0000</pubDate>
+      <description>Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a "limited number" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led</description>
+      <category>incidents</category>
+    </item>
     <item>
       <title>[GitHub] Copilot Fusion: how we built frontier quality at a fraction of the cost | GitHub Copilot Day</title>
       <link>https://www.youtube.com/watch?v=8guZ2QbuBA8</link>
@@ -683,37 +715,6 @@
       <pubDate>Mon, 21 Dec 2026 19:02:59 +0000</pubDate>
       <description>An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]</description>
       <category>ai-threats</category>
-    </item>
-    <item>
-      <title>[Hugging Face] Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
-      <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
-      <guid isPermaLink="false">a1a890e0b687</guid>
-      <pubDate>Mon, 21 Dec 2026 18:12:39 +0000</pubDate>
-      <description />
-    </item>
-    <item>
-      <title>[Microsoft] Issue timeline preview on by default and draft issue status</title>
-      <link>https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/</link>
-      <guid isPermaLink="false">a006bc77bbff</guid>
-      <pubDate>Mon, 21 Dec 2026 18:07:50 +0000</pubDate>
-      <description>The focused issue timeline public preview will be enabled by default on github.com across all plans, with the change rolling out to all users over the coming week. It loads more comments and key upda…</description>
-      <category>githubcopilot</category>
-    </item>
-    <item>
-      <title>[Microsoft Copilot] How to draft up a contract with Copilot in Word</title>
-      <link>https://www.youtube.com/shorts/yLP2Y3LMRU0</link>
-      <guid isPermaLink="false">47c030a60d3a</guid>
-      <pubDate>Mon, 21 Dec 2026 18:00:03 +0000</pubDate>
-      <description>Reviewing legal contracts just got less complicated. Copilot will take an approved contract template and identify fields that either need information or are missing important details, helping you build a strong first draft and making the handoff to legal less of a headache. #MicrosoftCopilot #CopilotInWord</description>
-      <category>copilot</category>
-    </item>
-    <item>
-      <title>[Microsoft] Highlights from Git 2.98</title>
-      <link>https://blog.github.com/open-source/git/highlights-from-git-2-98/</link>
-      <guid isPermaLink="false">67bc54ac341a</guid>
-      <pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
-      <description>Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.</description>
-      <category>githubcopilot</category>
     </item>
     <item>
       <title>[Skill of the Day] #10 Morning briefing layout</title>
