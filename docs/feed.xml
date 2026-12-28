@@ -4,7 +4,146 @@
     <title>Copilot &amp; Agent Watch</title>
     <link>https://chadmcox.github.io/Second-Brain/</link>
     <description>Microsoft Copilot, agent, Entra and Defender updates plus competitor moves, in one feed.</description>
-    <lastBuildDate>Sun, 27 Dec 2026 18:03:18 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 22:26:46 +0000</lastBuildDate>
+    <item>
+      <title>[BleepingComputer] Blackboard confirms security breach behind global LMS outage</title>
+      <link>https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/</link>
+      <guid isPermaLink="false">4d67993bdc1e</guid>
+      <pubDate>Mon, 28 Dec 2026 21:37:41 +0000</pubDate>
+      <description>Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] HaloPSA urges self-hosted users to go offline amid zero-day attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/</link>
+      <guid isPermaLink="false">769f87ec4ab5</guid>
+      <pubDate>Mon, 28 Dec 2026 19:59:35 +0000</pubDate>
+      <description>Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Record] University of Arizona delays classes after cyberattack</title>
+      <link>https://therecord.media/arizona-cyberattack-university-ai</link>
+      <guid isPermaLink="false">8fc898b2f53a</guid>
+      <pubDate>Mon, 28 Dec 2026 19:15:00 +0000</pubDate>
+      <description>A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Record] Cyberattack disrupts access to hundreds of scientific journals</title>
+      <link>https://therecord.media/cyberattack-disrupts-access-to-science-journals</link>
+      <guid isPermaLink="false">1565bc601899</guid>
+      <pubDate>Mon, 28 Dec 2026 18:59:00 +0000</pubDate>
+      <description>Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach.</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Record] Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees</title>
+      <link>https://therecord.media/cyberattack-targets-hamburg-hacker-conference</link>
+      <guid isPermaLink="false">cc794371447f</guid>
+      <pubDate>Mon, 28 Dec 2026 17:15:00 +0000</pubDate>
+      <description>The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Hacker News] ⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More</title>
+      <link>https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html</link>
+      <guid isPermaLink="false">7eaa7eb58abd</guid>
+      <pubDate>Mon, 28 Dec 2026 17:00:39 +0000</pubDate>
+      <description>Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.</description>
+      <category>ai-threats</category>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Hacker News] React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget</title>
+      <link>https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html</link>
+      <guid isPermaLink="false">9a1e48027e23</guid>
+      <pubDate>Mon, 28 Dec 2026 16:27:40 +0000</pubDate>
+      <description>Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address ("</description>
+      <category>ai-threats</category>
+    </item>
+    <item>
+      <title>[The Hacker News] Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation</title>
+      <link>https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html</link>
+      <guid isPermaLink="false">9b7b9b9f1b1d</guid>
+      <pubDate>Mon, 28 Dec 2026 16:09:24 +0000</pubDate>
+      <description>Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH</description>
+      <category>ai-threats</category>
+    </item>
+    <item>
+      <title>[Microsoft] Re-architecting GitHub’s DNS: Building a simpler, more resilient stack</title>
+      <link>https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/</link>
+      <guid isPermaLink="false">f02b72afedb9</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 +0000</pubDate>
+      <description>When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro…</description>
+      <category>githubcopilot</category>
+    </item>
+    <item>
+      <title>[Microsoft] Holiday how-to, Part 3: Secure access to AI apps and agents in 2027 with Microsoft Entra Suite</title>
+      <link>https://techcommunity.microsoft.com/t5/microsoft-entra-blog/holiday-how-to-part-3-secure-access-to-ai-apps-and-agents-in/ba-p/4583090</link>
+      <guid isPermaLink="false">b2aa48951278</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 +0000</pubDate>
+      <description>This is the final post in the Microsoft Entra Suite Holiday How-To Series. If you missed them, start with Part 1 on least-privilege access and Part 2 on VPN replacement. Every prompt is a chance for data to leave. Employees paste confidential tables into chatbots, try AI apps IT never approved, and connect agents to tools nobody vetted. Microsoft's 2026 Secure Access report found that leaders attribute 70% of their…</description>
+      <category>entra</category>
+    </item>
+    <item>
+      <title>[The Hacker News] Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic</title>
+      <link>https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html</link>
+      <guid isPermaLink="false">ef7a1a5b4d10</guid>
+      <pubDate>Mon, 28 Dec 2026 15:47:05 +0000</pubDate>
+      <description>Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security</description>
+      <category>ai-threats</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] Mistral AI discloses breach, asks users to rotate credentials</title>
+      <link>https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/</link>
+      <guid isPermaLink="false">9f189192657b</guid>
+      <pubDate>Mon, 28 Dec 2026 15:45:22 +0000</pubDate>
+      <description>Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]</description>
+      <category>ai-threats</category>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] Anthropic removes Claude app system scanner after privacy backlash</title>
+      <link>https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/</link>
+      <guid isPermaLink="false">90f9ffd6b604</guid>
+      <pubDate>Mon, 28 Dec 2026 15:23:54 +0000</pubDate>
+      <description>Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]</description>
+      <category>ai-threats</category>
+    </item>
+    <item>
+      <title>[GitHub] Building a self-testing web app with GitHub Copilot automations</title>
+      <link>https://www.youtube.com/watch?v=lXG4i35W9-E</link>
+      <guid isPermaLink="false">0a58c2c49fa6</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:01 +0000</pubDate>
+      <description>Follow a chain of GitHub Copilot automations that uses a web app like a real user, files bug reports with screenshots, reproduces failures, and proposes fixes before customers ever hit them. In this GitHub Copilot Day session, Burke Holland breaks down intimidating AI terminology, loops, graphs, and factories, and shows how testing, Copilot Fusion, and automatic Copilot code review connect each step. With repository…</description>
+      <category>githubcopilot</category>
+    </item>
+    <item>
+      <title>[The Record] French law firm whose clients include Telegram’s Durov confirms cyberattack</title>
+      <link>https://therecord.media/france-cyberattack-ransomware-anubis</link>
+      <guid isPermaLink="false">777d214dbed7</guid>
+      <pubDate>Mon, 28 Dec 2026 14:45:00 +0000</pubDate>
+      <description>A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility for the incident.</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] Academic publishing giant Springer Nature hit by cyberattack</title>
+      <link>https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/</link>
+      <guid isPermaLink="false">c16969f7c5b6</guid>
+      <pubDate>Mon, 28 Dec 2026 12:23:41 +0000</pubDate>
+      <description>Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Hacker News] Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved</title>
+      <link>https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html</link>
+      <guid isPermaLink="false">b8ecf05da1d9</guid>
+      <pubDate>Mon, 28 Dec 2026 04:34:56 +0000</pubDate>
+      <description>An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,</description>
+      <category>ai-threats</category>
+      <category>incidents</category>
+    </item>
     <item>
       <title>[BleepingComputer] Vodafone data breach exposes banking details of some UK customers</title>
       <link>https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/</link>
@@ -563,28 +702,6 @@
       <category>incidents</category>
     </item>
     <item>
-      <title>[Google] Bringing real-time security oversight to AI agents</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/</link>
-      <guid isPermaLink="false">9b20e6790010</guid>
-      <pubDate>Tue, 22 Dec 2026 14:30:00 +0000</pubDate>
-      <description>Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details.</description>
-    </item>
-    <item>
-      <title>[The Record] Suspected cyberattack disrupts major Russian pharmacy chains</title>
-      <link>https://therecord.media/russia-pharmacies-cyberattack-outage</link>
-      <guid isPermaLink="false">57db85a035fa</guid>
-      <pubDate>Tue, 22 Dec 2026 14:15:00 +0000</pubDate>
-      <description>Four major Russian pharmacy chains have suspended operations following a suspected cyberattack, leaving customers in Moscow and St. Petersburg unable to purchase medications at affected stores or place orders online.</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[Google] Bringing real-time security oversight to AI agents</title>
-      <link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
-      <guid isPermaLink="false">f3e7113f70ed</guid>
-      <pubDate>Tue, 22 Dec 2026 14:02:46 +0000</pubDate>
-      <description>An early assessment of Google DeepMind’s built-in security oversight agent.</description>
-    </item>
-    <item>
       <title>[Skill of the Day] #11 Customer email templates</title>
       <link>https://chadmcox.github.io/Second-Brain/skills/2026-12-22-customer-email-templates.html</link>
       <guid isPermaLink="false">skill-2026-12-22-customer-email-templates</guid>
@@ -601,119 +718,6 @@
       <description>Handovers get skipped because writing them takes time before a break. The handover, auto-reply and note to your backup are drafted for you to approve.</description>
       <category>Copilot Cowork</category>
       <category>Ops</category>
-    </item>
-    <item>
-      <title>[The Hacker News] Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities</title>
-      <link>https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html</link>
-      <guid isPermaLink="false">8823f98bd34d</guid>
-      <pubDate>Tue, 22 Dec 2026 12:01:04 +0000</pubDate>
-      <description>Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5. "Like previous models, Opus 5.6 and Sonnet 5.6</description>
-      <category>ai-threats</category>
-    </item>
-    <item>
-      <title>[Mistral] Mistral Discovery: Frontier AI in the hands of scientists</title>
-      <link>https://mistral.ai/news/mistral-discovery/</link>
-      <guid isPermaLink="false">5ac4b853eee3</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:42 +0000</pubDate>
-      <description>Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.</description>
-    </item>
-    <item>
-      <title>[The Hacker News] Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym</title>
-      <link>https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html</link>
-      <guid isPermaLink="false">1d74cd32766a</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
-      <description>Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.</description>
-      <category>security-agents</category>
-      <category>ai-threats</category>
-    </item>
-    <item>
-      <title>[BleepingComputer] Ivanti shuts down ITSM cloud services after AI-driven cyberattack</title>
-      <link>https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/</link>
-      <guid isPermaLink="false">5c9dde347603</guid>
-      <pubDate>Tue, 22 Dec 2026 11:11:31 +0000</pubDate>
-      <description>Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]</description>
-      <category>ai-threats</category>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[BleepingComputer] Apple patches MobileBackup zero-day flaw exploited in attacks</title>
-      <link>https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/</link>
-      <guid isPermaLink="false">21bd7aa4c1f7</guid>
-      <pubDate>Tue, 22 Dec 2026 10:05:05 +0000</pubDate>
-      <description>Apple has released security updates to fix a high-severity zero-day flaw exploited in "extremely sophisticated" targeted attacks against iOS devices. [...]</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[BleepingComputer] US charges ShinyHunters members with operating BreachForums hacker forum</title>
-      <link>https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/</link>
-      <guid isPermaLink="false">d036d4c5678e</guid>
-      <pubDate>Tue, 22 Dec 2026 09:01:11 +0000</pubDate>
-      <description>The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[Microsoft Developer] Path to Production for AI: Extending to Foundry for Greater Control</title>
-      <link>https://www.youtube.com/watch?v=z57aWhqqjXY</link>
-      <guid isPermaLink="false">5c1fc2d5b4c0</guid>
-      <pubDate>Tue, 22 Dec 2026 08:00:02 +0000</pubDate>
-      <description>Path to Production for Agents is a masterclass series for teams that already know what the Microsoft AI platform can do and now need to answer the harder questions that come from compliance teams, auditors, and regulators. Each standalone episode starts with a real question from a stakeholder in a regulated organization, weighs the trade-offs, makes clear what Microsoft provides and what stays with the customer, and…</description>
-    </item>
-    <item>
-      <title>[The Hacker News] U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies</title>
-      <link>https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html</link>
-      <guid isPermaLink="false">bc872b7ed567</guid>
-      <pubDate>Tue, 22 Dec 2026 07:33:08 +0000</pubDate>
-      <description>The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[The Hacker News] Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks</title>
-      <link>https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html</link>
-      <guid isPermaLink="false">faf1780da4d8</guid>
-      <pubDate>Tue, 22 Dec 2026 02:39:40 +0000</pubDate>
-      <description>Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[The Hacker News] Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign</title>
-      <link>https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html</link>
-      <guid isPermaLink="false">abccb1d5f0ad</guid>
-      <pubDate>Tue, 22 Dec 2026 02:28:11 +0000</pubDate>
-      <description>Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. "The activity involved unauthorized access and use of application credentials used to access</description>
-      <category>entra</category>
-      <category>ai-threats</category>
-    </item>
-    <item>
-      <title>[Microsoft] Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX</title>
-      <link>https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/</link>
-      <guid isPermaLink="false">9643fec95523</guid>
-      <pubDate>Tue, 22 Dec 2026 02:00:00 +0000</pubDate>
-      <description>Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation.</description>
-      <category>defender</category>
-    </item>
-    <item>
-      <title>[Microsoft Copilot] Fix grammar, spelling &amp; clarity with Copilot</title>
-      <link>https://www.youtube.com/watch?v=XHPv5bkreOg</link>
-      <guid isPermaLink="false">ad810abaeac0</guid>
-      <pubDate>Mon, 21 Dec 2026 23:15:28 +0000</pubDate>
-      <description>Already have something written but want to make it clearer? Learn how Microsoft Copilot can help you rephrase a sentence, improve sentence structure and check spelling and grammar right in Word. You don’t need to start from scratch or write the perfect prompt. Start with a sentence you’ve already written, highlight what isn’t working and tell Copilot what you want to improve. You can continue the conversation to…</description>
-      <category>copilot</category>
-    </item>
-    <item>
-      <title>[Microsoft] Holiday how-to, Part 2: Swap your VPN for Zero Trust access with Microsoft Entra Suite</title>
-      <link>https://techcommunity.microsoft.com/t5/microsoft-entra-blog/holiday-how-to-part-2-swap-your-vpn-for-zero-trust-access-with/ba-p/4583091</link>
-      <guid isPermaLink="false">4e2155ff1520</guid>
-      <pubDate>Mon, 21 Dec 2026 23:13:23 +0000</pubDate>
-      <description>Welcome to Part 2 of our holiday how-to series. If you missed it, start with Part 1 on least-privilege access. Start a Microsoft Entra Suite trial to build along over the break. A VPN puts people on the network, not on an app. Once someone connects, whether an employee or an attacker with stolen credentials, a compromised device can move laterally well beyond the one app they need. Running identity and network…</description>
-      <category>entra</category>
-    </item>
-    <item>
-      <title>[BleepingComputer] Yazio data breach exposes personal data of 26.5 million users</title>
-      <link>https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/</link>
-      <guid isPermaLink="false">3b27e6fce4fe</guid>
-      <pubDate>Mon, 21 Dec 2026 23:00:16 +0000</pubDate>
-      <description>Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]</description>
-      <category>incidents</category>
     </item>
     <item>
       <title>[Skill of the Day] #10 Morning briefing layout</title>
