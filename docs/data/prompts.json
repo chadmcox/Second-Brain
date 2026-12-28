@@ -1,6 +1,32 @@
 {
  "posts": [
   {
+   "n": 15,
+   "date": "2026-12-28",
+   "id": "campaign-analysis",
+   "title": "Weekly campaign analysis",
+   "category": "Marketing",
+   "tier": 3,
+   "stage": "Start",
+   "original_product": "Both",
+   "cadence": "Fridays",
+   "cycle": 1,
+   "page": "prompts/2026-12-28-campaign-analysis.html",
+   "linkedin": "Cowork prompt of the day #15: Weekly campaign analysis\n\nWeekly results mean little without a baseline to compare them with.\n\nTry this in Copilot Cowork:\nEvery Friday, compare this week's email campaigns in [export] to our rolling 8-week average for opens, clicks and unsubscribes. Call out what over- or under-performed and give three recommendations.\n\nWhy it works: Each campaign is measured against its recent average, with three clear recommendations.\nTip: Drop the new export in the same folder with the same name each week.\n\nhttps://chadmcox.github.io/Second-Brain/prompts/2026-12-28-campaign-analysis.html\n\n#CopilotCowork #MicrosoftCopilot #Marketing\n\nPersonal views, not my employer's.",
+   "hook_title": "Cowork prompt of the day #15: Weekly campaign analysis",
+   "prompt": "Every Friday, compare this week's email campaigns in [export] to our rolling 8-week average for opens, clicks and unsubscribes. Call out what over- or under-performed and give three recommendations.",
+   "problem": "Weekly results mean little without a baseline to compare them with.",
+   "why": "Each campaign is measured against its recent average, with three clear recommendations.",
+   "tip": "Drop the new export in the same folder with the same name each week.",
+   "m365_sources": [
+    "Excel export"
+   ],
+   "prerequisites": [],
+   "source_urls": [],
+   "claimed_time_saved": "",
+   "ai": false
+  },
+  {
    "n": 14,
    "date": "2026-12-25",
    "id": "catch-up-after-time-away",
@@ -563,5 +589,5 @@
    }
   ]
  },
- "generated": "2026-12-25T19:14:39+00:00"
+ "generated": "2026-12-28T23:15:39+00:00"
 }
