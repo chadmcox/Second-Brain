@@ -1,6 +1,36 @@
 {
  "posts": [
   {
+   "n": 16,
+   "date": "2026-12-29",
+   "id": "postmortem-draft",
+   "title": "Postmortem draft",
+   "category": "Engineering",
+   "tier": 3,
+   "stage": "Start",
+   "original_product": "Both",
+   "cadence": "On demand",
+   "cycle": 1,
+   "page": "prompts/2026-12-29-postmortem-draft.html",
+   "linkedin": "Cowork prompt of the day #16: Postmortem draft\n\nRebuilding an incident timeline from scattered threads is slow.\n\nTry this in Copilot Cowork:\nFrom the [incident] Teams thread, email and ticket export, rebuild the timeline, likely root cause, who was involved and the action items. Use our postmortem template.\n\nWhy it works: The timeline, likely cause and action items are drafted in your template.\nTip: Review the root cause with the people involved, since the draft is only a starting point.\n\nhttps://chadmcox.github.io/Second-Brain/prompts/2026-12-29-postmortem-draft.html\n\n#CopilotCowork #MicrosoftCopilot #Engineering\n\nPersonal views, not my employer's.",
+   "hook_title": "Cowork prompt of the day #16: Postmortem draft",
+   "prompt": "From the [incident] Teams thread, email and ticket export, rebuild the timeline, likely root cause, who was involved and the action items. Use our postmortem template.",
+   "problem": "Rebuilding an incident timeline from scattered threads is slow.",
+   "why": "The timeline, likely cause and action items are drafted in your template.",
+   "tip": "Review the root cause with the people involved, since the draft is only a starting point.",
+   "m365_sources": [
+    "Teams thread",
+    "Outlook mail",
+    "Word template"
+   ],
+   "prerequisites": [
+    "If tickets live in a tracking tool, a plugin or Power Platform connector for it"
+   ],
+   "source_urls": [],
+   "claimed_time_saved": "",
+   "ai": false
+  },
+  {
    "n": 15,
    "date": "2026-12-28",
    "id": "campaign-analysis",
@@ -589,5 +619,5 @@
    }
   ]
  },
- "generated": "2026-12-28T23:25:24+00:00"
+ "generated": "2026-12-29T20:40:43+00:00"
 }
