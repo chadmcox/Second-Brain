@@ -4,7 +4,209 @@
     <title>Copilot &amp; Agent Watch</title>
     <link>https://chadmcox.github.io/Second-Brain/</link>
     <description>Microsoft Copilot, agent, Entra and Defender updates plus competitor moves, in one feed.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 23:20:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 19:56:37 +0000</lastBuildDate>
+    <item>
+      <title>[The Record] Sony notifies players their data may be used for AI training, months after changing privacy policy</title>
+      <link>https://therecord.media/playstation-privacy-policy-ai</link>
+      <guid isPermaLink="false">748fd4c2486b</guid>
+      <pubDate>Tue, 29 Dec 2026 19:45:00 +0000</pubDate>
+      <description>Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.</description>
+      <category>ai-threats</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] Hackers exploit critical RCE flaw in ByteDance AI agent</title>
+      <link>https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/</link>
+      <guid isPermaLink="false">26f6f61eeabc</guid>
+      <pubDate>Tue, 29 Dec 2026 19:17:32 +0000</pubDate>
+      <description>A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]</description>
+      <category>ai-threats</category>
+    </item>
+    <item>
+      <title>[The Record] Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty</title>
+      <link>https://therecord.media/starlink-hack-vienna-students</link>
+      <guid isPermaLink="false">f6d0bd6af9b2</guid>
+      <pubDate>Tue, 29 Dec 2026 16:45:00 +0000</pubDate>
+      <description>Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] Wyoming declares state of emergency after flood of cyberattacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/</link>
+      <guid isPermaLink="false">739dd3f2351d</guid>
+      <pubDate>Tue, 29 Dec 2026 16:32:43 +0000</pubDate>
+      <description>The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Hacker News] Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack</title>
+      <link>https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html</link>
+      <guid isPermaLink="false">248e80a20b90</guid>
+      <pubDate>Tue, 29 Dec 2026 16:11:48 +0000</pubDate>
+      <description>Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models. "The attacker exploited a vulnerability involving an employee</description>
+      <category>ai-threats</category>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Hacker News] Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code</title>
+      <link>https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html</link>
+      <guid isPermaLink="false">c8ea47fc7227</guid>
+      <pubDate>Tue, 29 Dec 2026 16:11:45 +0000</pubDate>
+      <description>Anthropic on Tuesday said it has removed an "intrusive module" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a "fraud prevention test" that was run on less than 10% of Free, Pro, Max, and Ultra accounts.</description>
+      <category>ai-threats</category>
+    </item>
+    <item>
+      <title>[Microsoft] Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</title>
+      <link>https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</link>
+      <guid isPermaLink="false">a2a1b4eb5669</guid>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
+      <description>The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.</description>
+      <category>githubcopilot</category>
+    </item>
+    <item>
+      <title>[The Record] Testing environment for two AI models penetrated by attacker, Google says</title>
+      <link>https://therecord.media/google-gemini-cyberattack-ai</link>
+      <guid isPermaLink="false">31c59dfa1513</guid>
+      <pubDate>Tue, 29 Dec 2026 15:45:00 +0000</pubDate>
+      <description>A cyber intruder was able to exploit a vulnerability involving a Google employee credential to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment, the company said.</description>
+      <category>ai-threats</category>
+    </item>
+    <item>
+      <title>[GitHub] How to share local and remote agent sessions across VS Code, CLI, and mobile</title>
+      <link>https://www.youtube.com/watch?v=88EIL2YEXsU</link>
+      <guid isPermaLink="false">b716180b064a</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:36 +0000</pubDate>
+      <description>Separate where you write code from where your agents run using remote and cloud agents across GitHub Copilot experiences, including VS Code. In this GitHub Copilot Day session, VS Code developer Rob Lourens shows how to break free from single-window local sessions so your agents keep running even when you close your laptop lid. Watch live demos syncing one active agent across the VS Code editor, the Agents window…</description>
+      <category>githubcopilot</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] Google confirms hackers stole Gemini 4 AI model code in breach</title>
+      <link>https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/</link>
+      <guid isPermaLink="false">3cefd144deb0</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:16 +0000</pubDate>
+      <description>Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]</description>
+      <category>ai-threats</category>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[Google] The latest AI news we announced in December 2026</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/</link>
+      <guid isPermaLink="false">8f5e311dbe36</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
+      <description>Curved arc highlighting Frontier &amp; creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.</description>
+    </item>
+    <item>
+      <title>[BleepingComputer] Hidden Claude Code data collector used on less than 10% of users</title>
+      <link>https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/</link>
+      <guid isPermaLink="false">aa26a47e86b0</guid>
+      <pubDate>Tue, 29 Dec 2026 14:43:10 +0000</pubDate>
+      <description>Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]</description>
+      <category>ai-threats</category>
+    </item>
+    <item>
+      <title>[The Record] Citrix says breach exposed customers’ device management credentials</title>
+      <link>https://therecord.media/citrix-cyberattack-breach-cloud</link>
+      <guid isPermaLink="false">61da39fb5c3f</guid>
+      <pubDate>Tue, 29 Dec 2026 13:30:00 +0000</pubDate>
+      <description>Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees’ phones and laptops.</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Record] Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach</title>
+      <link>https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach</link>
+      <guid isPermaLink="false">2c91eb7e3b65</guid>
+      <pubDate>Tue, 29 Dec 2026 13:27:00 +0000</pubDate>
+      <description>The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall engineer temporarily turned off multifactor identification protocols that protected its virtual private network in October 2024.</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] Red Hat takes Ansible Galaxy offline following security breach</title>
+      <link>https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/</link>
+      <guid isPermaLink="false">d7c09a614568</guid>
+      <pubDate>Tue, 29 Dec 2026 12:28:42 +0000</pubDate>
+      <description>Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Hacker News] A Defensive Framework to Mitigate Agentic Attacks</title>
+      <link>https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html</link>
+      <guid isPermaLink="false">4370c708615b</guid>
+      <pubDate>Tue, 29 Dec 2026 12:15:11 +0000</pubDate>
+      <description>The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and</description>
+      <category>ai-threats</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] Microsoft Defender fails to block malicious sites on iPhones</title>
+      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/</link>
+      <guid isPermaLink="false">e710ebdcd30a</guid>
+      <pubDate>Tue, 29 Dec 2026 10:56:50 +0000</pubDate>
+      <description>Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]</description>
+      <category>defender</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] Citrix discloses breach, urges customers to rotate credentials</title>
+      <link>https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/</link>
+      <guid isPermaLink="false">524da6f3b0aa</guid>
+      <pubDate>Tue, 29 Dec 2026 08:14:58 +0000</pubDate>
+      <description>Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Hacker News] Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages</title>
+      <link>https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html</link>
+      <guid isPermaLink="false">10b019e7896d</guid>
+      <pubDate>Tue, 29 Dec 2026 07:50:25 +0000</pubDate>
+      <description>A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,</description>
+      <category>ai-threats</category>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Hacker News] Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers</title>
+      <link>https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html</link>
+      <guid isPermaLink="false">e81137fbc70d</guid>
+      <pubDate>Tue, 29 Dec 2026 04:18:04 +0000</pubDate>
+      <description>Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. "Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances," the company said in an update. "Hosted instances are all patched and show no evidence of</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Hacker News] Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One</title>
+      <link>https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html</link>
+      <guid isPermaLink="false">c9f91b395dcc</guid>
+      <pubDate>Tue, 29 Dec 2026 04:07:44 +0000</pubDate>
+      <description>Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update. The developers left the key in place on</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Hacker News] Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation</title>
+      <link>https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html</link>
+      <guid isPermaLink="false">94b0dd7a8d64</guid>
+      <pubDate>Tue, 29 Dec 2026 03:48:40 +0000</pubDate>
+      <description>An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted. The service stores secrets that</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Hacker News] What Happens When Security Teams Give AI a Goal Instead of a Task</title>
+      <link>https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html</link>
+      <guid isPermaLink="false">fc5254121ab1</guid>
+      <pubDate>Tue, 29 Dec 2026 03:18:00 +0000</pubDate>
+      <description>At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash</description>
+      <category>ai-threats</category>
+    </item>
+    <item>
+      <title>[The Hacker News] Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens</title>
+      <link>https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html</link>
+      <guid isPermaLink="false">b6e534469736</guid>
+      <pubDate>Tue, 29 Dec 2026 03:17:05 +0000</pubDate>
+      <description>Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account.</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] Japan suspends some online services after My Number Portal breach</title>
+      <link>https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/</link>
+      <guid isPermaLink="false">d98d15f21a0a</guid>
+      <pubDate>Mon, 28 Dec 2026 22:51:08 +0000</pubDate>
+      <description>Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]</description>
+      <category>incidents</category>
+    </item>
     <item>
       <title>[BleepingComputer] Blackboard confirms security breach behind global LMS outage</title>
       <link>https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/</link>
@@ -46,7 +248,7 @@
       <category>incidents</category>
     </item>
     <item>
-      <title>[The Hacker News] ⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More</title>
+      <title>[The Hacker News] ⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More</title>
       <link>https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html</link>
       <guid isPermaLink="false">7eaa7eb58abd</guid>
       <pubDate>Mon, 28 Dec 2026 17:00:39 +0000</pubDate>
@@ -59,7 +261,7 @@
       <link>https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html</link>
       <guid isPermaLink="false">9a1e48027e23</guid>
       <pubDate>Mon, 28 Dec 2026 16:27:40 +0000</pubDate>
-      <description>Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address ("</description>
+      <description>Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry points, but targeted the same database table at the end of both routes. "One reached a company's</description>
       <category>ai-threats</category>
     </item>
     <item>
@@ -518,205 +720,6 @@
       <guid isPermaLink="false">f8548b41fbc0</guid>
       <pubDate>Wed, 23 Dec 2026 12:09:21 +0000</pubDate>
       <description>Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which systems the credentials unlocked, when the access began, and who was behind it remain</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[BleepingComputer] Financial services giant Voya discloses data breach affecting advisors</title>
-      <link>https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/</link>
-      <guid isPermaLink="false">6a2f2ad436db</guid>
-      <pubDate>Wed, 23 Dec 2026 10:40:05 +0000</pubDate>
-      <description>American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[BleepingComputer] ServiceNow warns of AI Platform zero-day exploited in attacks</title>
-      <link>https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/</link>
-      <guid isPermaLink="false">d4b7e7c996af</guid>
-      <pubDate>Wed, 23 Dec 2026 09:34:17 +0000</pubDate>
-      <description>ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]</description>
-      <category>ai-threats</category>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[The Hacker News] Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created</title>
-      <link>https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html</link>
-      <guid isPermaLink="false">d99de7097230</guid>
-      <pubDate>Wed, 23 Dec 2026 08:06:55 +0000</pubDate>
-      <description>Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company matched key IDs recorded in later successful sign-ins to client secrets that</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[Microsoft] Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access</title>
-      <link>https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/</link>
-      <guid isPermaLink="false">9a35b8d8d09e</guid>
-      <pubDate>Wed, 23 Dec 2026 03:35:12 +0000</pubDate>
-      <description>Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover.</description>
-      <category>entra</category>
-    </item>
-    <item>
-      <title>[Microsoft] Defending against a critical JSON.parse vulnerability in Node.js</title>
-      <link>https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/</link>
-      <guid isPermaLink="false">85955e349144</guid>
-      <pubDate>Wed, 23 Dec 2026 02:43:08 +0000</pubDate>
-      <description>CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps.</description>
-    </item>
-    <item>
-      <title>[Microsoft Security] Find and Fix Code Vulnerabilities Faster with Codename MDASH</title>
-      <link>https://www.youtube.com/watch?v=DeIzhz23bRQ</link>
-      <guid isPermaLink="false">5d5517441c90</guid>
-      <pubDate>Wed, 23 Dec 2026 01:00:03 +0000</pubDate>
-      <description>A FreeBSD remote code execution flaw hid for more than 20 years before AI helped find it. What is still hiding in your code? In this session, Principal Product Manager John Nix and Senior Product Manager Henrique Oliveira of Microsoft's customer value creation team introduce Codename MDASH, Microsoft Security's multi-model agentic scanning system. More than 100 specialized AI agents prepare, scan, debate, and…</description>
-      <category>security-agents</category>
-    </item>
-    <item>
-      <title>[Microsoft] Defender for SQL on Machines protection based on Microsoft Monitoring Agent (MMA) retirement</title>
-      <link>https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes#december-2026</link>
-      <guid isPermaLink="false">bc41e5ead62a</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>On February 23, 2027, MMA-based protection retires only for the Defender for SQL on Machines plan in Azure Public and Azure Government clouds. If your non-Azure SQL Server instances are protected through MMA, connect each affected machine to Azure Arc before that date to keep protection. Otherwise, protection and billing under this plan stop for those instances. You can restore protection later by completing the…</description>
-      <category>defender</category>
-    </item>
-    <item>
-      <title>[OpenAI] A Sonnet for Another Machine</title>
-      <link>https://openai.com/index/surprising-agent-behavior-in-eim1</link>
-      <guid isPermaLink="false">11af01232ac1</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</description>
-    </item>
-    <item>
-      <title>[BleepingComputer] Insurance giant Sompo warns of breach exposing 27.6 million records</title>
-      <link>https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/</link>
-      <guid isPermaLink="false">51f151ad4a65</guid>
-      <pubDate>Tue, 22 Dec 2026 22:32:06 +0000</pubDate>
-      <description>Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[Microsoft] Available today: Anthropic's Claude Opus 5.6 and Claude Sonnet 5.6 in Microsoft Copilot</title>
-      <link>https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-anthropic-s-claude-opus-5-6-and-claude-sonnet-5/ba-p/4584239</link>
-      <guid isPermaLink="false">5de816c03d3e</guid>
-      <pubDate>Tue, 22 Dec 2026 21:37:08 +0000</pubDate>
-      <description>Different work calls for different models. That's why we bring models from multiple providers into Microsoft Copilot, so you can match the model to the task. Today, we're adding Anthropic's Claude Opus 5.6 and Claude Sonnet 5.6 to that lineup. Opus 5.6 and Sonnet 5.6 are rolling out to Copilot Cowork, Copilot Studio, Copilot Chat, Word, Excel, and PowerPoint, so you can put them to work where your work already…</description>
-      <category>copilot</category>
-      <category>copilotstudio</category>
-      <category>cowork</category>
-    </item>
-    <item>
-      <title>[BleepingComputer] Hackers breach Microsoft Cloud Partner environments at Dicker Data</title>
-      <link>https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/</link>
-      <guid isPermaLink="false">084bd074643d</guid>
-      <pubDate>Tue, 22 Dec 2026 21:25:12 +0000</pubDate>
-      <description>Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[Google] How we got Gemini back to the frontier</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</link>
-      <guid isPermaLink="false">5bc965fbf3e5</guid>
-      <pubDate>Tue, 22 Dec 2026 19:20:00 +0000</pubDate>
-      <description>Portrait of Melvin Johnson smiling, surrounded by Gemini model cards including Helium and Neon against a dark blue nebula.</description>
-    </item>
-    <item>
-      <title>[OpenAI] The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
-      <link>https://openai.com/index/chatgpt-financial-services-updates</link>
-      <guid isPermaLink="false">aeb6ccc70b9b</guid>
-      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
-      <description>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</description>
-    </item>
-    <item>
-      <title>[The Record] Guitar Center says 4.3 million had payment card info stolen during Black Friday breach</title>
-      <link>https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach</link>
-      <guid isPermaLink="false">8f586e49341d</guid>
-      <pubDate>Tue, 22 Dec 2026 18:51:00 +0000</pubDate>
-      <description>The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications.</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[BleepingComputer] German police investigate teen behind AI-built Prime Market drug platform</title>
-      <link>https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/</link>
-      <guid isPermaLink="false">2011bb0ebc6d</guid>
-      <pubDate>Tue, 22 Dec 2026 18:50:58 +0000</pubDate>
-      <description>German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]</description>
-      <category>ai-threats</category>
-    </item>
-    <item>
-      <title>[The Hacker News] Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes</title>
-      <link>https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html</link>
-      <guid isPermaLink="false">b0131a4859cc</guid>
-      <pubDate>Tue, 22 Dec 2026 17:42:41 +0000</pubDate>
-      <description>The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off. The attacker also read or</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[Microsoft] Secret scanning adds a detector for Confluent</title>
-      <link>https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/</link>
-      <guid isPermaLink="false">3dc2e7220df5</guid>
-      <pubDate>Tue, 22 Dec 2026 17:07:53 +0000</pubDate>
-      <description>This update expands secret scanning's detection coverage:</description>
-      <category>githubcopilot</category>
-    </item>
-    <item>
-      <title>[Microsoft] Public monitoring adds alerts for generic patterns</title>
-      <link>https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/</link>
-      <guid isPermaLink="false">e02707005a81</guid>
-      <pubDate>Tue, 22 Dec 2026 17:03:34 +0000</pubDate>
-      <description>In your enterprise’s "Public monitoring" view, you can now see alerts for secrets that aren’t tied to a specific provider, such as private keys and database connection strings.</description>
-      <category>githubcopilot</category>
-    </item>
-    <item>
-      <title>[BleepingComputer] Vercel removes 9,100 malicious AI skills stealing Windows credentials</title>
-      <link>https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/</link>
-      <guid isPermaLink="false">b40b89471608</guid>
-      <pubDate>Tue, 22 Dec 2026 16:32:08 +0000</pubDate>
-      <description>Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]</description>
-      <category>ai-threats</category>
-    </item>
-    <item>
-      <title>[The Record] UK PM tells ministers to move faster on cyber defense as AI risk accelerates</title>
-      <link>https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development</link>
-      <guid isPermaLink="false">dfc21351ab94</guid>
-      <pubDate>Tue, 22 Dec 2026 16:20:00 +0000</pubDate>
-      <description>Prime Minister Andy Burnham told the new Cabinet Committee on Artificial Intelligence that the government must work faster to respond to developments in cyberthreats from AI.</description>
-      <category>ai-threats</category>
-    </item>
-    <item>
-      <title>[Google] GM is building its new in-car OnStar assistant with Google Cloud and Gemini</title>
-      <link>https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/</link>
-      <guid isPermaLink="false">26f1f83b6059</guid>
-      <pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
-      <description>GM is building its new OnStar AI Assistant with Google Cloud and Gemini to power smarter, context-aware vehicle controls. Find out how.</description>
-    </item>
-    <item>
-      <title>[Microsoft] What if your data analytics agent can learn in between requests?</title>
-      <link>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</link>
-      <guid isPermaLink="false">1e960c35a766</guid>
-      <pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
-      <description>This is a first step toward a self-improving analytics agent.</description>
-      <category>githubcopilot</category>
-    </item>
-    <item>
-      <title>[BleepingComputer] USPS confirms cyberattack after 'The Cabal' claims data theft</title>
-      <link>https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/</link>
-      <guid isPermaLink="false">cd20216b17a8</guid>
-      <pubDate>Tue, 22 Dec 2026 15:36:47 +0000</pubDate>
-      <description>The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[The Record] USPS says it contained cyberattack after finding suspicious activity on servers</title>
-      <link>https://therecord.media/usps-contained-cyberattack-after-suspicious-activity</link>
-      <guid isPermaLink="false">e492fc310c7c</guid>
-      <pubDate>Tue, 22 Dec 2026 15:30:00 +0000</pubDate>
-      <description>After discovering the hackers in USPS systems, they “took appropriate steps to investigate, contain, and remediate the activity.”</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[The Hacker News] Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials</title>
-      <link>https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</link>
-      <guid isPermaLink="false">7633dadf49bd</guid>
-      <pubDate>Tue, 22 Dec 2026 14:53:38 +0000</pubDate>
-      <description>Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release</description>
-      <category>ai-threats</category>
       <category>incidents</category>
     </item>
     <item>
