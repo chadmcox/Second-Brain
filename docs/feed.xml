@@ -4,7 +4,110 @@
     <title>Copilot &amp; Agent Watch</title>
     <link>https://chadmcox.github.io/Second-Brain/</link>
     <description>Microsoft Copilot, agent, Entra and Defender updates plus competitor moves, in one feed.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 20:45:49 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:45:28 +0000</lastBuildDate>
+    <item>
+      <title>[BleepingComputer] NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography</title>
+      <link>https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/</link>
+      <guid isPermaLink="false">22494c23da08</guid>
+      <pubDate>Wed, 30 Dec 2026 22:47:28 +0000</pubDate>
+      <description>The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]</description>
+      <category>ai-threats</category>
+    </item>
+    <item>
+      <title>[Microsoft] Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks</title>
+      <link>https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/</link>
+      <guid isPermaLink="false">5a0d4f048784</guid>
+      <pubDate>Wed, 30 Dec 2026 21:00:00 +0000</pubDate>
+      <description>Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat Intelligence reported last week.</description>
+      <category>defender</category>
+    </item>
+    <item>
+      <title>[The Record] Rhode Island cancels New Year court dates after cyberattack</title>
+      <link>https://therecord.media/rhode-island-cancels-court-dates-after-incident</link>
+      <guid isPermaLink="false">a0d692c8718f</guid>
+      <pubDate>Wed, 30 Dec 2026 19:55:00 +0000</pubDate>
+      <description>The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Record] Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand</title>
+      <link>https://therecord.media/singapore-cyberattacks-hiv-ai</link>
+      <guid isPermaLink="false">11bc0e57f996</guid>
+      <pubDate>Wed, 30 Dec 2026 18:30:00 +0000</pubDate>
+      <description>A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country.</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[Microsoft] Coding agents, automation, and Git under the hood: Top blog posts of 2026</title>
+      <link>https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/</link>
+      <guid isPermaLink="false">38fd1b18e825</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 +0000</pubDate>
+      <description>Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.</description>
+      <category>githubcopilot</category>
+    </item>
+    <item>
+      <title>[GitHub] Bring the whole team into what agents build | GitHub Copilot Day</title>
+      <link>https://www.youtube.com/watch?v=9fk-50GTFsk</link>
+      <guid isPermaLink="false">2b821378c5fa</guid>
+      <pubDate>Wed, 30 Dec 2026 15:00:01 +0000</pubDate>
+      <description>Explore a new approach to collaboration where teams and AI agents share the full context behind every project. In this GitHub Copilot Day session, Mario Rodriguez previews GitHub Noodles, now in technical preview at noodles.github.com, a shared workspace right next to your repositories for markdown plans, clickable HTML prototypes, Doodles whiteboards, and first-class architectural decisions. See how agents like…</description>
+      <category>githubcopilot</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] Apache Software Foundation discloses breach, resets credentials</title>
+      <link>https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/</link>
+      <guid isPermaLink="false">27f49003ddfe</guid>
+      <pubDate>Wed, 30 Dec 2026 13:58:29 +0000</pubDate>
+      <description>The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Record] Slovakia confirms cyberattack on government systems</title>
+      <link>https://therecord.media/slovakia-cyberattack-government-office</link>
+      <guid isPermaLink="false">2508678e311d</guid>
+      <pubDate>Wed, 30 Dec 2026 13:15:00 +0000</pubDate>
+      <description>Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Hacker News] New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions</title>
+      <link>https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html</link>
+      <guid isPermaLink="false">1f9dbd873b93</guid>
+      <pubDate>Wed, 30 Dec 2026 11:42:48 +0000</pubDate>
+      <description>Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and</description>
+      <category>ai-threats</category>
+    </item>
+    <item>
+      <title>[CrowdStrike] Defend Against Agentic Offensive Frameworks with the Falcon Platform</title>
+      <link>https://www.crowdstrike.com/en-us/blog/stop-agentic-offensive-frameworks-falcon-platform/</link>
+      <guid isPermaLink="false">eb75369efe28</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+      <description />
+    </item>
+    <item>
+      <title>[The Hacker News] CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach</title>
+      <link>https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html</link>
+      <guid isPermaLink="false">0def7276f830</guid>
+      <pubDate>Wed, 30 Dec 2026 05:18:45 +0000</pubDate>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below - CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[The Hacker News] Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials</title>
+      <link>https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html</link>
+      <guid isPermaLink="false">00f96adf4335</guid>
+      <pubDate>Wed, 30 Dec 2026 02:38:42 +0000</pubDate>
+      <description>An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8. The demo gave visitors administrator credentials for</description>
+      <category>incidents</category>
+    </item>
+    <item>
+      <title>[BleepingComputer] PaperCut patches seven flaws exploited in zero-day attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/</link>
+      <guid isPermaLink="false">d93ab8ba10c8</guid>
+      <pubDate>Tue, 29 Dec 2026 20:36:45 +0000</pubDate>
+      <description>PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]</description>
+      <category>incidents</category>
+    </item>
     <item>
       <title>[The Record] Sony notifies players their data may be used for AI training, months after changing privacy policy</title>
       <link>https://therecord.media/playstation-privacy-policy-ai</link>
@@ -621,100 +724,6 @@
       <category>incidents</category>
     </item>
     <item>
-      <title>[The Hacker News] Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner</title>
-      <link>https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html</link>
-      <guid isPermaLink="false">81ab2af2103d</guid>
-      <pubDate>Wed, 23 Dec 2026 19:36:16 +0000</pubDate>
-      <description>Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all</description>
-      <category>ai-threats</category>
-    </item>
-    <item>
-      <title>[Microsoft Security] What's new in Microsoft Entra: Secure access for people and AI agents</title>
-      <link>https://www.youtube.com/watch?v=EQYORTwrJbM</link>
-      <guid isPermaLink="false">012689bcb5bf</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:33 +0000</pubDate>
-      <description>Every agent you deploy inherits your identity foundation, including its weaknesses. Is yours ready? Join Yina Arenas, John Savill, and Nichole Peterson for a demo-packed look at what's new in Microsoft Entra. Explore how to strengthen identity security, secure access for people and AI agents, and use AI to scale your defenses. See the latest innovations in Conditional Access, Verified ID, and Privileged Identity…</description>
-      <category>entra</category>
-    </item>
-    <item>
-      <title>[Microsoft] Secret scanning adds CrowdStrike and GoDaddy detectors</title>
-      <link>https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/</link>
-      <guid isPermaLink="false">a9eac28fbfb8</guid>
-      <pubDate>Wed, 23 Dec 2026 18:35:45 +0000</pubDate>
-      <description>This update expands secret scanning's detection coverage:</description>
-      <category>githubcopilot</category>
-    </item>
-    <item>
-      <title>[BleepingComputer] W3C resets all account passwords after hackers breach its systems</title>
-      <link>https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/</link>
-      <guid isPermaLink="false">c14f20ea4642</guid>
-      <pubDate>Wed, 23 Dec 2026 18:33:14 +0000</pubDate>
-      <description>The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[Microsoft Security] Microsoft Perception | Detect Emerging Threats Playbook to Stay Ahead of AI-Powered Attacks</title>
-      <link>https://www.youtube.com/watch?v=Jv07jpqFsEU</link>
-      <guid isPermaLink="false">ee438b3edb34</guid>
-      <pubDate>Wed, 23 Dec 2026 18:30:22 +0000</pubDate>
-      <description>What if you could go from a threat intelligence blog post to a working detection without spending hours or days on analysis? In this video, our team takes a blog about ARTEX, an open-source pen testing tool that threat actors have started using, and runs it through the Detect Emerging Threats agentic playbook in Perception. You'll see how: • You can start the playbook from inside the product with an article or an…</description>
-    </item>
-    <item>
-      <title>[Microsoft Security] Contain risky AI agents, not your people: Microsoft Security for AI</title>
-      <link>https://www.youtube.com/watch?v=M30OfCTktfM</link>
-      <guid isPermaLink="false">9e1e99a0c3ef</guid>
-      <pubDate>Wed, 23 Dec 2026 17:00:20 +0000</pubDate>
-      <description>The agent you approved yesterday isn't the same agent today. So how do you keep AI moving fast without losing control? Yina Arenas, Chief Product Officer for Microsoft Entra and Secure AI, is joined by Alym Rayani (VP, Microsoft Security Marketing) and Dareen Radwan (Principal Software Engineer) to walk through a four-part model for securing AI agents: know, contain, protect, and adapt. Greg Schellenberg, Director…</description>
-      <category>entra</category>
-    </item>
-    <item>
-      <title>[The Record] Fidelity becomes latest UK investment platform to report data breach</title>
-      <link>https://therecord.media/fidelity-uk-investment-platform-data-breach</link>
-      <guid isPermaLink="false">e893e1ee6018</guid>
-      <pubDate>Wed, 23 Dec 2026 16:30:00 +0000</pubDate>
-      <description>The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[The Hacker News] Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware</title>
-      <link>https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html</link>
-      <guid isPermaLink="false">f53af1ab990d</guid>
-      <pubDate>Wed, 23 Dec 2026 15:29:06 +0000</pubDate>
-      <description>Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lair, MyRealGames, Ziperto,</description>
-      <category>ai-threats</category>
-    </item>
-    <item>
-      <title>[GitHub] What Octoverse 2026 reveals about AI agents and developer growth | S02E10 | The GitHub Podcast</title>
-      <link>https://www.youtube.com/watch?v=8yOpC2schvk</link>
-      <guid isPermaLink="false">f2a1ef16e534</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:26 +0000</pubDate>
-      <description>In episode 10 of The GitHub Podcast Season 2, Cassidy Williams sits down with Tala from GitHub's Business Insights team to unpack the Octoverse 2026 report. Tala breaks down the "hockey stick" surge in developer activity starting in June driven by infrastructure-backed agentic workflows rather than vibe coding, as agent-authored pull requests climbed from roughly 17% in March to over 40% by September. They explore…</description>
-    </item>
-    <item>
-      <title>[BleepingComputer] InfraTrust warns of exploited network device flaws, AI-powered attacks</title>
-      <link>https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/</link>
-      <guid isPermaLink="false">df3144809d9f</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:10 +0000</pubDate>
-      <description>Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]</description>
-      <category>ai-threats</category>
-    </item>
-    <item>
-      <title>[The Record] Hackers test bank accounts after cyberattack on French accounting software firm</title>
-      <link>https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm</link>
-      <guid isPermaLink="false">8601db45fcda</guid>
-      <pubDate>Wed, 23 Dec 2026 14:33:00 +0000</pubDate>
-      <description>Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was “investigating a security problem" affecting two of its services.</description>
-      <category>incidents</category>
-    </item>
-    <item>
-      <title>[BleepingComputer] Game marketplace itch.io discloses data breach affecting early users</title>
-      <link>https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/</link>
-      <guid isPermaLink="false">b818d4dd1419</guid>
-      <pubDate>Wed, 23 Dec 2026 13:54:39 +0000</pubDate>
-      <description>Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]</description>
-      <category>incidents</category>
-    </item>
-    <item>
       <title>[Skill of the Day] #12 Out-of-office handover</title>
       <link>https://chadmcox.github.io/Second-Brain/skills/2026-12-23-out-of-office-handover.html</link>
       <guid isPermaLink="false">skill-2026-12-23-out-of-office-handover</guid>
@@ -731,14 +740,6 @@
       <description>The first week for a new hire depends on several people each remembering a step. The welcome, orientation and check-ins are set up and tracked in one place.</description>
       <category>Copilot Cowork</category>
       <category>HR</category>
-    </item>
-    <item>
-      <title>[The Hacker News] Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach</title>
-      <link>https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html</link>
-      <guid isPermaLink="false">f8548b41fbc0</guid>
-      <pubDate>Wed, 23 Dec 2026 12:09:21 +0000</pubDate>
-      <description>Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which systems the credentials unlocked, when the access began, and who was behind it remain</description>
-      <category>incidents</category>
     </item>
     <item>
       <title>[Skill of the Day] #11 Customer email templates</title>
