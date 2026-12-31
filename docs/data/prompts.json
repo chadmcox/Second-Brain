@@ -1,6 +1,33 @@
 {
  "posts": [
   {
+   "n": 17,
+   "date": "2026-12-31",
+   "id": "event-prep",
+   "title": "Event prep",
+   "category": "Marketing",
+   "tier": 3,
+   "stage": "Start",
+   "original_product": "Both",
+   "cadence": "On demand",
+   "cycle": 1,
+   "page": "prompts/2026-12-31-event-prep.html",
+   "linkedin": "Cowork prompt of the day #17: Event prep\n\nLarge events are wasted when you do not know who to meet.\n\nTry this in Copilot Cowork:\nI'm attending [event] on [dates]. From the attendee list in [file], pick the 15 most relevant people for [goal], write a two-line bio for each, and note any existing relationship from my email.\n\nWhy it works: You get fifteen people to meet, each with a short bio and any history with you.\nTip: State the goal precisely, since relevance depends on it.\n\nhttps://chadmcox.github.io/Second-Brain/prompts/2026-12-31-event-prep.html\n\n#CopilotCowork #MicrosoftCopilot #Marketing\n\nPersonal views, not my employer's.",
+   "hook_title": "Cowork prompt of the day #17: Event prep",
+   "prompt": "I'm attending [event] on [dates]. From the attendee list in [file], pick the 15 most relevant people for [goal], write a two-line bio for each, and note any existing relationship from my email.",
+   "problem": "Large events are wasted when you do not know who to meet.",
+   "why": "You get fifteen people to meet, each with a short bio and any history with you.",
+   "tip": "State the goal precisely, since relevance depends on it.",
+   "m365_sources": [
+    "Excel attendee list",
+    "Outlook mail"
+   ],
+   "prerequisites": [],
+   "source_urls": [],
+   "claimed_time_saved": "",
+   "ai": false
+  },
+  {
    "n": 16,
    "date": "2026-12-29",
    "id": "postmortem-draft",
@@ -619,5 +646,5 @@
    }
   ]
  },
- "generated": "2026-12-29T20:40:43+00:00"
+ "generated": "2026-12-31T20:27:43+00:00"
 }
