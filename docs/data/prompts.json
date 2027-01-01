@@ -1,6 +1,32 @@
 {
  "posts": [
   {
+   "n": 18,
+   "date": "2027-01-01",
+   "id": "personal-voice-skill",
+   "title": "Personal voice skill",
+   "category": "Skills",
+   "tier": 3,
+   "stage": "Start",
+   "original_product": "Both",
+   "cadence": "On demand",
+   "cycle": 1,
+   "page": "prompts/2027-01-01-personal-voice-skill.html",
+   "linkedin": "Cowork prompt of the day #18: Personal voice skill\n\nDrafts from an assistant sound generic unless they learn how you write.\n\nTry this in Copilot Cowork:\nReview a sample of my recent sent email and describe my writing style: length, tone, greetings, sign-offs and phrases I use or avoid. Save it as a skill called my-voice to use whenever you draft on my behalf.\n\nWhy it works: A saved skill makes later drafts sound like you.\nTip: Read the style description and correct anything that does not fit before you rely on it.\n\nhttps://chadmcox.github.io/Second-Brain/prompts/2027-01-01-personal-voice-skill.html\n\n#CopilotCowork #MicrosoftCopilot #AIskills\n\nPersonal views, not my employer's.",
+   "hook_title": "Cowork prompt of the day #18: Personal voice skill",
+   "prompt": "Review a sample of my recent sent email and describe my writing style: length, tone, greetings, sign-offs and phrases I use or avoid. Save it as a skill called my-voice to use whenever you draft on my behalf.",
+   "problem": "Drafts from an assistant sound generic unless they learn how you write.",
+   "why": "A saved skill makes later drafts sound like you.",
+   "tip": "Read the style description and correct anything that does not fit before you rely on it.",
+   "m365_sources": [
+    "Outlook sent mail"
+   ],
+   "prerequisites": [],
+   "source_urls": [],
+   "claimed_time_saved": "",
+   "ai": false
+  },
+  {
    "n": 17,
    "date": "2026-12-31",
    "id": "event-prep",
@@ -646,5 +672,5 @@
    }
   ]
  },
- "generated": "2026-12-31T20:27:43+00:00"
+ "generated": "2027-01-01T20:44:05+00:00"
 }
